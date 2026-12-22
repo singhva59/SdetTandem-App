@@ -7,7 +7,7 @@ channel:
   default_language: "hi"
   language_mode: "hinglish"
   narration_mode: "solo"
-  target_words_min: 62
+  target_words_min: 55
   target_words_max: 82
   target_scenes: 8
   video:
@@ -143,5 +143,5 @@ archetypes:
 
 models:
   groq:
-    script: "openai/gpt-oss-20b"
+    script: "openai/gpt-oss-120b"
     review: "openai/gpt-oss-20b"

@@ -519,6 +519,10 @@ def _parse_cf_json_response(payload: Any) -> GeneratedScript:
     text = str(payload or "").strip()
     if text.startswith("```"):
         text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.IGNORECASE | re.DOTALL).strip()
+    if not text.startswith("{"):
+        m = re.search(r"\{.*\}", text, flags=re.DOTALL)
+        if m:
+            text = m.group(0)
     return GeneratedScript.model_validate_json(text)
 
 
@@ -685,22 +689,26 @@ def generate_script_with_groq(
     )
 
     def call(full_prompt: str) -> Any:
+        body: dict[str, Any] = {
+            "model": model,
+            "messages": [
+                {"role": "system", "content": system},
+                {"role": "user", "content": full_prompt},
+            ],
+            "temperature": 0.3,
+            "max_tokens": 4096,
+        }
+        if "gpt-oss" in model:
+            body["reasoning_effort"] = "low"
+        else:
+            body["response_format"] = {"type": "json_object"}
         resp = httpx.post(
             "https://api.groq.com/openai/v1/chat/completions",
             headers={
                 "Authorization": f"Bearer {api_key}",
                 "Content-Type": "application/json",
             },
-            json={
-                "model": model,
-                "messages": [
-                    {"role": "system", "content": system},
-                    {"role": "user", "content": full_prompt},
-                ],
-                "temperature": 0.3,
-                "max_tokens": 2048,
-                "response_format": {"type": "json_object"},
-            },
+            json=body,
             timeout=60.0,
         )
         if resp.status_code >= 400:
