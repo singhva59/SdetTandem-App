@@ -1,0 +1,479 @@
+[
+  {
+    "text": "Can",
+    "startMs": 0.0,
+    "endMs": 254.7,
+    "timestampMs": 127.3,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Google's",
+    "startMs": 254.7,
+    "endMs": 848.9,
+    "timestampMs": 551.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " new",
+    "startMs": 848.9,
+    "endMs": 1103.5,
+    "timestampMs": 976.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " cyber",
+    "startMs": 1103.5,
+    "endMs": 1528.0,
+    "timestampMs": 1315.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " AI",
+    "startMs": 1528.0,
+    "endMs": 1697.7,
+    "timestampMs": 1612.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " model",
+    "startMs": 1697.7,
+    "endMs": 2122.2,
+    "timestampMs": 1909.9,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " catch",
+    "startMs": 2122.2,
+    "endMs": 2546.6,
+    "timestampMs": 2334.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " hackers?",
+    "startMs": 2546.6,
+    "endMs": 3310.6,
+    "timestampMs": 2928.6,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " No,",
+    "startMs": 3400.6,
+    "endMs": 3875.9,
+    "timestampMs": 3638.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " it's",
+    "startMs": 3875.9,
+    "endMs": 4232.4,
+    "timestampMs": 4054.1,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " for",
+    "startMs": 4232.4,
+    "endMs": 4588.9,
+    "timestampMs": 4410.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " cyber",
+    "startMs": 4588.9,
+    "endMs": 5183.0,
+    "timestampMs": 4885.9,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " attack",
+    "startMs": 5183.0,
+    "endMs": 5896.0,
+    "timestampMs": 5539.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " protection.",
+    "startMs": 5896.0,
+    "endMs": 7322.0,
+    "timestampMs": 6609.0,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " So",
+    "startMs": 7412.0,
+    "endMs": 7527.4,
+    "timestampMs": 7469.7,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " how",
+    "startMs": 7527.4,
+    "endMs": 7700.6,
+    "timestampMs": 7614.0,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " does",
+    "startMs": 7700.6,
+    "endMs": 7931.6,
+    "timestampMs": 7816.1,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " it",
+    "startMs": 7931.6,
+    "endMs": 8047.0,
+    "timestampMs": 7989.3,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " work?",
+    "startMs": 8047.0,
+    "endMs": 8393.4,
+    "timestampMs": 8220.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " It",
+    "startMs": 8483.4,
+    "endMs": 8688.7,
+    "timestampMs": 8586.0,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " identifies",
+    "startMs": 8688.7,
+    "endMs": 9715.0,
+    "timestampMs": 9201.9,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " and",
+    "startMs": 9715.0,
+    "endMs": 10022.9,
+    "timestampMs": 9869.0,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " blocks",
+    "startMs": 10022.9,
+    "endMs": 10638.7,
+    "timestampMs": 10330.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " hacker",
+    "startMs": 10638.7,
+    "endMs": 11254.5,
+    "timestampMs": 10946.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " techniques.",
+    "startMs": 11254.5,
+    "endMs": 12486.2,
+    "timestampMs": 11870.4,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Wow,",
+    "startMs": 12576.2,
+    "endMs": 12960.7,
+    "timestampMs": 12768.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " this",
+    "startMs": 12960.7,
+    "endMs": 13268.4,
+    "timestampMs": 13114.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " is",
+    "startMs": 13268.4,
+    "endMs": 13422.2,
+    "timestampMs": 13345.3,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " powerful!",
+    "startMs": 13422.2,
+    "endMs": 14191.4,
+    "timestampMs": 13806.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Yes,",
+    "startMs": 14281.4,
+    "endMs": 14760.0,
+    "timestampMs": 14520.7,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " and",
+    "startMs": 14760.0,
+    "endMs": 15047.2,
+    "timestampMs": 14903.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " it's",
+    "startMs": 15047.2,
+    "endMs": 15334.4,
+    "timestampMs": 15190.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " very",
+    "startMs": 15334.4,
+    "endMs": 15717.4,
+    "timestampMs": 15525.9,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " important",
+    "startMs": 15717.4,
+    "endMs": 16579.0,
+    "timestampMs": 16148.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " for",
+    "startMs": 16579.0,
+    "endMs": 16866.2,
+    "timestampMs": 16722.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " our",
+    "startMs": 16866.2,
+    "endMs": 17153.4,
+    "timestampMs": 17009.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " security.",
+    "startMs": 17153.4,
+    "endMs": 18110.7,
+    "timestampMs": 17632.1,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " So",
+    "startMs": 18200.7,
+    "endMs": 18331.8,
+    "timestampMs": 18266.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " we",
+    "startMs": 18331.8,
+    "endMs": 18462.9,
+    "timestampMs": 18397.3,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " should",
+    "startMs": 18462.9,
+    "endMs": 18856.3,
+    "timestampMs": 18659.6,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " learn",
+    "startMs": 18856.3,
+    "endMs": 19184.1,
+    "timestampMs": 19020.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " more",
+    "startMs": 19184.1,
+    "endMs": 19446.3,
+    "timestampMs": 19315.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " about",
+    "startMs": 19446.3,
+    "endMs": 19774.1,
+    "timestampMs": 19610.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " it.",
+    "startMs": 19774.1,
+    "endMs": 20036.3,
+    "timestampMs": 19905.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Absolutely,",
+    "startMs": 20126.3,
+    "endMs": 21380.8,
+    "timestampMs": 20753.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " the",
+    "startMs": 21380.8,
+    "endMs": 21694.4,
+    "timestampMs": 21537.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " more",
+    "startMs": 21694.4,
+    "endMs": 22112.5,
+    "timestampMs": 21903.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " we",
+    "startMs": 22112.5,
+    "endMs": 22321.6,
+    "timestampMs": 22217.0,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " know",
+    "startMs": 22321.6,
+    "endMs": 22739.8,
+    "timestampMs": 22530.7,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " the",
+    "startMs": 22739.8,
+    "endMs": 23053.4,
+    "timestampMs": 22896.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " safer",
+    "startMs": 23053.4,
+    "endMs": 23576.1,
+    "timestampMs": 23314.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " we'll",
+    "startMs": 23576.1,
+    "endMs": 23994.2,
+    "timestampMs": 23785.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " be.",
+    "startMs": 23994.2,
+    "endMs": 24412.4,
+    "timestampMs": 24203.3,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  }
+]

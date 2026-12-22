@@ -1,0 +1,75 @@
+{
+  "engine_used": "bulbul:v4-flash",
+  "voice": "shubh_enhi_ads+sanchita_enhi_companion",
+  "total_duration_sec": 35.286,
+  "master_audio_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261215_azure-outage-indigo-flights/audio/master_audio.m4a",
+  "captions_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261215_azure-outage-indigo-flights/captions.json",
+  "scene_timings": [
+    {
+      "scene_index": 0,
+      "start_sec": 0.0,
+      "duration_sec": 4.731,
+      "speech_duration_sec": 4.641
+    },
+    {
+      "scene_index": 1,
+      "start_sec": 4.731,
+      "duration_sec": 3.406,
+      "speech_duration_sec": 3.406
+    },
+    {
+      "scene_index": 2,
+      "start_sec": 8.137,
+      "duration_sec": 2.27,
+      "speech_duration_sec": 2.27
+    },
+    {
+      "scene_index": 3,
+      "start_sec": 10.407,
+      "duration_sec": 4.541,
+      "speech_duration_sec": 4.541
+    },
+    {
+      "scene_index": 4,
+      "start_sec": 14.948,
+      "duration_sec": 2.649,
+      "speech_duration_sec": 2.649
+    },
+    {
+      "scene_index": 5,
+      "start_sec": 17.597,
+      "duration_sec": 3.117,
+      "speech_duration_sec": 3.027
+    },
+    {
+      "scene_index": 6,
+      "start_sec": 20.714,
+      "duration_sec": 2.236,
+      "speech_duration_sec": 2.146
+    },
+    {
+      "scene_index": 7,
+      "start_sec": 22.949,
+      "duration_sec": 2.718,
+      "speech_duration_sec": 2.718
+    },
+    {
+      "scene_index": 8,
+      "start_sec": 25.667,
+      "duration_sec": 3.495,
+      "speech_duration_sec": 3.495
+    },
+    {
+      "scene_index": 9,
+      "start_sec": 29.162,
+      "duration_sec": 2.718,
+      "speech_duration_sec": 2.718
+    },
+    {
+      "scene_index": 10,
+      "start_sec": 31.88,
+      "duration_sec": 3.406,
+      "speech_duration_sec": 3.406
+    }
+  ]
+}

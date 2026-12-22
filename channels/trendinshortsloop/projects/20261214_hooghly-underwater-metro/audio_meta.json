@@ -1,0 +1,69 @@
+{
+  "engine_used": "bulbul:v4-flash",
+  "voice": "shubh_enhi_ads+sanchita_enhi_companion",
+  "total_duration_sec": 45.151,
+  "master_audio_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsloop/projects/20261214_hooghly-underwater-metro/audio/master_audio.m4a",
+  "captions_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsloop/projects/20261214_hooghly-underwater-metro/captions.json",
+  "scene_timings": [
+    {
+      "scene_index": 0,
+      "start_sec": 0.0,
+      "duration_sec": 4.575,
+      "speech_duration_sec": 4.575
+    },
+    {
+      "scene_index": 1,
+      "start_sec": 4.575,
+      "duration_sec": 2.704,
+      "speech_duration_sec": 2.614
+    },
+    {
+      "scene_index": 2,
+      "start_sec": 7.279,
+      "duration_sec": 4.567,
+      "speech_duration_sec": 4.567
+    },
+    {
+      "scene_index": 3,
+      "start_sec": 11.846,
+      "duration_sec": 3.915,
+      "speech_duration_sec": 3.915
+    },
+    {
+      "scene_index": 4,
+      "start_sec": 15.761,
+      "duration_sec": 3.352,
+      "speech_duration_sec": 3.262
+    },
+    {
+      "scene_index": 5,
+      "start_sec": 19.113,
+      "duration_sec": 3.013,
+      "speech_duration_sec": 2.923
+    },
+    {
+      "scene_index": 6,
+      "start_sec": 22.127,
+      "duration_sec": 6.453,
+      "speech_duration_sec": 6.453
+    },
+    {
+      "scene_index": 7,
+      "start_sec": 28.58,
+      "duration_sec": 7.972,
+      "speech_duration_sec": 7.972
+    },
+    {
+      "scene_index": 8,
+      "start_sec": 36.552,
+      "duration_sec": 6.543,
+      "speech_duration_sec": 6.453
+    },
+    {
+      "scene_index": 9,
+      "start_sec": 43.095,
+      "duration_sec": 2.056,
+      "speech_duration_sec": 2.056
+    }
+  ]
+}

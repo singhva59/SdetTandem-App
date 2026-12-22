@@ -1,0 +1,57 @@
+{
+  "engine_used": "bulbul:v4-flash",
+  "voice": "shubh_enhi_companion+sanchita_enhi_companion",
+  "total_duration_sec": 35.245,
+  "master_audio_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261219_sentry-secret-wars-theory-doomsday/audio/master_audio.m4a",
+  "captions_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261219_sentry-secret-wars-theory-doomsday/captions.json",
+  "scene_timings": [
+    {
+      "scene_index": 0,
+      "start_sec": 0.0,
+      "duration_sec": 5.232,
+      "speech_duration_sec": 5.142
+    },
+    {
+      "scene_index": 1,
+      "start_sec": 5.232,
+      "duration_sec": 5.124,
+      "speech_duration_sec": 5.034
+    },
+    {
+      "scene_index": 2,
+      "start_sec": 10.356,
+      "duration_sec": 3.467,
+      "speech_duration_sec": 3.377
+    },
+    {
+      "scene_index": 3,
+      "start_sec": 13.823,
+      "duration_sec": 4.728,
+      "speech_duration_sec": 4.638
+    },
+    {
+      "scene_index": 4,
+      "start_sec": 18.551,
+      "duration_sec": 4.303,
+      "speech_duration_sec": 4.213
+    },
+    {
+      "scene_index": 5,
+      "start_sec": 22.855,
+      "duration_sec": 3.803,
+      "speech_duration_sec": 3.713
+    },
+    {
+      "scene_index": 6,
+      "start_sec": 26.658,
+      "duration_sec": 2.782,
+      "speech_duration_sec": 2.692
+    },
+    {
+      "scene_index": 7,
+      "start_sec": 29.44,
+      "duration_sec": 5.805,
+      "speech_duration_sec": 5.805
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "channel_id": "trendinshortsdaily",
+  "video_file": "Zero API Mock Mode Smoke Test For Daily Shorts Pipeline.mp4",
+  "thumbnail_file": "thumbnail.jpg",
+  "youtube_title": "Zero API Mock Mode Smoke Test For Daily Shorts Pipeline",
+  "youtube_description": "Deterministic smoke test verification for: India Digital Infrastructure Update: Mock Smoke Test Topic. Validates Remotion rendering and programmatic QA with zero cloud quota usage. #Tech #Automation",
+  "tags": [
+    "Zero API Test",
+    "Shorts Automation",
+    "Remotion",
+    "India Tech",
+    "Smoke Test"
+  ],
+  "category_id": "27",
+  "default_language": "hi",
+  "contains_synthetic_media": true,
+  "privacy_status": "dry_run",
+  "source_label": "Mock Fixture",
+  "format": "2-character-qa-signal_vs_noise",
+  "voices": [
+    "sarvam:mock-tts:mock:curious+mock:explainer"
+  ],
+  "pinned_comment": "Mock mode smoke test verification comment.",
+  "story": {
+    "cluster_id": "20261217_mock-smoke-test",
+    "slug": "mock-smoke-test",
+    "is_mock": true,
+    "category": "tech",
+    "headline": "India Digital Infrastructure Update: Mock Smoke Test Topic",
+    "canonical_url": "https://example.com/mock-metro-tech",
+    "sources": [
+      "Mock Fixture"
+    ],
+    "keywords": [
+      "Zero API Test",
+      "Shorts Automation",
+      "Remotion",
+      "India Tech",
+      "Smoke Test"
+    ]
+  }
+}

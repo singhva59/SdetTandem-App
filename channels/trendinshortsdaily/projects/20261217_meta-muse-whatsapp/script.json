@@ -1,0 +1,117 @@
+{
+  "hook_kicker": "",
+  "hook_line_1": "",
+  "hook_line_2": "",
+  "bottom_pill": "",
+  "thumbnail_headline": "Muse AI India",
+  "category_id": "27",
+  "youtube_title": "Meta Muse on WhatsApp",
+  "youtube_description": "Meta launches Muse AI in India. What does it mean for WhatsApp users? Can AI agents replace human support? #MuseAI #WhatsAppIndia #TechNews",
+  "tags": [
+    "Meta",
+    "Muse AI",
+    "WhatsApp",
+    "India",
+    "AI agents",
+    "Tech News"
+  ],
+  "pinned_comment": "Will AI agents replace human support on WhatsApp?",
+  "archetype": {
+    "id": "signal_vs_noise",
+    "accent_hex": "#FCC934"
+  },
+  "story": {
+    "cluster_id": "20261217_meta-muse-whatsapp",
+    "slug": "meta-muse-whatsapp",
+    "is_mock": false,
+    "category": "tech",
+    "headline": "Meta Brings Muse AI to India",
+    "canonical_url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "sources": [
+      "Google News India Business"
+    ],
+    "keywords": [
+      "Meta",
+      "Muse AI",
+      "WhatsApp",
+      "India",
+      "AI agents"
+    ]
+  },
+  "scenes": [
+    {
+      "speaker": "curious",
+      "narration": "क्या Muse AI व्हाट्सएप पर इंस्टिंक्ट को रिप्लेस करेगा?",
+      "caption_en": "Will Muse AI replace Instinct?",
+      "visual_mode": "local_image",
+      "local_asset": "scene_01.jpg",
+      "visual_query": "Rohan in a blue shirt, looking at his phone with a surprised expression",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "मेटा ने इंस्टिंक्ट को व्हाट्सएप से हटा दिया है",
+      "caption_en": "Meta removed Instinct from WhatsApp",
+      "visual_mode": "local_image",
+      "local_asset": "scene_02.jpg",
+      "visual_query": "Aanya in a teal dress, holding a tablet with a WhatsApp screen",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "curious",
+      "narration": "तो क्या होगा म्यूज़ एआई का काम?",
+      "caption_en": "What will Muse AI do?",
+      "visual_mode": "local_image",
+      "local_asset": "scene_03.jpg",
+      "visual_query": "Rohan in a blue shirt, looking at his phone with a curious expression",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "म्यूज़ एआई यूज़र्स को ट्रैवल, फ़ूड ऑर्डर और यूपीआई पेमेंट में मदद करेगा",
+      "caption_en": "Muse AI will help with travel, food orders, and UPI payments",
+      "visual_mode": "local_image",
+      "local_asset": "scene_04.jpg",
+      "visual_query": "Aanya in a teal dress, holding a phone with a travel app screen",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "curious",
+      "narration": "क्या यह व्हाट्सएप यूज़र्स के लिए फ़ायदेमंद होगा?",
+      "caption_en": "Will it benefit WhatsApp users?",
+      "visual_mode": "local_image",
+      "local_asset": "scene_05.jpg",
+      "visual_query": "Rohan in a blue shirt, looking at his phone with a thinking expression",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "हाँ, म्यूज़ एआई व्हाट्सएप यूज़र्स को अधिक सुविधा प्रदान करेगा",
+      "caption_en": "Yes, Muse AI will provide more convenience",
+      "visual_mode": "local_image",
+      "local_asset": "scene_06.jpg",
+      "visual_query": "Aanya in a teal dress, holding a phone with a WhatsApp screen",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "curious",
+      "narration": "तो हमें क्या करना होगा?",
+      "caption_en": "What do we need to do?",
+      "visual_mode": "local_image",
+      "local_asset": "scene_07.jpg",
+      "visual_query": "Rohan in a blue shirt, looking at his phone with a questioning expression",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "आपको बस म्यूज़ एआई को व्हाट्सएप पर एक्सेस करना होगा",
+      "caption_en": "You just need to access Muse AI on WhatsApp",
+      "visual_mode": "local_image",
+      "local_asset": "scene_08.jpg",
+      "visual_query": "Aanya in a teal dress, holding a phone with a WhatsApp screen",
+      "motion_effect": "zoom_in"
+    }
+  ],
+  "channel_id": "trendinshortsdaily",
+  "channel_handle": "@trendinshortsdaily"
+}

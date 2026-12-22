@@ -1,0 +1,201 @@
+name: Daily Short — @trendinshortsloop
+
+on:
+  schedule:
+    # 16:20 IST (10:50 UTC): staggered 20m after @trendinshortsdaily; publishes scheduled for 20:00 IST release
+    - cron: "50 10 * * *"
+  workflow_dispatch:
+    inputs:
+      publish_mode:
+        description: "Upload visibility for manual build runs"
+        required: true
+        default: "dry_run"
+        type: choice
+        options:
+          - dry_run
+          - unlisted
+          - scheduled
+          - public
+      topic:
+        description: "Optional custom Everyday Paradox topic (blank = auto-discover)"
+        required: false
+        default: ""
+        type: string
+      mock_ai:
+        description: "Zero-API mock mode (dry_run only: 0 Cloudflare/Sarvam/Gemini/YouTube calls)"
+        required: true
+        default: false
+        type: boolean
+      llm_provider:
+        description: "Script LLM provider"
+        required: true
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - cloudflare
+          - gemini
+          - groq
+      image_provider:
+        description: "Scene illustration provider"
+        required: true
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - cloudflare
+          - gemini
+      force:
+        description: "Bypass same-day duplicate upload guard"
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-trendinshortsloop
+  cancel-in-progress: false
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      CHANNEL_ID: trendinshortsloop
+      SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_LOOP }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup machine & pipeline dependencies
+        uses: ./.github/actions/setup-runner
+        with:
+          install-node: "true"
+          install-remotion: "true"
+          pip-extras: ".[full,dev]"
+          cache-tag: "full-dev"
+
+      - name: Resolve run parameters
+        id: cfg
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            echo "privacy=scheduled" >> "$GITHUB_OUTPUT"
+            echo "llm_provider=auto" >> "$GITHUB_OUTPUT"
+            echo "image_provider=auto" >> "$GITHUB_OUTPUT"
+            echo "extra_flags=--auto-scheduled --allow-next-day" >> "$GITHUB_OUTPUT"
+          else
+            if [ "${{ inputs.mock_ai }}" = "true" ] && [ "${{ inputs.publish_mode }}" != "dry_run" ]; then
+              echo "mock_ai=true requires publish_mode=dry_run" >&2
+              exit 1
+            fi
+            EXTRA=""
+            if [ "${{ inputs.publish_mode }}" = "scheduled" ] || [ "${{ inputs.publish_mode }}" = "public" ]; then
+              EXTRA="--auto-scheduled"
+              if [ "${{ inputs.publish_mode }}" = "scheduled" ]; then
+                EXTRA="$EXTRA --allow-next-day"
+              fi
+            fi
+            if [ "${{ inputs.mock_ai }}" = "true" ]; then
+              EXTRA="$EXTRA --mock-ai"
+            fi
+            if [ "${{ inputs.force }}" = "true" ]; then
+              EXTRA="$EXTRA --force"
+            fi
+            echo "privacy=${{ inputs.publish_mode }}" >> "$GITHUB_OUTPUT"
+            echo "llm_provider=${{ inputs.llm_provider }}" >> "$GITHUB_OUTPUT"
+            echo "image_provider=${{ inputs.image_provider }}" >> "$GITHUB_OUTPUT"
+            echo "extra_flags=$EXTRA" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run unit tests
+        run: PYTHONPATH=. pytest -q
+
+      - name: Stage 1 — Discover topic
+        env:
+          MANUAL_TOPIC: ${{ inputs.topic }}
+        run: |
+          PYTHONPATH=. python -m src.pipeline.run_daily \
+            --channel trendinshortsloop \
+            --stage discover \
+            --topic "$MANUAL_TOPIC" \
+            --privacy "${{ steps.cfg.outputs.privacy }}" \
+            ${{ steps.cfg.outputs.extra_flags }}
+
+      - name: Stage 2 — Generate Hinglish script
+        run: |
+          PYTHONPATH=. python -m src.pipeline.run_daily \
+            --channel trendinshortsloop \
+            --stage script \
+            --llm-provider "${{ steps.cfg.outputs.llm_provider }}" \
+            ${{ steps.cfg.outputs.extra_flags }}
+
+      - name: Stage 3 — Synthesize Sarvam TTS audio
+        run: PYTHONPATH=. python -m src.pipeline.run_daily --channel trendinshortsloop --stage tts ${{ steps.cfg.outputs.extra_flags }}
+
+      - name: Stage 4 — Generate 2D Ghibli visuals
+        run: |
+          PYTHONPATH=. python -m src.pipeline.run_daily \
+            --channel trendinshortsloop \
+            --stage visuals \
+            --image-provider "${{ steps.cfg.outputs.image_provider }}" \
+            ${{ steps.cfg.outputs.extra_flags }}
+
+      - name: Stage 5 — Render Remotion 9:16 video & thumbnail
+        run: PYTHONPATH=. python -m src.pipeline.run_daily --channel trendinshortsloop --stage render ${{ steps.cfg.outputs.extra_flags }}
+
+      - name: Stage 6 — Run Programmatic & Vision QA
+        run: PYTHONPATH=. python -m src.pipeline.run_daily --channel trendinshortsloop --stage qa ${{ steps.cfg.outputs.extra_flags }}
+
+      - name: Stage 7 — Publish / schedule (20:00 IST) & notify
+        run: |
+          PYTHONPATH=. python -m src.pipeline.run_daily \
+            --channel trendinshortsloop \
+            --stage publish \
+            --privacy "${{ steps.cfg.outputs.privacy }}" \
+            --publish-at-ist 20:00 \
+            ${{ steps.cfg.outputs.extra_flags }}
+
+      - name: Upload QA frames and metadata artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: trendinshortsloop-run-${{ github.run_id }}
+          retention-days: 14
+          path: |
+            channels/trendinshortsloop/projects/*/qa_frames/
+            channels/trendinshortsloop/projects/*/qa_report.json
+            channels/trendinshortsloop/projects/*/metadata.json
+            channels/trendinshortsloop/projects/*/publish_result.json
+
+      - name: Persist lightweight state to repository
+        if: success() && (github.event_name == 'schedule' || inputs.publish_mode != 'dry_run')
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add channels/trendinshortsloop/state/published_history.json \
+                  channels/trendinshortsloop/state/topic_candidates.json \
+                  channels/trendinshortsloop/projects/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(loop): record trendinshortsloop state [skip ci]"
+            git push
+          fi
+
+      - name: Notify
+        if: always()
+        run: |
+          if [ "${{ job.status }}" = "success" ]; then
+            echo "[NOTIFY] Success preview dispatched in Stage 7."
+          else
+            PYTHONPATH=. python -m src.pipeline.notify --channel trendinshortsloop --failure "trendinshortsloop run failed (${{ job.status }})"
+          fi

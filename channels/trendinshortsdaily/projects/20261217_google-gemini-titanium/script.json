@@ -1,0 +1,116 @@
+{
+  "hook_kicker": "",
+  "hook_line_1": "",
+  "hook_line_2": "",
+  "bottom_pill": "",
+  "thumbnail_headline": "Google Gemini",
+  "category_id": "27",
+  "youtube_title": "Google Gemini: 140 Chrome खामियाँ",
+  "youtube_description": "Google का Gemini Titanium मॉडल ने 140 नए Chrome खामियाँ ढूंढे! क्या आपका डेटा सुरक्षित है? #GoogleGemini #ChromeFlaws #CyberSecurity",
+  "tags": [
+    "Google Gemini",
+    "Chrome Flaws",
+    "Cyber Security",
+    "Artificial Intelligence",
+    "Machine Learning"
+  ],
+  "pinned_comment": "क्या Gemini Titanium से आपका डेटा सुरक्षित है? 🤔",
+  "archetype": {
+    "id": "signal_vs_noise",
+    "accent_hex": "#FCC934"
+  },
+  "story": {
+    "cluster_id": "20261217_google-gemini-titanium",
+    "slug": "google-gemini-titanium",
+    "is_mock": false,
+    "category": "tech",
+    "headline": "Google Gemini Titanium Found 140 Hidden Flaws in Chromium",
+    "canonical_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTDJuUzhncl94ME9tZm16NGloWVhjdXVLd0ZWZXgwWW1JRE1BRl9UZ2dtbjRyQkRJX0Jzd1ZTbEJyb25ScExobmFmdkVFUENONWZaSTEzMnhjWUdreGlvU19fSUNJQ3dMS2NCZzFmVV9ucDYtUlVBN3hPTmZjM0NWY2NNZHNqY2ZVWXJyU0tRM2M3aUdUWnl3?oc=5",
+    "sources": [
+      "Google News India Tech"
+    ],
+    "keywords": [
+      "Google Gemini",
+      "Chrome Flaws",
+      "Cyber Security",
+      "Artificial Intelligence",
+      "Machine Learning"
+    ]
+  },
+  "scenes": [
+    {
+      "speaker": "curious",
+      "narration": "नया Google Gemini Titanium मॉडल ने 140 Chrome खामियाँ ढूंढे!",
+      "caption_en": "New Google model finds 140 Chrome flaws",
+      "visual_mode": "local_image",
+      "local_asset": "scene_01.jpg",
+      "visual_query": "young Indian man Rohan in olive jacket looking worried at his laptop screen with a Chrome browser window open",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "Gemini Titanium एक AI मॉडल है जो साइबर हमलों को रोकने में मदद करता है",
+      "caption_en": "Gemini Titanium is an AI model",
+      "visual_mode": "local_image",
+      "local_asset": "scene_02.jpg",
+      "visual_query": "young Indian woman Aanya in teal blazer explaining with a whiteboard and a diagram of AI model",
+      "motion_effect": "zoom_out"
+    },
+    {
+      "speaker": "curious",
+      "narration": "क्या यह मॉडल मेरे डेटा को सुरक्षित रख सकता है?",
+      "caption_en": "Can it keep my data safe?",
+      "visual_mode": "local_image",
+      "local_asset": "scene_03.jpg",
+      "visual_query": "Rohan looking concerned and holding his phone with a lock screen",
+      "motion_effect": "pan_left"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "हाँ, Gemini Titanium मॉडल साइबर हमलों को रोकने में मदद कर सकता है",
+      "caption_en": "Yes, it can help prevent cyber attacks",
+      "visual_mode": "local_image",
+      "local_asset": "scene_04.jpg",
+      "visual_query": "Aanya smiling and holding a shield with a Chrome logo on it",
+      "motion_effect": "pan_right"
+    },
+    {
+      "speaker": "curious",
+      "narration": "कितनी खामियाँ मिली हैं?",
+      "caption_en": "How many flaws were found?",
+      "visual_mode": "local_image",
+      "local_asset": "scene_05.jpg",
+      "visual_query": "Rohan looking at a report with a number 140 on it",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "140 नए Chrome खामियाँ मिली हैं",
+      "caption_en": "140 new Chrome flaws were found",
+      "visual_mode": "local_image",
+      "local_asset": "scene_06.jpg",
+      "visual_query": "Aanya explaining with a graph showing the number of flaws",
+      "motion_effect": "zoom_out"
+    },
+    {
+      "speaker": "curious",
+      "narration": "क्या मुझे अपना ब्राउज़र अपडेट करना चाहिए?",
+      "caption_en": "Should I update my browser?",
+      "visual_mode": "local_image",
+      "local_asset": "scene_07.jpg",
+      "visual_query": "Rohan looking at his laptop screen with a Chrome update notification",
+      "motion_effect": "pan_left"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "हाँ, अपना ब्राउज़र अपडेट करना एक अच्छा विचार है",
+      "caption_en": "Yes, updating your browser is a good idea",
+      "visual_mode": "local_image",
+      "local_asset": "scene_08.jpg",
+      "visual_query": "Aanya smiling and giving a thumbs up",
+      "motion_effect": "pan_right"
+    }
+  ],
+  "channel_id": "trendinshortsdaily",
+  "channel_handle": "@trendinshortsdaily"
+}

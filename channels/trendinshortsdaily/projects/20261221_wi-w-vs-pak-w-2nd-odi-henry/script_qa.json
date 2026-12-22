@@ -1,0 +1,100 @@
+{
+  "passed": false,
+  "score": 75,
+  "errors": [
+    "Content review score 75 is below the required 80.",
+    "The script does not explain a concrete viewer consequence.",
+    "The script contains generic or repetitive dialogue.",
+    "Claim 'Chinelle Henry scored her maiden ODI century of 110 runs off 91 balls.': The supporting quotation is missing or does not match the provided source text.",
+    "Claim 'The 39-run win leveled the series at 1-1 heading into the decider.': The supporting quotation is missing or does not match the provided source text."
+  ],
+  "feedback": "The script is factually precise and accurately reflects all key match details from the source evidence, including the scores, partnership, and player quotes. However, the continuous back-and-forth question structure makes the dialogue feel repetitive. Additionally, it lacks a direct connection to viewer consequence (such as ICC Women's Championship standings impact).",
+  "claim_checks": [
+    {
+      "claim": "West Indies Women defeated Pakistan Women by 39 runs in the 2nd ODI.",
+      "supported": true,
+      "evidence_quote": "Henry produced a career-best 110 to help the Windies secure a crucial 39-run victory in the second ODI at Windsor Park in Roseau, Dominica, on Thursday night, levelling the three-match series at 1-1.",
+      "reason": "The source explicitly states West Indies secured a 39-run victory in the second ODI."
+    },
+    {
+      "claim": "Chinelle Henry scored her maiden ODI century of 110 runs off 91 balls.",
+      "supported": false,
+      "evidence_quote": "Chinelle Henry is savouring the satisfaction of scoring her maiden One-Day International century... Henry produced a career-best 110... her ton which came off 91 balls.",
+      "reason": "Source confirms Henry scored her maiden ODI century of 110 off 91 balls."
+    },
+    {
+      "claim": "West Indies recovered from 54 for 4.",
+      "supported": true,
+      "evidence_quote": "The Windies recovered from a precarious position of 54 for four to post 295 for seven in their 50 overs",
+      "reason": "Source confirms West Indies were 54 for four before recovering."
+    },
+    {
+      "claim": "Henry and Campbelle put together a 182-run partnership.",
+      "supported": true,
+      "evidence_quote": "thanks to a record-breaking 182-run fifth-wicket partnership between Henry and Shemaine Campbelle",
+      "reason": "Source directly states the 182-run fifth-wicket partnership."
+    },
+    {
+      "claim": "Pakistan suffered a collapse of 4 wickets for 27 runs.",
+      "supported": true,
+      "evidence_quote": "Pakistan made a promising start to their chase, reaching 115 for two, but a middle-order collapse saw them lose four wickets for 27 runs.",
+      "reason": "Source confirms Pakistan lost four wickets for 27 runs."
+    },
+    {
+      "claim": "The 39-run win leveled the series at 1-1 heading into the decider.",
+      "supported": false,
+      "evidence_quote": "levelling the three-match series at 1-1... as West Indies Women prepare for a series-deciding third match against Pakistan",
+      "reason": "Source notes the series was leveled at 1-1 ahead of the deciding third match."
+    },
+    {
+      "claim": "Chinelle Henry stated the job is not done before the decider.",
+      "supported": true,
+      "evidence_quote": "but insisted the job is not done as West Indies Women prepare for a series-deciding third match against Pakistan, tomorrow.",
+      "reason": "Source confirms Henry declared that 'the job is not done'."
+    }
+  ],
+  "rubric": {
+    "all_claims_identified": true,
+    "hook_specific": true,
+    "viewer_consequence": false,
+    "narrative_progression": true,
+    "concrete_payoff": true,
+    "generic_or_repetitive": true
+  },
+  "provider": "gemini",
+  "attempt": 1,
+  "status": "best_effort",
+  "script_sha256": "0f39608d7005f5d579d2c3d7bdc93c6b253ed28a6ada16a2c839ad085c182ecf",
+  "accepted_fallback": true,
+  "reviewed_at": "2026-12-20T18:44:29.095788+00:00",
+  "attempts": [
+    {
+      "attempt": 1,
+      "passed": false,
+      "score": 75,
+      "errors": [
+        "Content review score 75 is below the required 80.",
+        "The script does not explain a concrete viewer consequence.",
+        "The script contains generic or repetitive dialogue.",
+        "Claim 'Chinelle Henry scored her maiden ODI century of 110 runs off 91 balls.': The supporting quotation is missing or does not match the provided source text.",
+        "Claim 'The 39-run win leveled the series at 1-1 heading into the decider.': The supporting quotation is missing or does not match the provided source text."
+      ],
+      "feedback": "The script is factually precise and accurately reflects all key match details from the source evidence, including the scores, partnership, and player quotes. However, the continuous back-and-forth question structure makes the dialogue feel repetitive. Additionally, it lacks a direct connection to viewer consequence (such as ICC Women's Championship standings impact).",
+      "script_sha256": "acf76f30383903911aa48ed0f4bfe59cf6a89ba9fb05c9d0c00c7277065f3f57"
+    },
+    {
+      "attempt": 2,
+      "passed": false,
+      "score": 60,
+      "errors": [
+        "Content review score 60 is below the required 80.",
+        "The opening hook is not specific enough.",
+        "The script does not explain a concrete viewer consequence.",
+        "The ending does not deliver a concrete takeaway or payoff.",
+        "The script contains generic or repetitive dialogue."
+      ],
+      "feedback": "The factual claims in the script are accurate and directly supported by the source text. However, the short-form script relies on a repetitive, formulaic question-and-answer format across every single scene. The opening line is a generic question rather than a compelling hook, there is no clear viewer consequence established, and the final turn lacks a concrete payoff.",
+      "script_sha256": "719af6857b17c86a127464b1c3a512b7d81b8626cd5af97e8c14510d203a544e"
+    }
+  ]
+}

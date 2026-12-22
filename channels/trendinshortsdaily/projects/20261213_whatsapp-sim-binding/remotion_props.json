@@ -1,0 +1,796 @@
+{
+  "total_duration_sec": 32.9,
+  "audio_rel": "run/master_audio.m4a",
+  "captions": [
+    {
+      "text": "Wait!",
+      "startMs": 0.0,
+      "endMs": 753.4,
+      "timestampMs": 376.7,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Will",
+      "startMs": 753.4,
+      "endMs": 1255.6,
+      "timestampMs": 1004.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " WhatsApp",
+      "startMs": 1255.6,
+      "endMs": 2260.1,
+      "timestampMs": 1757.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " stop",
+      "startMs": 2260.1,
+      "endMs": 2762.3,
+      "timestampMs": 2511.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " without",
+      "startMs": 2762.3,
+      "endMs": 3287.8,
+      "timestampMs": 3025.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " a",
+      "startMs": 3287.8,
+      "endMs": 3437.9,
+      "timestampMs": 3362.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " SIM",
+      "startMs": 3437.9,
+      "endMs": 3663.1,
+      "timestampMs": 3550.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " from",
+      "startMs": 3663.1,
+      "endMs": 3963.3,
+      "timestampMs": 3813.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Jan",
+      "startMs": 3963.3,
+      "endMs": 4188.5,
+      "timestampMs": 4075.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " 1?",
+      "startMs": 4188.5,
+      "endMs": 4488.8,
+      "timestampMs": 4338.6,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " DoT's",
+      "startMs": 4578.8,
+      "endMs": 5065.3,
+      "timestampMs": 4822.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " SIM-binding",
+      "startMs": 5065.3,
+      "endMs": 6281.7,
+      "timestampMs": 5673.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " rule",
+      "startMs": 6281.7,
+      "endMs": 6768.2,
+      "timestampMs": 6524.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " is",
+      "startMs": 6768.2,
+      "endMs": 7011.5,
+      "timestampMs": 6889.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " coming,",
+      "startMs": 7011.5,
+      "endMs": 7984.6,
+      "timestampMs": 7498.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " with",
+      "startMs": 7984.6,
+      "endMs": 8471.1,
+      "timestampMs": 8227.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " a",
+      "startMs": 8471.1,
+      "endMs": 8714.4,
+      "timestampMs": 8592.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " twist!",
+      "startMs": 8714.4,
+      "endMs": 9565.8,
+      "timestampMs": 9140.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " It",
+      "startMs": 9565.8,
+      "endMs": 9769.0,
+      "timestampMs": 9667.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " targets",
+      "startMs": 9769.0,
+      "endMs": 10480.1,
+      "timestampMs": 10124.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " digital",
+      "startMs": 10480.1,
+      "endMs": 11191.2,
+      "timestampMs": 10835.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " arrest",
+      "startMs": 11191.2,
+      "endMs": 11800.7,
+      "timestampMs": 11496.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " &",
+      "startMs": 11800.7,
+      "endMs": 12003.9,
+      "timestampMs": 11902.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " cyber",
+      "startMs": 12003.9,
+      "endMs": 12511.9,
+      "timestampMs": 12257.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " scams,",
+      "startMs": 12511.9,
+      "endMs": 13223.0,
+      "timestampMs": 12867.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " blocking",
+      "startMs": 13223.0,
+      "endMs": 13841.5,
+      "timestampMs": 13532.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " frauds",
+      "startMs": 13841.5,
+      "endMs": 14305.4,
+      "timestampMs": 14073.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " running",
+      "startMs": 14305.4,
+      "endMs": 14846.7,
+      "timestampMs": 14576.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " your",
+      "startMs": 14846.7,
+      "endMs": 15155.9,
+      "timestampMs": 15001.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " number",
+      "startMs": 15155.9,
+      "endMs": 15619.8,
+      "timestampMs": 15387.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " from",
+      "startMs": 15619.8,
+      "endMs": 15929.1,
+      "timestampMs": 15774.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " abroad.",
+      "startMs": 15929.1,
+      "endMs": 16547.7,
+      "timestampMs": 16238.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Wait,",
+      "startMs": 16637.7,
+      "endMs": 17007.2,
+      "timestampMs": 16822.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " will",
+      "startMs": 17007.2,
+      "endMs": 17253.5,
+      "timestampMs": 17130.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " my",
+      "startMs": 17253.5,
+      "endMs": 17376.7,
+      "timestampMs": 17315.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " old",
+      "startMs": 17376.7,
+      "endMs": 17561.4,
+      "timestampMs": 17469.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " WhatsApp",
+      "startMs": 17561.4,
+      "endMs": 18054.1,
+      "timestampMs": 17807.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " and",
+      "startMs": 18054.1,
+      "endMs": 18238.8,
+      "timestampMs": 18146.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Web",
+      "startMs": 18238.8,
+      "endMs": 18423.6,
+      "timestampMs": 18331.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " log",
+      "startMs": 18423.6,
+      "endMs": 18608.3,
+      "timestampMs": 18515.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " out?",
+      "startMs": 18608.3,
+      "endMs": 18916.2,
+      "timestampMs": 18762.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " No!",
+      "startMs": 19006.2,
+      "endMs": 19428.1,
+      "timestampMs": 19217.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " From",
+      "startMs": 19428.1,
+      "endMs": 19850.0,
+      "timestampMs": 19639.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Jan",
+      "startMs": 19850.0,
+      "endMs": 20166.5,
+      "timestampMs": 20008.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " 1,",
+      "startMs": 20166.5,
+      "endMs": 20588.4,
+      "timestampMs": 20377.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " 2027,",
+      "startMs": 20588.4,
+      "endMs": 21221.3,
+      "timestampMs": 20904.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " only",
+      "startMs": 21221.3,
+      "endMs": 21643.2,
+      "timestampMs": 21432.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " NEW",
+      "startMs": 21643.2,
+      "endMs": 21959.6,
+      "timestampMs": 21801.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " accounts",
+      "startMs": 21959.6,
+      "endMs": 22803.4,
+      "timestampMs": 22381.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " need",
+      "startMs": 22803.4,
+      "endMs": 23225.3,
+      "timestampMs": 23014.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " it.",
+      "startMs": 23225.3,
+      "endMs": 23647.3,
+      "timestampMs": 23436.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Existing",
+      "startMs": 23647.3,
+      "endMs": 24175.5,
+      "timestampMs": 23911.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " users",
+      "startMs": 24175.5,
+      "endMs": 24505.7,
+      "timestampMs": 24340.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " stay",
+      "startMs": 24505.7,
+      "endMs": 24769.8,
+      "timestampMs": 24637.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " safe",
+      "startMs": 24769.8,
+      "endMs": 25033.9,
+      "timestampMs": 24901.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " from",
+      "startMs": 25033.9,
+      "endMs": 25298.0,
+      "timestampMs": 25166.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " sudden",
+      "startMs": 25298.0,
+      "endMs": 25694.2,
+      "timestampMs": 25496.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " lockouts,",
+      "startMs": 25694.2,
+      "endMs": 26354.5,
+      "timestampMs": 26024.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " unless",
+      "startMs": 26354.5,
+      "endMs": 26920.5,
+      "timestampMs": 26637.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " suspicious",
+      "startMs": 26920.5,
+      "endMs": 27863.8,
+      "timestampMs": 27392.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " logins",
+      "startMs": 27863.8,
+      "endMs": 28429.8,
+      "timestampMs": 28146.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " log",
+      "startMs": 28429.8,
+      "endMs": 28712.8,
+      "timestampMs": 28571.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " out",
+      "startMs": 28712.8,
+      "endMs": 28995.8,
+      "timestampMs": 28854.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " WhatsApp",
+      "startMs": 28995.8,
+      "endMs": 29750.4,
+      "timestampMs": 29373.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Web!",
+      "startMs": 29750.4,
+      "endMs": 30222.1,
+      "timestampMs": 29986.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Wait,",
+      "startMs": 30312.1,
+      "endMs": 30715.8,
+      "timestampMs": 30513.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " will",
+      "startMs": 30715.8,
+      "endMs": 30985.0,
+      "timestampMs": 30850.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " this",
+      "startMs": 30985.0,
+      "endMs": 31254.1,
+      "timestampMs": 31119.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " really",
+      "startMs": 31254.1,
+      "endMs": 31657.9,
+      "timestampMs": 31456.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " stop",
+      "startMs": 31657.9,
+      "endMs": 31927.0,
+      "timestampMs": 31792.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " scammers?",
+      "startMs": 31927.0,
+      "endMs": 32599.9,
+      "timestampMs": 32263.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    }
+  ],
+  "hook_kicker": "INDIA TECH",
+  "hook_line_1": "",
+  "hook_line_2": "",
+  "bottom_pill": "",
+  "headline": "DoT issues graded SIM-binding guidelines for WhatsApp and Telegram",
+  "source_label": "DoT India / Times of India",
+  "accent_hex": "#12B5CB",
+  "thumbnail_headline": "No SIM, No WhatsApp from Jan 1?",
+  "channel_handle": "@trendinshortsdaily",
+  "scenes": [
+    {
+      "scene_index": 0,
+      "speaker": "curious",
+      "narration": "Wait! \u0915\u094d\u092f\u093e 1 January \u0938\u0947 \u092c\u093f\u0928\u093e SIM \u0915\u0947",
+      "start_sec": 0.0,
+      "duration_sec": 2.762,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_whatsapp-sim-binding/media/sim_01.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "INDIA TECH",
+      "card_label": "Wait! \u0915\u094d\u092f\u093e 1 January \u0938\u0947 \u092c\u093f\u0928\u093e SIM \u0915\u0947",
+      "credit": "",
+      "asset_rel": "run/sim_01.jpg"
+    },
+    {
+      "scene_index": 1,
+      "speaker": "curious",
+      "narration": "WhatsApp \u092c\u0902\u0926 \u0939\u094b\u0928\u0947 \u0935\u093e\u0932\u093e \u0939\u0948?",
+      "start_sec": 2.762,
+      "duration_sec": 1.816,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_whatsapp-sim-binding/media/sim_02.jpg",
+      "motion_effect": "zoom_out",
+      "card_stat": "INDIA TECH",
+      "card_label": "WhatsApp \u092c\u0902\u0926 \u0939\u094b\u0928\u0947 \u0935\u093e\u0932\u093e \u0939\u0948?",
+      "credit": "",
+      "asset_rel": "run/sim_02.jpg"
+    },
+    {
+      "scene_index": 2,
+      "speaker": "explainer",
+      "narration": "DoT \u0915\u093e SIM-binding rule \u0906 \u0924\u094b \u0930\u0939\u093e \u0939\u0948, \u092a\u0930 \u090f\u0915 \u092c\u0921\u093c\u093e twist \u0939\u0948!",
+      "start_sec": 4.579,
+      "duration_sec": 4.987,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_whatsapp-sim-binding/media/sim_03.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "INDIA TECH",
+      "card_label": "DoT \u0915\u093e SIM-binding rule \u0906 \u0924\u094b \u0930\u0939\u093e \u0939\u0948, \u092a\u0930 \u090f\u0915 \u092c\u0921\u093c\u093e twist \u0939\u0948!",
+      "credit": "",
+      "asset_rel": "run/sim_03.jpg"
+    },
+    {
+      "scene_index": 3,
+      "speaker": "explainer",
+      "narration": "\u092f\u0939 rule digital arrest \u0914\u0930 cyber scams \u0930\u094b\u0915\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u0939\u0948,",
+      "start_sec": 9.566,
+      "duration_sec": 3.657,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_whatsapp-sim-binding/media/sim_04.jpg",
+      "motion_effect": "pan_right",
+      "card_stat": "INDIA TECH",
+      "card_label": "\u092f\u0939 rule digital arrest \u0914\u0930 cyber scams \u0930\u094b\u0915\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u0939\u0948,",
+      "credit": "",
+      "asset_rel": "run/sim_04.jpg"
+    },
+    {
+      "scene_index": 4,
+      "speaker": "explainer",
+      "narration": "\u0924\u093e\u0915\u093f \u0915\u094b\u0908 \u092c\u093f\u0928\u093e SIM, \u092c\u093e\u0939\u0930 \u092c\u0948\u0920\u0915\u0930 \u0906\u092a\u0915\u093e number \u0928 \u091a\u0932\u093e\u090f\u0964",
+      "start_sec": 13.223,
+      "duration_sec": 3.415,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_whatsapp-sim-binding/media/sim_05.jpg",
+      "motion_effect": "pan_left",
+      "card_stat": "INDIA TECH",
+      "card_label": "\u0924\u093e\u0915\u093f \u0915\u094b\u0908 \u092c\u093f\u0928\u093e SIM, \u092c\u093e\u0939\u0930 \u092c\u0948\u0920\u0915\u0930 \u0906\u092a\u0915\u093e number \u0928 \u091a\u0932\u093e\u090f\u0964",
+      "credit": "",
+      "asset_rel": "run/sim_05.jpg"
+    },
+    {
+      "scene_index": 5,
+      "speaker": "curious",
+      "narration": "\u0924\u094b \u0915\u094d\u092f\u093e \u092e\u0947\u0930\u093e \u092a\u0941\u0930\u093e\u0928\u093e WhatsApp \u0914\u0930 Web logout \u0939\u094b \u091c\u093e\u090f\u0917\u093e?",
+      "start_sec": 16.638,
+      "duration_sec": 2.369,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_whatsapp-sim-binding/media/sim_06.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "INDIA TECH",
+      "card_label": "\u0924\u094b \u0915\u094d\u092f\u093e \u092e\u0947\u0930\u093e \u092a\u0941\u0930\u093e\u0928\u093e WhatsApp \u0914\u0930 Web logout \u0939\u094b \u091c\u093e\u090f\u0917\u093e?",
+      "credit": "",
+      "asset_rel": "run/sim_06.jpg"
+    },
+    {
+      "scene_index": 6,
+      "speaker": "explainer",
+      "narration": "\u0928\u0939\u0940\u0902! 1 January 2027 \u0938\u0947 \u0938\u093f\u0930\u094d\u092b \u0928\u090f accounts \u092a\u0930 \u092f\u0939 strict \u0939\u094b\u0917\u093e\u0964",
+      "start_sec": 19.006,
+      "duration_sec": 4.641,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_whatsapp-sim-binding/media/sim_07.jpg",
+      "motion_effect": "zoom_out",
+      "card_stat": "INDIA TECH",
+      "card_label": "\u0928\u0939\u0940\u0902! 1 January 2027 \u0938\u0947 \u0938\u093f\u0930\u094d\u092b \u0928\u090f accounts \u092a\u0930 \u092f\u0939 strict \u0939\u094b\u0917\u093e\u0964",
+      "credit": "",
+      "asset_rel": "run/sim_07.jpg"
+    },
+    {
+      "scene_index": 7,
+      "speaker": "explainer",
+      "narration": "\u092a\u0941\u0930\u093e\u0928\u0947 users \u0915\u094b sudden logout \u0928\u0939\u0940\u0902 \u092e\u093f\u0932\u0947\u0917\u093e,",
+      "start_sec": 23.647,
+      "duration_sec": 2.707,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_whatsapp-sim-binding/media/sim_08.jpg",
+      "motion_effect": "pan_right",
+      "card_stat": "INDIA TECH",
+      "card_label": "\u092a\u0941\u0930\u093e\u0928\u0947 users \u0915\u094b sudden logout \u0928\u0939\u0940\u0902 \u092e\u093f\u0932\u0947\u0917\u093e,",
+      "credit": "",
+      "asset_rel": "run/sim_08.jpg"
+    },
+    {
+      "scene_index": 8,
+      "speaker": "explainer",
+      "narration": "\u092c\u0938 suspicious login \u092a\u0930 WhatsApp Web \u092c\u0902\u0926 \u0939\u094b \u0938\u0915\u0924\u093e \u0939\u0948!",
+      "start_sec": 26.355,
+      "duration_sec": 3.958,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_whatsapp-sim-binding/media/sim_09.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "INDIA TECH",
+      "card_label": "\u092c\u0938 suspicious login \u092a\u0930 WhatsApp Web \u092c\u0902\u0926 \u0939\u094b \u0938\u0915\u0924\u093e \u0939\u0948!",
+      "credit": "",
+      "asset_rel": "run/sim_09.jpg"
+    },
+    {
+      "scene_index": 9,
+      "speaker": "curious",
+      "narration": "\u092a\u0930 \u0915\u094d\u092f\u093e \u0907\u0938\u0938\u0947 scams \u0938\u091a \u092e\u0947\u0902 \u0930\u0941\u0915\u0947\u0902\u0917\u0947?",
+      "start_sec": 30.312,
+      "duration_sec": 2.588,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_whatsapp-sim-binding/media/sim_10.jpg",
+      "motion_effect": "zoom_out",
+      "card_stat": "INDIA TECH",
+      "card_label": "\u092a\u0930 \u0915\u094d\u092f\u093e \u0907\u0938\u0938\u0947 scams \u0938\u091a \u092e\u0947\u0902 \u0930\u0941\u0915\u0947\u0902\u0917\u0947?",
+      "credit": "",
+      "asset_rel": "run/sim_10.jpg"
+    }
+  ]
+}

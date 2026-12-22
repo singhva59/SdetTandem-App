@@ -1,0 +1,795 @@
+{
+  "total_duration_sec": 29.877,
+  "audio_rel": "run/master_audio.m4a",
+  "captions": [
+    {
+      "text": "Can",
+      "startMs": 0.0,
+      "endMs": 222.9,
+      "timestampMs": 111.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " an",
+      "startMs": 222.9,
+      "endMs": 371.6,
+      "timestampMs": 297.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " MP",
+      "startMs": 371.6,
+      "endMs": 520.2,
+      "timestampMs": 445.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " vote",
+      "startMs": 520.2,
+      "endMs": 817.5,
+      "timestampMs": 668.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " freely",
+      "startMs": 817.5,
+      "endMs": 1263.4,
+      "timestampMs": 1040.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " against",
+      "startMs": 1263.4,
+      "endMs": 1783.6,
+      "timestampMs": 1523.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " party",
+      "startMs": 1783.6,
+      "endMs": 2155.2,
+      "timestampMs": 1969.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " whip?",
+      "startMs": 2155.2,
+      "endMs": 2601.1,
+      "timestampMs": 2378.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Azad",
+      "startMs": 2691.1,
+      "endMs": 3005.0,
+      "timestampMs": 2848.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " cited",
+      "startMs": 3005.0,
+      "endMs": 3397.5,
+      "timestampMs": 3201.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Article",
+      "startMs": 3397.5,
+      "endMs": 3946.9,
+      "timestampMs": 3672.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " 105,",
+      "startMs": 3946.9,
+      "endMs": 4339.3,
+      "timestampMs": 4143.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " but",
+      "startMs": 4339.3,
+      "endMs": 4574.8,
+      "timestampMs": 4457.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " faces",
+      "startMs": 4574.8,
+      "endMs": 4967.2,
+      "timestampMs": 4771.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " disqualification",
+      "startMs": 4967.2,
+      "endMs": 6223.1,
+      "timestampMs": 5595.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " petition!",
+      "startMs": 6223.1,
+      "endMs": 7007.9,
+      "timestampMs": 6615.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " How",
+      "startMs": 7097.9,
+      "endMs": 7287.7,
+      "timestampMs": 7192.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " is",
+      "startMs": 7287.7,
+      "endMs": 7414.2,
+      "timestampMs": 7350.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " voting",
+      "startMs": 7414.2,
+      "endMs": 7793.6,
+      "timestampMs": 7603.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " for",
+      "startMs": 7793.6,
+      "endMs": 7983.3,
+      "timestampMs": 7888.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " 50",
+      "startMs": 7983.3,
+      "endMs": 8109.8,
+      "timestampMs": 8046.6,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " percent",
+      "startMs": 8109.8,
+      "endMs": 8552.5,
+      "timestampMs": 8331.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " women",
+      "startMs": 8552.5,
+      "endMs": 8868.8,
+      "timestampMs": 8710.6,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " seats",
+      "startMs": 8868.8,
+      "endMs": 9185.0,
+      "timestampMs": 9026.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " a",
+      "startMs": 9185.0,
+      "endMs": 9311.5,
+      "timestampMs": 9248.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " betrayal?",
+      "startMs": 9311.5,
+      "endMs": 9943.9,
+      "timestampMs": 9627.7,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Defying",
+      "startMs": 10033.9,
+      "endMs": 10701.0,
+      "timestampMs": 10367.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " a",
+      "startMs": 10701.0,
+      "endMs": 10891.6,
+      "timestampMs": 10796.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " party",
+      "startMs": 10891.6,
+      "endMs": 11368.1,
+      "timestampMs": 11129.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " whip",
+      "startMs": 11368.1,
+      "endMs": 11749.3,
+      "timestampMs": 11558.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " puts",
+      "startMs": 11749.3,
+      "endMs": 12130.5,
+      "timestampMs": 11939.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " the",
+      "startMs": 12130.5,
+      "endMs": 12416.5,
+      "timestampMs": 12273.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " MP",
+      "startMs": 12416.5,
+      "endMs": 12607.1,
+      "timestampMs": 12511.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " seat",
+      "startMs": 12607.1,
+      "endMs": 12988.3,
+      "timestampMs": 12797.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " at",
+      "startMs": 12988.3,
+      "endMs": 13178.9,
+      "timestampMs": 13083.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " risk!",
+      "startMs": 13178.9,
+      "endMs": 13750.7,
+      "timestampMs": 13464.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " What",
+      "startMs": 13840.7,
+      "endMs": 14132.7,
+      "timestampMs": 13986.7,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " did",
+      "startMs": 14132.7,
+      "endMs": 14351.7,
+      "timestampMs": 14242.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Azad",
+      "startMs": 14351.7,
+      "endMs": 14643.8,
+      "timestampMs": 14497.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " say",
+      "startMs": 14643.8,
+      "endMs": 14862.8,
+      "timestampMs": 14753.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " about",
+      "startMs": 14862.8,
+      "endMs": 15227.8,
+      "timestampMs": 15045.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Mahua",
+      "startMs": 15227.8,
+      "endMs": 15592.8,
+      "timestampMs": 15410.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Moitra",
+      "startMs": 15592.8,
+      "endMs": 16030.9,
+      "timestampMs": 15811.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " password",
+      "startMs": 16030.9,
+      "endMs": 16614.9,
+      "timestampMs": 16322.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " row?",
+      "startMs": 16614.9,
+      "endMs": 16979.9,
+      "timestampMs": 16797.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " He",
+      "startMs": 17069.9,
+      "endMs": 17281.2,
+      "timestampMs": 17175.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " questioned",
+      "startMs": 17281.2,
+      "endMs": 18337.7,
+      "timestampMs": 17809.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Dubai",
+      "startMs": 18337.7,
+      "endMs": 18865.9,
+      "timestampMs": 18601.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " login",
+      "startMs": 18865.9,
+      "endMs": 19394.1,
+      "timestampMs": 19130.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " credentials",
+      "startMs": 19394.1,
+      "endMs": 20556.2,
+      "timestampMs": 19975.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " using",
+      "startMs": 20556.2,
+      "endMs": 21084.4,
+      "timestampMs": 20820.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " a",
+      "startMs": 21084.4,
+      "endMs": 21295.7,
+      "timestampMs": 21190.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " sharp",
+      "startMs": 21295.7,
+      "endMs": 21823.9,
+      "timestampMs": 21559.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " remark!",
+      "startMs": 21823.9,
+      "endMs": 22669.1,
+      "timestampMs": 22246.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " So",
+      "startMs": 22759.1,
+      "endMs": 22919.5,
+      "timestampMs": 22839.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " what",
+      "startMs": 22919.5,
+      "endMs": 23240.2,
+      "timestampMs": 23079.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " holds",
+      "startMs": 23240.2,
+      "endMs": 23641.1,
+      "timestampMs": 23440.7,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " supreme:",
+      "startMs": 23641.1,
+      "endMs": 24202.4,
+      "timestampMs": 23921.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " MP",
+      "startMs": 24202.4,
+      "endMs": 24362.8,
+      "timestampMs": 24282.6,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " rights",
+      "startMs": 24362.8,
+      "endMs": 24843.9,
+      "timestampMs": 24603.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " or",
+      "startMs": 24843.9,
+      "endMs": 25004.3,
+      "timestampMs": 24924.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " party",
+      "startMs": 25004.3,
+      "endMs": 25405.2,
+      "timestampMs": 25204.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " whip?",
+      "startMs": 25405.2,
+      "endMs": 25886.4,
+      "timestampMs": 25645.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Whip",
+      "startMs": 25976.4,
+      "endMs": 26232.5,
+      "timestampMs": 26104.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " breach",
+      "startMs": 26232.5,
+      "endMs": 26616.8,
+      "timestampMs": 26424.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " puts",
+      "startMs": 26616.8,
+      "endMs": 26873.0,
+      "timestampMs": 26744.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " seat",
+      "startMs": 26873.0,
+      "endMs": 27129.2,
+      "timestampMs": 27001.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " at",
+      "startMs": 27129.2,
+      "endMs": 27257.3,
+      "timestampMs": 27193.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " risk",
+      "startMs": 27257.3,
+      "endMs": 27513.5,
+      "timestampMs": 27385.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " while",
+      "startMs": 27513.5,
+      "endMs": 27833.7,
+      "timestampMs": 27673.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " legal",
+      "startMs": 27833.7,
+      "endMs": 28154.0,
+      "timestampMs": 27993.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " verdict",
+      "startMs": 28154.0,
+      "endMs": 28602.3,
+      "timestampMs": 28378.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " remains",
+      "startMs": 28602.3,
+      "endMs": 29050.6,
+      "timestampMs": 28826.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " pending!",
+      "startMs": 29050.6,
+      "endMs": 29627.1,
+      "timestampMs": 29338.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    }
+  ],
+  "hook_kicker": "",
+  "hook_line_1": "",
+  "hook_line_2": "",
+  "bottom_pill": "",
+  "headline": "Kirti Azad defends vote on delimitation-linked women's Act amid TMC whip row",
+  "source_label": "Google Trends IN",
+  "accent_hex": "#FA903E",
+  "thumbnail_headline": "MP WHIP ROW",
+  "channel_handle": "@trendinshortsloop",
+  "scenes": [
+    {
+      "scene_index": 0,
+      "speaker": "curious",
+      "narration": "\u0915\u094d\u092f\u093e MP party whip \u0924\u094b\u0921\u093c\u0915\u0930 freely vote \u0915\u0930 \u0938\u0915\u0924\u093e \u0939\u0948?",
+      "start_sec": 0.0,
+      "duration_sec": 2.691,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsloop/projects/20261221_kirti-azad-whip-row-explained/media/scene_01.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "\u0915\u094d\u092f\u093e MP party whip \u0924\u094b\u0921\u093c\u0915\u0930 freely vote \u0915\u0930 \u0938\u0915\u0924\u093e \u0939\u0948?",
+      "credit": "",
+      "asset_rel": "run/scene_01.jpg"
+    },
+    {
+      "scene_index": 1,
+      "speaker": "explainer",
+      "narration": "Azad \u0928\u0947 Article 105 cite \u0915\u093f\u092f\u093e, \u092a\u0930 disqualification petition \u0906\u0908!",
+      "start_sec": 2.691,
+      "duration_sec": 4.407,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsloop/projects/20261221_kirti-azad-whip-row-explained/media/scene_02.jpg",
+      "motion_effect": "pan_right",
+      "card_stat": "",
+      "card_label": "Azad \u0928\u0947 Article 105 cite \u0915\u093f\u092f\u093e, \u092a\u0930 disqualification petition \u0906\u0908!",
+      "credit": "",
+      "asset_rel": "run/scene_02.jpg"
+    },
+    {
+      "scene_index": 2,
+      "speaker": "curious",
+      "narration": "\u0932\u0947\u0915\u093f\u0928 50 percent women seats \u0915\u0947 \u0932\u093f\u090f vote betrayal \u0915\u0948\u0938\u0947?",
+      "start_sec": 7.098,
+      "duration_sec": 2.936,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsloop/projects/20261221_kirti-azad-whip-row-explained/media/scene_03.jpg",
+      "motion_effect": "zoom_out",
+      "card_stat": "",
+      "card_label": "\u0932\u0947\u0915\u093f\u0928 50 percent women seats \u0915\u0947 \u0932\u093f\u090f vote betrayal \u0915\u0948\u0938\u0947?",
+      "credit": "",
+      "asset_rel": "run/scene_03.jpg"
+    },
+    {
+      "scene_index": 3,
+      "speaker": "explainer",
+      "narration": "Party whip ignore \u0915\u0930\u0928\u0947 \u092a\u0930 MP seat risk \u092e\u0947\u0902 \u0906\u0924\u0940!",
+      "start_sec": 10.034,
+      "duration_sec": 3.807,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsloop/projects/20261221_kirti-azad-whip-row-explained/media/scene_04.jpg",
+      "motion_effect": "pan_left",
+      "card_stat": "",
+      "card_label": "Party whip ignore \u0915\u0930\u0928\u0947 \u092a\u0930 MP seat risk \u092e\u0947\u0902 \u0906\u0924\u0940!",
+      "credit": "",
+      "asset_rel": "run/scene_04.jpg"
+    },
+    {
+      "scene_index": 4,
+      "speaker": "curious",
+      "narration": "\u0914\u0930 Mahua Moitra password row \u092a\u0930 Azad \u0928\u0947 \u0915\u094d\u092f\u093e \u0915\u0939\u093e?",
+      "start_sec": 13.841,
+      "duration_sec": 3.229,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsloop/projects/20261221_kirti-azad-whip-row-explained/media/scene_05.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "\u0914\u0930 Mahua Moitra password row \u092a\u0930 Azad \u0928\u0947 \u0915\u094d\u092f\u093e \u0915\u0939\u093e?",
+      "credit": "",
+      "asset_rel": "run/scene_05.jpg"
+    },
+    {
+      "scene_index": 5,
+      "speaker": "explainer",
+      "narration": "\u0909\u0928\u094d\u0939\u094b\u0902\u0928\u0947 lipstick remark \u0926\u0947\u0915\u0930 Dubai login credentials question \u0915\u093f\u090f!",
+      "start_sec": 17.07,
+      "duration_sec": 5.689,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsloop/projects/20261221_kirti-azad-whip-row-explained/media/scene_06.jpg",
+      "motion_effect": "pan_right",
+      "card_stat": "",
+      "card_label": "\u0909\u0928\u094d\u0939\u094b\u0902\u0928\u0947 lipstick remark \u0926\u0947\u0915\u0930 Dubai login credentials question \u0915",
+      "credit": "",
+      "asset_rel": "run/scene_06.jpg"
+    },
+    {
+      "scene_index": 6,
+      "speaker": "curious",
+      "narration": "\u0924\u094b MP rights \u092f\u093e party whip, system \u092e\u0947\u0902 \u0915\u094c\u0928 \u092c\u0921\u093c\u093e?",
+      "start_sec": 22.759,
+      "duration_sec": 3.217,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsloop/projects/20261221_kirti-azad-whip-row-explained/media/scene_07.jpg",
+      "motion_effect": "zoom_out",
+      "card_stat": "",
+      "card_label": "\u0924\u094b MP rights \u092f\u093e party whip, system \u092e\u0947\u0902 \u0915\u094c\u0928 \u092c\u0921\u093c\u093e?",
+      "credit": "",
+      "asset_rel": "run/scene_07.jpg"
+    },
+    {
+      "scene_index": 7,
+      "speaker": "explainer",
+      "narration": "Whip breach \u092a\u0930 seat risk \u0930\u0939\u0924\u093e \u0939\u0948, verdict pending \u0939\u0948!",
+      "start_sec": 25.976,
+      "duration_sec": 3.901,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsloop/projects/20261221_kirti-azad-whip-row-explained/media/scene_08.jpg",
+      "motion_effect": "pan_left",
+      "card_stat": "",
+      "card_label": "Whip breach \u092a\u0930 seat risk \u0930\u0939\u0924\u093e \u0939\u0948, verdict pending \u0939\u0948!",
+      "credit": "",
+      "asset_rel": "run/scene_08.jpg"
+    }
+  ]
+}

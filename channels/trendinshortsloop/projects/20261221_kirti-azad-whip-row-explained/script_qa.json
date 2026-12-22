@@ -1,0 +1,78 @@
+{
+  "passed": false,
+  "score": 75,
+  "errors": [
+    "Content review score 75 is below the required 80.",
+    "The script does not explain a concrete viewer consequence.",
+    "The ending does not deliver a concrete takeaway or payoff.",
+    "The script contains generic or repetitive dialogue.",
+    "Claim 'Trinamool MP Kirti Azad voted on the women's reservation bill citing Article 105.': The supporting quotation is missing or does not match the provided source text."
+  ],
+  "feedback": "All factual claims in the script are accurately supported by the provided source text. However, the script relies heavily on a repetitive question-and-answer format, lacks direct viewer consequence, and ends with a vague conclusion rather than delivering a concrete payoff.",
+  "claim_checks": [
+    {
+      "claim": "Trinamool MP Kirti Azad voted on the women's reservation bill citing Article 105.",
+      "supported": false,
+      "evidence_quote": "Trinamool Congress MP Kirti Azad said on Thursday (December 17, 2026) as he raked up the parliamentary login credentials sharing row to hit back at party colleague Mahua Moitra while defending his vote on the delimitation-linked women’s legislation... 'I did it under Article 105 of the Constitution.'",
+      "reason": "Fully supported by the source text."
+    },
+    {
+      "claim": "Kirti Azad faces disqualification petitions for defying the party whip.",
+      "supported": true,
+      "evidence_quote": "Trinamool moves fresh disqualification petitions against 20 rebel MPs, Kirti Azad",
+      "reason": "Fully supported by the headline/subhead in the source."
+    },
+    {
+      "claim": "Kirti Azad raised Mahua Moitra's password row using a lipstick remark about Dubai login credentials.",
+      "supported": true,
+      "evidence_quote": "Making a sarcastic reference that she did it for “lipstick and powder”, he alleged that Mr. Moitra shared an OTP while the businessman was in Dubai.",
+      "reason": "Fully supported by the source text."
+    }
+  ],
+  "rubric": {
+    "all_claims_identified": true,
+    "hook_specific": true,
+    "viewer_consequence": false,
+    "narrative_progression": true,
+    "concrete_payoff": false,
+    "generic_or_repetitive": true
+  },
+  "provider": "gemini",
+  "attempt": 2,
+  "status": "best_effort",
+  "script_sha256": "165c81f61e1c04900e04583061f1a1121d765ca82dce9f20767e0403df52d07e",
+  "accepted_fallback": true,
+  "reviewed_at": "2026-12-20T18:55:13.322191+00:00",
+  "attempts": [
+    {
+      "attempt": 1,
+      "passed": false,
+      "score": 52,
+      "errors": [
+        "Content review score 52 is below the required 80.",
+        "The opening hook is not specific enough.",
+        "The script does not explain a concrete viewer consequence.",
+        "The ending does not deliver a concrete takeaway or payoff.",
+        "The script contains generic or repetitive dialogue.",
+        "Claim 'An MP can vote against party lines under Article 105 of the Constitution.': The source records Azad asserting Article 105 as his defense, but also notes that disqualification petitions were filed against him for defying the whip, making the script's flat 'Yes' assertion unsupported by the text.",
+        "Claim 'Kirti Azad stated he voted in support of 50 percent of the country's women population.': The supporting quotation is missing or does not match the provided source text."
+      ],
+      "feedback": "The script correctly attributes most of Kirti Azad's public statements to the source text. However, it presents Azad's legal defense under Article 105 as an absolute affirmative fact ('Yes, Kirti Azad voted under Article 105') while ignoring the fact that disqualification petitions were moved against him. Additionally, the hook is overly generic, there is no direct consequence explained for the viewer, and the final turn ends abruptly on the Mahua Moitra spat without delivering a meaningful conclusion or payoff on the legal/political outcome.",
+      "script_sha256": "136a3c64514849affc17c9df42ed972312508a9e40ba3c8605cdb760a8008f1d"
+    },
+    {
+      "attempt": 2,
+      "passed": false,
+      "score": 75,
+      "errors": [
+        "Content review score 75 is below the required 80.",
+        "The script does not explain a concrete viewer consequence.",
+        "The ending does not deliver a concrete takeaway or payoff.",
+        "The script contains generic or repetitive dialogue.",
+        "Claim 'Trinamool MP Kirti Azad voted on the women's reservation bill citing Article 105.': The supporting quotation is missing or does not match the provided source text."
+      ],
+      "feedback": "All factual claims in the script are accurately supported by the provided source text. However, the script relies heavily on a repetitive question-and-answer format, lacks direct viewer consequence, and ends with a vague conclusion rather than delivering a concrete payoff.",
+      "script_sha256": "f882c4e9de89ed025c6a3bff538d3191349acb822319be9e26a143c1be668d94"
+    }
+  ]
+}

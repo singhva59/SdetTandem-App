@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "metrics": {
+    "channel_id": "trendinshortsdaily",
+    "project_id": "20261218_roblox-2026-replay-trends-breakdown",
+    "title_length": 66,
+    "category_id": "27",
+    "total_duration_sec": 34.318,
+    "caption_word_count": 74,
+    "scene_count": 8,
+    "thumbnail_size": [
+      1080,
+      1920
+    ],
+    "qa_frame_count": 6
+  }
+}

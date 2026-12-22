@@ -1,0 +1,945 @@
+{
+  "total_duration_sec": 35.286,
+  "audio_rel": "run/master_audio.m4a",
+  "captions": [
+    {
+      "text": "Wait!",
+      "startMs": 0.0,
+      "endMs": 525.4,
+      "timestampMs": 262.7,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " 287",
+      "startMs": 525.4,
+      "endMs": 788.1,
+      "timestampMs": 656.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " IndiGo",
+      "startMs": 788.1,
+      "endMs": 1313.6,
+      "timestampMs": 1050.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " flights",
+      "startMs": 1313.6,
+      "endMs": 1926.6,
+      "timestampMs": 1620.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " cancelled,",
+      "startMs": 1926.6,
+      "endMs": 2889.8,
+      "timestampMs": 2408.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " was",
+      "startMs": 2889.8,
+      "endMs": 3152.6,
+      "timestampMs": 3021.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " it",
+      "startMs": 3152.6,
+      "endMs": 3327.7,
+      "timestampMs": 3240.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " a",
+      "startMs": 3327.7,
+      "endMs": 3502.8,
+      "timestampMs": 3415.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " cyberattack?",
+      "startMs": 3502.8,
+      "endMs": 4641.3,
+      "timestampMs": 4072.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " No",
+      "startMs": 4731.3,
+      "endMs": 4893.4,
+      "timestampMs": 4812.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " hack,",
+      "startMs": 4893.4,
+      "endMs": 5379.9,
+      "timestampMs": 5136.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " a",
+      "startMs": 5379.9,
+      "endMs": 5542.1,
+      "timestampMs": 5461.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Microsoft",
+      "startMs": 5542.1,
+      "endMs": 6271.9,
+      "timestampMs": 5907.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Azure",
+      "startMs": 6271.9,
+      "endMs": 6677.3,
+      "timestampMs": 6474.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " cloud",
+      "startMs": 6677.3,
+      "endMs": 7082.7,
+      "timestampMs": 6880.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " update",
+      "startMs": 7082.7,
+      "endMs": 7569.2,
+      "timestampMs": 7325.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " crashed",
+      "startMs": 7569.2,
+      "endMs": 8136.8,
+      "timestampMs": 7853.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " and",
+      "startMs": 8136.8,
+      "endMs": 8316.1,
+      "timestampMs": 8226.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " brought",
+      "startMs": 8316.1,
+      "endMs": 8734.3,
+      "timestampMs": 8525.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " down",
+      "startMs": 8734.3,
+      "endMs": 8973.3,
+      "timestampMs": 8853.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " the",
+      "startMs": 8973.3,
+      "endMs": 9152.5,
+      "timestampMs": 9062.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " entire",
+      "startMs": 9152.5,
+      "endMs": 9511.0,
+      "timestampMs": 9331.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " check-in",
+      "startMs": 9511.0,
+      "endMs": 9929.2,
+      "timestampMs": 9720.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " system!",
+      "startMs": 9929.2,
+      "endMs": 10407.2,
+      "timestampMs": 10168.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " IndiGo's",
+      "startMs": 10407.2,
+      "endMs": 10995.8,
+      "timestampMs": 10701.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " booking",
+      "startMs": 10995.8,
+      "endMs": 11584.4,
+      "timestampMs": 11290.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " and",
+      "startMs": 11584.4,
+      "endMs": 11836.7,
+      "timestampMs": 11710.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " boarding",
+      "startMs": 11836.7,
+      "endMs": 12509.4,
+      "timestampMs": 12173.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " pass",
+      "startMs": 12509.4,
+      "endMs": 12845.7,
+      "timestampMs": 12677.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " software",
+      "startMs": 12845.7,
+      "endMs": 13518.5,
+      "timestampMs": 13182.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " runs",
+      "startMs": 13518.5,
+      "endMs": 13854.8,
+      "timestampMs": 13686.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " on",
+      "startMs": 13854.8,
+      "endMs": 14023.0,
+      "timestampMs": 13938.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " this",
+      "startMs": 14023.0,
+      "endMs": 14359.3,
+      "timestampMs": 14191.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " cloud,",
+      "startMs": 14359.3,
+      "endMs": 14947.9,
+      "timestampMs": 14653.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " so",
+      "startMs": 14947.9,
+      "endMs": 15091.1,
+      "timestampMs": 15019.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " at",
+      "startMs": 15091.1,
+      "endMs": 15234.3,
+      "timestampMs": 15162.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " midnight",
+      "startMs": 15234.3,
+      "endMs": 15807.0,
+      "timestampMs": 15520.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " every",
+      "startMs": 15807.0,
+      "endMs": 16164.9,
+      "timestampMs": 15986.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " counter",
+      "startMs": 16164.9,
+      "endMs": 16666.1,
+      "timestampMs": 16415.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " went",
+      "startMs": 16666.1,
+      "endMs": 16952.4,
+      "timestampMs": 16809.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " offline,",
+      "startMs": 16952.4,
+      "endMs": 17596.7,
+      "timestampMs": 17274.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " leaving",
+      "startMs": 17596.7,
+      "endMs": 18185.3,
+      "timestampMs": 17891.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " over",
+      "startMs": 18185.3,
+      "endMs": 18521.7,
+      "timestampMs": 18353.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " 51,000",
+      "startMs": 18521.7,
+      "endMs": 18942.1,
+      "timestampMs": 18731.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " passengers",
+      "startMs": 18942.1,
+      "endMs": 19783.0,
+      "timestampMs": 19362.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " stranded!",
+      "startMs": 19783.0,
+      "endMs": 20623.9,
+      "timestampMs": 20203.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Wait,",
+      "startMs": 20713.9,
+      "endMs": 21027.9,
+      "timestampMs": 20870.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " a",
+      "startMs": 21027.9,
+      "endMs": 21132.5,
+      "timestampMs": 21080.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " plane",
+      "startMs": 21132.5,
+      "endMs": 21394.2,
+      "timestampMs": 21263.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " can't",
+      "startMs": 21394.2,
+      "endMs": 21603.5,
+      "timestampMs": 21498.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " even",
+      "startMs": 21603.5,
+      "endMs": 21812.8,
+      "timestampMs": 21708.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " fly",
+      "startMs": 21812.8,
+      "endMs": 21969.8,
+      "timestampMs": 21891.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " without",
+      "startMs": 21969.8,
+      "endMs": 22336.1,
+      "timestampMs": 22152.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " the",
+      "startMs": 22336.1,
+      "endMs": 22493.1,
+      "timestampMs": 22414.6,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " cloud?",
+      "startMs": 22493.1,
+      "endMs": 22859.4,
+      "timestampMs": 22676.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Planes",
+      "startMs": 22949.4,
+      "endMs": 23357.1,
+      "timestampMs": 23153.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " can",
+      "startMs": 23357.1,
+      "endMs": 23561.0,
+      "timestampMs": 23459.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " fly,",
+      "startMs": 23561.0,
+      "endMs": 23900.7,
+      "timestampMs": 23730.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " but",
+      "startMs": 23900.7,
+      "endMs": 24104.6,
+      "timestampMs": 24002.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " without",
+      "startMs": 24104.6,
+      "endMs": 24580.3,
+      "timestampMs": 24342.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " the",
+      "startMs": 24580.3,
+      "endMs": 24784.1,
+      "timestampMs": 24682.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " passenger",
+      "startMs": 24784.1,
+      "endMs": 25395.7,
+      "timestampMs": 25089.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " list",
+      "startMs": 25395.7,
+      "endMs": 25667.5,
+      "timestampMs": 25531.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " and",
+      "startMs": 25667.5,
+      "endMs": 25890.5,
+      "timestampMs": 25779.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " baggage",
+      "startMs": 25890.5,
+      "endMs": 26411.0,
+      "timestampMs": 26150.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " weight",
+      "startMs": 26411.0,
+      "endMs": 26857.1,
+      "timestampMs": 26634.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " data,",
+      "startMs": 26857.1,
+      "endMs": 27303.2,
+      "timestampMs": 27080.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " there's",
+      "startMs": 27303.2,
+      "endMs": 27749.4,
+      "timestampMs": 27526.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " no",
+      "startMs": 27749.4,
+      "endMs": 27898.1,
+      "timestampMs": 27823.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " safety",
+      "startMs": 27898.1,
+      "endMs": 28344.2,
+      "timestampMs": 28121.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " clearance!",
+      "startMs": 28344.2,
+      "endMs": 29162.1,
+      "timestampMs": 28753.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " So",
+      "startMs": 29162.1,
+      "endMs": 29298.0,
+      "timestampMs": 29230.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " airports",
+      "startMs": 29298.0,
+      "endMs": 29841.6,
+      "timestampMs": 29569.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " switched",
+      "startMs": 29841.6,
+      "endMs": 30385.2,
+      "timestampMs": 30113.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " to",
+      "startMs": 30385.2,
+      "endMs": 30521.1,
+      "timestampMs": 30453.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " manual",
+      "startMs": 30521.1,
+      "endMs": 30928.8,
+      "timestampMs": 30724.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " paper",
+      "startMs": 30928.8,
+      "endMs": 31268.6,
+      "timestampMs": 31098.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " check-in,",
+      "startMs": 31268.6,
+      "endMs": 31880.1,
+      "timestampMs": 31574.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " one",
+      "startMs": 31880.1,
+      "endMs": 32107.4,
+      "timestampMs": 31993.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " cloud",
+      "startMs": 32107.4,
+      "endMs": 32486.2,
+      "timestampMs": 32296.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " glitch",
+      "startMs": 32486.2,
+      "endMs": 32940.8,
+      "timestampMs": 32713.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " can",
+      "startMs": 32940.8,
+      "endMs": 33168.1,
+      "timestampMs": 33054.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " ground",
+      "startMs": 33168.1,
+      "endMs": 33622.7,
+      "timestampMs": 33395.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " your",
+      "startMs": 33622.7,
+      "endMs": 33925.7,
+      "timestampMs": 33774.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " entire",
+      "startMs": 33925.7,
+      "endMs": 34380.3,
+      "timestampMs": 34153.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " flight!",
+      "startMs": 34380.3,
+      "endMs": 34986.4,
+      "timestampMs": 34683.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    }
+  ],
+  "hook_kicker": "",
+  "hook_line_1": "",
+  "hook_line_2": "",
+  "bottom_pill": "",
+  "headline": "Microsoft Azure global outage grounds 287 IndiGo flights across India",
+  "source_label": "Ministry of Civil Aviation / The Indian Express",
+  "accent_hex": "#12B5CB",
+  "thumbnail_headline": "287 Flights Cancelled!",
+  "channel_handle": "@trendinshortsdaily",
+  "scenes": [
+    {
+      "scene_index": 0,
+      "speaker": "curious",
+      "narration": "Wait! 287 IndiGo flights \u090f\u0915 \u0938\u093e\u0925 cancel\u2014\u0915\u094d\u092f\u093e cyberattack \u0939\u0941\u0906?",
+      "start_sec": 0.0,
+      "duration_sec": 4.731,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261215_azure-outage-indigo-flights/media/az_01.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "Wait! 287 IndiGo flights \u090f\u0915 \u0938\u093e\u0925 cancel\u2014\u0915\u094d\u092f\u093e cyberattack \u0939\u0941\u0906?",
+      "credit": "",
+      "asset_rel": "run/az_01.jpg"
+    },
+    {
+      "scene_index": 1,
+      "speaker": "explainer",
+      "narration": "\u0928\u0939\u0940\u0902, hack \u0928\u0939\u0940\u0902\u2014\u090f\u0915 Microsoft Azure cloud update crash \u0939\u0941\u0906",
+      "start_sec": 4.731,
+      "duration_sec": 3.406,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261215_azure-outage-indigo-flights/media/az_02.jpg",
+      "motion_effect": "zoom_out",
+      "card_stat": "",
+      "card_label": "\u0928\u0939\u0940\u0902, hack \u0928\u0939\u0940\u0902\u2014\u090f\u0915 Microsoft Azure cloud update crash \u0939\u0941\u0906",
+      "credit": "",
+      "asset_rel": "run/az_02.jpg"
+    },
+    {
+      "scene_index": 2,
+      "speaker": "explainer",
+      "narration": "\u0914\u0930 \u092a\u0942\u0930\u093e check-in system \u092c\u0948\u0920 \u0917\u092f\u093e!",
+      "start_sec": 8.137,
+      "duration_sec": 2.27,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261215_azure-outage-indigo-flights/media/az_03.jpg",
+      "motion_effect": "pan_right",
+      "card_stat": "",
+      "card_label": "\u0914\u0930 \u092a\u0942\u0930\u093e check-in system \u092c\u0948\u0920 \u0917\u092f\u093e!",
+      "credit": "",
+      "asset_rel": "run/az_03.jpg"
+    },
+    {
+      "scene_index": 3,
+      "speaker": "explainer",
+      "narration": "IndiGo \u0915\u093e booking \u0914\u0930 boarding pass software \u0907\u0938\u0940 cloud \u092a\u0930 \u091a\u0932\u0924\u093e \u0939\u0948\u2014",
+      "start_sec": 10.407,
+      "duration_sec": 4.541,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261215_azure-outage-indigo-flights/media/az_04.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "IndiGo \u0915\u093e booking \u0914\u0930 boarding pass software \u0907\u0938\u0940 cloud \u092a\u0930 \u091a\u0932\u0924\u093e \u0939\u0948",
+      "credit": "",
+      "asset_rel": "run/az_04.jpg"
+    },
+    {
+      "scene_index": 4,
+      "speaker": "explainer",
+      "narration": "\u0930\u093e\u0924 \u092c\u093e\u0930\u0939 \u092c\u091c\u0947 counters offline \u0939\u094b \u0917\u090f,",
+      "start_sec": 14.948,
+      "duration_sec": 2.649,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261215_azure-outage-indigo-flights/media/az_05.jpg",
+      "motion_effect": "pan_left",
+      "card_stat": "",
+      "card_label": "\u0930\u093e\u0924 \u092c\u093e\u0930\u0939 \u092c\u091c\u0947 counters offline \u0939\u094b \u0917\u090f,",
+      "credit": "",
+      "asset_rel": "run/az_05.jpg"
+    },
+    {
+      "scene_index": 5,
+      "speaker": "explainer",
+      "narration": "\u0914\u0930 51 \u0939\u091c\u093c\u093e\u0930 \u0938\u0947 \u091c\u093c\u094d\u092f\u093e\u0926\u093e passengers \u0905\u091f\u0915 \u0917\u090f!",
+      "start_sec": 17.597,
+      "duration_sec": 3.117,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261215_azure-outage-indigo-flights/media/az_06.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "\u0914\u0930 51 \u0939\u091c\u093c\u093e\u0930 \u0938\u0947 \u091c\u093c\u094d\u092f\u093e\u0926\u093e passengers \u0905\u091f\u0915 \u0917\u090f!",
+      "credit": "",
+      "asset_rel": "run/az_06.jpg"
+    },
+    {
+      "scene_index": 6,
+      "speaker": "curious",
+      "narration": "\u092e\u0924\u0932\u092c \u092c\u093f\u0928\u093e cloud \u0915\u0947 plane \u0909\u0921\u093c \u0939\u0940 \u0928\u0939\u0940\u0902 \u0938\u0915\u0924\u093e?",
+      "start_sec": 20.714,
+      "duration_sec": 2.236,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261215_azure-outage-indigo-flights/media/az_07.jpg",
+      "motion_effect": "zoom_out",
+      "card_stat": "",
+      "card_label": "\u092e\u0924\u0932\u092c \u092c\u093f\u0928\u093e cloud \u0915\u0947 plane \u0909\u0921\u093c \u0939\u0940 \u0928\u0939\u0940\u0902 \u0938\u0915\u0924\u093e?",
+      "credit": "",
+      "asset_rel": "run/az_07.jpg"
+    },
+    {
+      "scene_index": 7,
+      "speaker": "explainer",
+      "narration": "Plane \u0909\u0921\u093c \u0938\u0915\u0924\u093e \u0939\u0948\u2014\u092a\u0930 \u092c\u093f\u0928\u093e passenger list",
+      "start_sec": 22.949,
+      "duration_sec": 2.718,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261215_azure-outage-indigo-flights/media/az_08.jpg",
+      "motion_effect": "pan_right",
+      "card_stat": "",
+      "card_label": "Plane \u0909\u0921\u093c \u0938\u0915\u0924\u093e \u0939\u0948\u2014\u092a\u0930 \u092c\u093f\u0928\u093e passenger list",
+      "credit": "",
+      "asset_rel": "run/az_08.jpg"
+    },
+    {
+      "scene_index": 8,
+      "speaker": "explainer",
+      "narration": "\u0914\u0930 baggage weight data \u0915\u0947 safety clearance \u0928\u0939\u0940\u0902 \u092e\u093f\u0932\u0924\u0940!",
+      "start_sec": 25.667,
+      "duration_sec": 3.495,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261215_azure-outage-indigo-flights/media/az_09.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "\u0914\u0930 baggage weight data \u0915\u0947 safety clearance \u0928\u0939\u0940\u0902 \u092e\u093f\u0932\u0924\u0940!",
+      "credit": "",
+      "asset_rel": "run/az_09.jpg"
+    },
+    {
+      "scene_index": 9,
+      "speaker": "explainer",
+      "narration": "\u0907\u0938\u0940\u0932\u093f\u090f airport \u092a\u0930 manual paper check-in \u091a\u0932\u093e\u2014",
+      "start_sec": 29.162,
+      "duration_sec": 2.718,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261215_azure-outage-indigo-flights/media/az_10.jpg",
+      "motion_effect": "pan_left",
+      "card_stat": "",
+      "card_label": "\u0907\u0938\u0940\u0932\u093f\u090f airport \u092a\u0930 manual paper check-in \u091a\u0932\u093e\u2014",
+      "credit": "",
+      "asset_rel": "run/az_10.jpg"
+    },
+    {
+      "scene_index": 10,
+      "speaker": "explainer",
+      "narration": "\u090f\u0915 cloud glitch \u0906\u092a\u0915\u0940 flight \u0930\u094b\u0915 \u0938\u0915\u0924\u093e \u0939\u0948!",
+      "start_sec": 31.88,
+      "duration_sec": 3.406,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261215_azure-outage-indigo-flights/media/az_11.jpg",
+      "motion_effect": "zoom_out",
+      "card_stat": "",
+      "card_label": "\u090f\u0915 cloud glitch \u0906\u092a\u0915\u0940 flight \u0930\u094b\u0915 \u0938\u0915\u0924\u093e \u0939\u0948!",
+      "credit": "",
+      "asset_rel": "run/az_11.jpg"
+    }
+  ]
+}

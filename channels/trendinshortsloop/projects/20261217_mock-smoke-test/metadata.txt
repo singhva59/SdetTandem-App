@@ -1,0 +1,16 @@
+TITLE:
+Zero API Mock Mode Smoke Test For Daily Shorts Pipeline
+
+DESCRIPTION:
+Deterministic smoke test verification for: Why does a ceiling fan keep moving after switch-off?. Validates Remotion rendering and programmatic QA with zero cloud quota usage. #Tech #Automation
+
+TAGS:
+Zero API Test, Shorts Automation, Remotion, India Tech, Smoke Test
+
+PINNED COMMENT:
+Mock mode smoke test verification comment.
+
+PRIVACY: dry_run
+CONTAINS_SYNTHETIC_MEDIA: true
+CATEGORY_ID: 27
+LANGUAGE: hi

@@ -1,0 +1,135 @@
+channel:
+  id: "trendinshortsdaily"
+  handle: "@trendinshortsdaily"
+  category_id: "27"
+  default_language: "hi"
+  language_mode: "hinglish"
+  narration_mode: "solo"
+  target_words_min: 62
+  target_words_max: 82
+  target_scenes: 8
+  video:
+    width: 1080
+    height: 1920
+    fps: 30
+    max_video_bitrate_kbps: 3500
+    audio_bitrate_kbps: 192
+  safe_zone:
+    top_px: 210
+    bottom_px: 580
+    left_px: 60
+    right_px: 150
+  rubric:
+    target_duration_min: 22
+    target_duration_max: 35
+    script_arc: "0-2s: a concrete consequence or claim; next: verified mechanism and evidence; final: why it matters to an Indian viewer."
+    visual_beat_sec: 1.8
+    max_title_chars: 95
+    loop_ending: false
+    lead_character_style: "topic-adaptive 2D editorial illustration or clean visual diagram matching the story's real subject, setting, and mood; vary color palette, framing, and characters naturally per topic (no fixed studio desk or mandatory hosts)"
+
+voices:
+  india:
+    voice: "en-IN-NeerjaExpressiveNeural"
+    rate: "+10%"
+    pitch: "+0Hz"
+  policy:
+    voice: "en-IN-PrabhatNeural"
+    rate: "+8%"
+    pitch: "-1Hz"
+  tech:
+    voice: "hi-IN-SwaraNeural"
+    rate: "+3%"
+    pitch: "+0Hz"
+  economy:
+    voice: "en-IN-PrabhatNeural"
+    rate: "+9%"
+    pitch: "+0Hz"
+  world:
+    voice: "en-GB-SoniaNeural"
+    rate: "+10%"
+    pitch: "+0Hz"
+  entertainment:
+    voice: "hi-IN-SwaraNeural"
+    rate: "+8%"
+    pitch: "+2Hz"
+  money:
+    voice: "hi-IN-MadhurNeural"
+    rate: "+10%"
+    pitch: "+0Hz"
+
+speakers:
+  curious:
+    name: "Rohan"
+    gemini_voice: "Puck"
+    sarvam_speaker: "shubh_enhi_companion"
+    sarvam_speaker_en: "dev_en_conversational"
+    sarvam_pace: 1.0
+    style: "skeptical Indian consumer voicing the viral rumor/panic fast in casual Hinglish"
+    voice: "hi-IN-MadhurNeural"
+    voice_en: "en-US-AndrewMultilingualNeural"
+    rate: "+18%"
+    pitch: "+2Hz"
+    accent_hex: "#FFD400"
+  explainer:
+    name: "Aanya"
+    gemini_voice: "Kore"
+    sarvam_speaker: "sanchita_enhi_companion"
+    sarvam_speaker_en: "aparna_en_companion"
+    sarvam_pace: 1.0
+    style: "evidence decoder revealing the official rule, incentive, or business math in crisp Hinglish"
+    voice: "hi-IN-SwaraNeural"
+    voice_en: "en-US-AvaMultilingualNeural"
+    rate: "+16%"
+    pitch: "+0Hz"
+    accent_hex: "#12B5CB"
+
+tts:
+  provider: "sarvam"
+  sarvam_model: "bulbul:v4-flash"
+  sarvam_language: "hi-IN"
+  sarvam_language_en: "en-IN"
+  sarvam_sample_rate: 48000
+  sarvam_pace: 1.0
+  sarvam_temperature: 0.25
+  sarvam_pitch: 0.0
+  sarvam_loudness: 1.0
+  gemini_model: "gemini-3.8-flash-tts"
+  speed: 1.10
+  trailing_pad_sec: 0.30
+  pronunciation_map:
+    DoT: "डी ओ टी"
+    SIM: "सिम"
+    PIN: "पिन"
+    PAN: "पैन"
+    UPI: "यू पी आई"
+    RBI: "आर बी आई"
+    OTP: "ओ टी पी"
+    KYC: "के वाई सी"
+    EMI: "ई एम आई"
+    SIP: "एस आई पी"
+    IT: "आई टी"
+    AI: "ए आई"
+
+bgm_by_category:
+  india: "assets/bgm/tech_drive.mp3"
+  policy: "assets/bgm/tech_drive.mp3"
+  tech: "assets/bgm/tech_drive.mp3"
+  economy: "assets/bgm/tech_drive.mp3"
+  world: "assets/bgm/tech_drive.mp3"
+  entertainment: "assets/bgm/tech_drive.mp3"
+  money: "assets/bgm/tech_drive.mp3"
+
+archetypes:
+  - id: "impact_explainer"
+    description: "Explain what changed today and how it directly impacts everyday Indians or global consumers."
+    accent_hex: "#1A73E8"
+  - id: "numbers_breakdown"
+    description: "Anchor the story around 2-3 verifiable figures from the report, contrasting before vs after."
+    accent_hex: "#12B5CB"
+  - id: "why_it_matters_now"
+    description: "Connect today's breaking headline to the hidden second-order trend behind it."
+    accent_hex: "#FA903E"
+  - id: "signal_vs_noise"
+    description: "Separate confirmed official facts from viral speculation with crisp journalistic clarity."
+    accent_hex: "#FCC934"

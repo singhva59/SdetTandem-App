@@ -1,0 +1,112 @@
+[
+  {
+    "published_at": "2026-12-13T16:06:24.267476+00:00",
+    "cluster_id": "sample_upi_qa_paradox",
+    "url_hash": "",
+    "headline": "India's UPI crosses 16 billion monthly transactions",
+    "keywords": [],
+    "category": "tech",
+    "video_id": "BZEkxu69W_A",
+    "publish_mode": "public"
+  },
+  {
+    "published_at": "2026-12-13T17:46:38.861524+00:00",
+    "cluster_id": "20261213_whatsapp_sim_binding",
+    "url_hash": "",
+    "headline": "DoT issues graded SIM-binding guidelines for WhatsApp and Telegram",
+    "keywords": [],
+    "category": "tech",
+    "video_id": "Y4t7ZYfIDwE",
+    "publish_mode": "public"
+  },
+  {
+    "published_at": "2026-12-14T20:39:59.376916+00:00",
+    "cluster_id": "20261215_azure-outage-indigo-flights",
+    "url_hash": "",
+    "headline": "Microsoft Azure global outage grounds 287 IndiGo flights across India",
+    "keywords": [],
+    "category": "tech",
+    "video_id": "dmZ6ef0sUqA",
+    "publish_mode": "scheduled"
+  },
+  {
+    "published_at": "2026-12-16T18:44:52.649589+00:00",
+    "cluster_id": "20261217_google-gemini-titanium",
+    "url_hash": "be740a7a536a1811",
+    "headline": "Google Gemini Titanium Found 140 Hidden Flaws in Chromium",
+    "keywords": [
+      "Google Gemini",
+      "Chrome Flaws",
+      "Cyber Security",
+      "Artificial Intelligence",
+      "Machine Learning"
+    ],
+    "category": "tech",
+    "video_id": "KIZDi1DtdYQ",
+    "publish_mode": "public"
+  },
+  {
+    "published_at": "2026-12-18T15:59:27.901003+00:00",
+    "cluster_id": "20261218_roblox-2026-replay-trends-breakdown",
+    "url_hash": "8bcf35af301b87ba",
+    "headline": "Roblox's 2026 Replay: Brookhaven RP leads playtime, 'shawarma' searches hit 56 million",
+    "keywords": [
+      "Roblox",
+      "Roblox 2026",
+      "Brookhaven RP",
+      "Gaming Trends",
+      "Roblox AI"
+    ],
+    "category": "tech",
+    "video_id": "9oklALDaG1c",
+    "publish_mode": "public"
+  },
+  {
+    "published_at": "2026-12-18T19:17:07.445805+00:00",
+    "cluster_id": "20261219_sentry-secret-wars-theory-doomsday",
+    "url_hash": "ea914711e3d5fc8e",
+    "headline": "After Avengers: Doomsday, Secret Wars theory suggests Sentry will be more important than expected",
+    "keywords": [
+      "Secret Wars",
+      "Avengers Doomsday",
+      "Sentry",
+      "Marvel Theory",
+      "MCU Phase 6"
+    ],
+    "category": "india",
+    "video_id": "3OHfJBeSdoA",
+    "publish_mode": "scheduled"
+  },
+  {
+    "published_at": "2026-12-19T18:46:13.798117+00:00",
+    "cluster_id": "20261220_sunny-kaushal-chor-nikal-ke-bhaga-2-bts",
+    "url_hash": "93d6efb8af26f4a8",
+    "headline": "Sunny Kaushal shares unseen BTS photos to thank fans for Chor Nikal Ke Bhaga 2 response",
+    "keywords": [
+      "Sunny Kaushal",
+      "Chor Nikal Ke Bhaga 2",
+      "Netflix India",
+      "Bollywood Sequel",
+      "BTS Photos"
+    ],
+    "category": "india",
+    "video_id": "Ygg47dulFZ8",
+    "publish_mode": "scheduled"
+  },
+  {
+    "published_at": "2026-12-20T18:48:15.367008+00:00",
+    "cluster_id": "20261221_wi-w-vs-pak-w-2nd-odi-henry",
+    "url_hash": "02696e442b87ffeb",
+    "headline": "WI W vs PAK W 2nd ODI: Chinelle Henry's Maiden Ton Levels Series",
+    "keywords": [
+      "Chinelle Henry",
+      "West Indies Women",
+      "Pakistan Women",
+      "WI W vs PAK W",
+      "Cricket News"
+    ],
+    "category": "world",
+    "video_id": "Hzynv5wrPAg",
+    "publish_mode": "scheduled"
+  }
+]

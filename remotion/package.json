@@ -1,0 +1,21 @@
+{
+  "name": "shorts-pipeline-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "render": "remotion render src/index.ts NewsShort ../work/trendinshortsdaily/final_short_remotion.mp4",
+    "still": "remotion still src/index.ts ShortsThumb ../work/trendinshortsdaily/thumbnail_remotion.jpg --image-format=jpeg --jpeg-quality=92"
+  },
+  "dependencies": {
+    "@remotion/captions": "^4.0.400",
+    "@remotion/cli": "^4.0.400",
+    "@remotion/transitions": "^4.0.400",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.400"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}

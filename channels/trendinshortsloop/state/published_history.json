@@ -1,0 +1,76 @@
+[
+  {
+    "published_at": "2026-12-14T05:52:56.634654+00:00",
+    "cluster_id": "20261214_10_rupee_coin_mint_mark",
+    "url_hash": "",
+    "headline": "What the tiny diamond, star, dot, or blank space below the year on Indian coins means",
+    "keywords": [],
+    "category": "india",
+    "video_id": "OsQppnOlJ7c",
+    "publish_mode": "public"
+  },
+  {
+    "published_at": "2026-12-16T19:12:22.764911+00:00",
+    "cluster_id": "20261217_google-cyber-ai",
+    "url_hash": "3f566f6c0ad174bf",
+    "headline": "Google Cyber AI Launch",
+    "keywords": [
+      "Google",
+      "Cyber AI",
+      "Hacking",
+      "Security",
+      "Tech"
+    ],
+    "category": "tech",
+    "video_id": "0aNUpEKmo_E",
+    "publish_mode": "public"
+  },
+  {
+    "published_at": "2026-12-18T19:25:45.245305+00:00",
+    "cluster_id": "20261219_sonamarg-snowfall-rescue-chains",
+    "url_hash": "c3a5e3215606bcec",
+    "headline": "Locals open doors to stranded tourists near Sonamarg",
+    "keywords": [
+      "Sonamarg",
+      "Kashmir snowfall",
+      "Kulan",
+      "snow chains",
+      "Kashmir tourists"
+    ],
+    "category": "india",
+    "video_id": "vkR8obI5T9g",
+    "publish_mode": "scheduled"
+  },
+  {
+    "published_at": "2026-12-19T18:58:49.423600+00:00",
+    "cluster_id": "20261220_avengers-doomsday-disney-stock-impact",
+    "url_hash": "7a8bfeb0a75cf60b",
+    "headline": "Is Doomsday so bad that it will hurt Disney stock?",
+    "keywords": [
+      "Disney Stock",
+      "Avengers Doomsday",
+      "MCU",
+      "Rotten Tomatoes",
+      "Stock Market"
+    ],
+    "category": "money",
+    "video_id": "3lm7Y_EpGok",
+    "publish_mode": "scheduled"
+  },
+  {
+    "published_at": "2026-12-20T18:58:59.160908+00:00",
+    "cluster_id": "20261221_kirti-azad-whip-row-explained",
+    "url_hash": "f4e8a433753ab7f3",
+    "headline": "Kirti Azad defends vote on delimitation-linked women's Act amid TMC whip row",
+    "keywords": [
+      "Kirti Azad",
+      "Mahua Moitra",
+      "Party Whip",
+      "Article 105",
+      "Trinamool Congress"
+    ],
+    "category": "india",
+    "video_id": "R-34_RVLyvQ",
+    "publish_mode": "scheduled"
+  }
+]

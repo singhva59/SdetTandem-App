@@ -1,0 +1,122 @@
+channel:
+  id: "trendinshortsloop"
+  handle: "@trendinshortsloop"
+  tagline: ""
+  category_id: "27"
+  default_language: "hi"
+  language_mode: "hinglish"
+  narration_mode: "solo"
+  target_words_min: 65
+  target_words_max: 82
+  target_scenes: 8
+  video:
+    width: 1080
+    height: 1920
+    fps: 30
+    max_video_bitrate_kbps: 3500
+    audio_bitrate_kbps: 192
+  safe_zone:
+    top_px: 210
+    bottom_px: 580
+    left_px: 60
+    right_px: 150
+  rubric:
+    target_duration_min: 25
+    target_duration_max: 42
+    script_arc: "0-3s: show an everyday object and a surprising question; next: test the common guess against its real mechanism; final: a concise, object-grounded payoff."
+    visual_beat_sec: 1.8
+    max_title_chars: 95
+    loop_ending: false
+    lead_character_style: "topic-adaptive 2D editorial illustration or clean visual diagram matching the story's real object, environment, and mood; vary color palette, framing, and characters naturally per topic (no mandatory hosts)"
+
+voices:
+  india:
+    voice: "hi-IN-SwaraNeural"
+    rate: "+8%"
+    pitch: "+0Hz"
+  tech:
+    voice: "hi-IN-SwaraNeural"
+    rate: "+8%"
+    pitch: "+0Hz"
+  science:
+    voice: "hi-IN-SwaraNeural"
+    rate: "+6%"
+    pitch: "+0Hz"
+  money:
+    voice: "en-IN-PrabhatNeural"
+    rate: "+8%"
+    pitch: "-1Hz"
+  viral:
+    voice: "hi-IN-SwaraNeural"
+    rate: "+10%"
+    pitch: "+0Hz"
+  world:
+    voice: "en-GB-SoniaNeural"
+    rate: "+10%"
+    pitch: "+0Hz"
+
+speakers:
+  curious:
+    name: "Kabir"
+    gemini_voice: "Puck"
+    sarvam_speaker: "shubh_enhi_ads"
+    sarvam_pace: 1.0
+    style: "playful overconfident guesser in casual mustard hoodie/tee inventing a relatable Desi myth in Hinglish"
+    voice: "hi-IN-MadhurNeural"
+    rate: "+18%"
+    pitch: "+2Hz"
+    accent_hex: "#FFD400"
+  explainer:
+    name: "Meera"
+    gemini_voice: "Kore"
+    sarvam_speaker: "sanchita_enhi_companion"
+    sarvam_pace: 1.0
+    style: "observant proof-taker in casual sage/terracotta overshirt busting the myth with a tactile visual check in Hinglish"
+    voice: "hi-IN-SwaraNeural"
+    rate: "+16%"
+    pitch: "+0Hz"
+    accent_hex: "#12B5CB"
+
+tts:
+  provider: "sarvam"
+  sarvam_model: "bulbul:v4-flash"
+  sarvam_language: "hi-IN"
+  sarvam_sample_rate: 48000
+  sarvam_pace: 1.0
+  gemini_model: "gemini-3.8-flash-tts"
+  speed: 1.10
+  trailing_pad_sec: 0.25
+  pronunciation_map:
+    DoT: "डी ओ टी"
+    SIM: "सिम"
+    PIN: "पिन"
+    PAN: "पैन"
+    UPI: "यू पी आई"
+    RBI: "आर बी आई"
+    OTP: "ओ टी पी"
+    KYC: "के वाई सी"
+    EMI: "ई एम आई"
+    SIP: "एस आई पी"
+    AI: "ए आई"
+    NASA: "नासा"
+    ISRO: "इसरो"
+    TBM: "टी बी एम"
+
+bgm_by_category:
+  india: "assets/bgm/tech_drive.mp3"
+  tech: "assets/bgm/tech_drive.mp3"
+  science: "assets/bgm/tech_drive.mp3"
+  money: "assets/bgm/tech_drive.mp3"
+  viral: "assets/bgm/tech_drive.mp3"
+  world: "assets/bgm/tech_drive.mp3"
+
+archetypes:
+  - id: "everyday_paradox_banter"
+    description: "Ghibli Everyday Paradox Banter: drop Kabir & Meera into a relatable Indian scene with an everyday object mystery, reveal the physics/engineering cutaway, and loop back to 0.0s."
+    accent_hex: "#12B5CB"
+  - id: "curiosity_loop"
+    description: "Open with a surprising viral/trending question and loop the final twist seamlessly back to 0.0s."
+    accent_hex: "#FFD400"
+  - id: "myth_vs_mechanism"
+    description: "Contrast what everyone thinks about a trending topic against the hidden real mechanism."
+    accent_hex: "#FA903E"

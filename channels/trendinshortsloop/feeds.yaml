@@ -1,0 +1,29 @@
+trends:
+  india_daily: "https://trends.google.com/trending/rss?geo=IN&hours=24"
+
+feeds:
+  - name: "Google News India Top Trending"
+    url: "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en"
+    category: "viral"
+    authority: 5
+    is_google_news: true
+  - name: "Google News Tech & AI"
+    url: "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-IN&gl=IN&ceid=IN:en"
+    category: "tech"
+    authority: 5
+    is_google_news: true
+  - name: "Google News Science"
+    url: "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-IN&gl=IN&ceid=IN:en"
+    category: "science"
+    authority: 6
+    is_google_news: true
+  - name: "Google News Business & Money"
+    url: "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-IN&gl=IN&ceid=IN:en"
+    category: "money"
+    authority: 5
+    is_google_news: true
+  - name: "Google News World Weird & Global"
+    url: "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-IN&gl=IN&ceid=IN:en"
+    category: "world"
+    authority: 5
+    is_google_news: true

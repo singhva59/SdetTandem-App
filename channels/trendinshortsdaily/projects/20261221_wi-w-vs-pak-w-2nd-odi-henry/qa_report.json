@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "metrics": {
+    "channel_id": "trendinshortsdaily",
+    "project_id": "20261221_wi-w-vs-pak-w-2nd-odi-henry",
+    "title_length": 62,
+    "category_id": "27",
+    "total_duration_sec": 31.168,
+    "caption_word_count": 77,
+    "scene_count": 8,
+    "thumbnail_size": [
+      1080,
+      1920
+    ],
+    "qa_frame_count": 6
+  }
+}

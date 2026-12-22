@@ -1,0 +1,38 @@
+{
+  "channel_id": "trendinshortsdaily",
+  "video_file": "Ek Cloud Glitch Aur 287 IndiGo Flights Cancel Azure Outage Explained.mp4",
+  "thumbnail_file": "thumbnail.jpg",
+  "youtube_title": "Ek Cloud Glitch Aur 287 IndiGo Flights Cancel! | Azure Outage Explained",
+  "youtube_description": "IndiGo flights kyu cancel hui aur Azure cloud outage kaise hua — ek faulty Microsoft Azure update ne IndiGo ka check-in aur boarding pass system band kar diya, jisse 287 flights cancel aur 51,000+ passengers affect hue.\n\nHack nahi—Microsoft ke server update crash ke baad airport counters midnight mein offline ho gaye aur airlines ko manual paper check-in chalana pada.\n\n👇 Kya airlines ke paas offline check-in backup hona mandatory hona chahiye?\n\n#IndiGo #MicrosoftAzure #TechNews",
+  "tags": [
+    "IndiGo flight cancelled",
+    "IndiGo flight cancel kyu hui",
+    "Microsoft Azure outage India",
+    "IndiGo server down reason",
+    "cloud outage flight delay",
+    "IndiGo check in system down",
+    "Azure outage explained Hindi",
+    "airline cloud dependency India"
+  ],
+  "category_id": "27",
+  "default_language": "hi",
+  "contains_synthetic_media": true,
+  "privacy_status": "scheduled",
+  "source_label": "Ministry of Civil Aviation / The Indian Express / The Times of India",
+  "format": "2-character-qa-signal_vs_noise",
+  "voices": [
+    "sarvam:bulbul:v4-flash:shubh_enhi_ads+sanchita_enhi_companion"
+  ],
+  "pinned_comment": "Agar ek cloud update 287 flights rok sakta hai, toh kya har airport counter par offline backup system mandatory hona chahiye? 👇",
+  "story": {
+    "cluster_id": "20261215_azure-outage-indigo-flights",
+    "category": "tech",
+    "headline": "Microsoft Azure global outage grounds 287 IndiGo flights across India",
+    "sources": [
+      "Ministry of Civil Aviation",
+      "The Indian Express",
+      "The Times of India"
+    ]
+  },
+  "publish_at": "2026-12-15T08:00:00+05:30"
+}

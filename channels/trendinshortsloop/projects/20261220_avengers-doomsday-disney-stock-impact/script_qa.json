@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "score": 95,
+  "errors": [],
+  "feedback": "The script is exceptionally well-structured, accurate, and concise. It grounds every statement in specific data points from the source text (40% RT score, $75M preview record, 2% rise to $129, Creutz's analyst warning). The narrative flows logically from the negative review hook to market reaction and concludes with a clear, balanced financial takeaway for investors.",
+  "claim_checks": [
+    {
+      "claim": "Avengers: Doomsday received a 40% score on Rotten Tomatoes.",
+      "supported": true,
+      "evidence_quote": "Doomsday is the lowest-rated movie in MCU history, with a critics score of 40% on Rotten Tomatoes.",
+      "reason": "Exact match with source article detailing the 40% Rotten Tomatoes score."
+    },
+    {
+      "claim": "Doomsday is the lowest-rated movie in MCU history.",
+      "supported": true,
+      "evidence_quote": "Doomsday is the lowest-rated movie in MCU history, with a critics score of 40% on Rotten Tomatoes.",
+      "reason": "Directly confirmed by the text."
+    },
+    {
+      "claim": "Analyst Doug Creutz warned that bad reviews could harm the brand long term.",
+      "supported": true,
+      "evidence_quote": "TD Cowen’s Doug Creutz sent a note to clients on Tuesday warning that the global critical panning of the film puts Disney in a difficult place with the next MCU installment, Avengers: Secret Wars .",
+      "reason": "Directly supported by Creutz's analyst note details."
+    },
+    {
+      "claim": "The movie earned a record $75 million in US previews.",
+      "supported": true,
+      "evidence_quote": "earned a record $75 million in US previews.",
+      "reason": "Direct quote from source text."
+    },
+    {
+      "claim": "Disney stock rose more than 2% to $129.",
+      "supported": true,
+      "evidence_quote": "the stock rose more than 2% to $129 as of 4pm ET yesterday.",
+      "reason": "Direct statement from source."
+    },
+    {
+      "claim": "Short-term preview revenue is high, but rushing upcoming MCU projects risks long-term stock value.",
+      "supported": true,
+      "evidence_quote": "Creutz believes that rushing Secret Wars could spell doom (get it?) for the follow-up’s quality and lead to more negativity around the brand.",
+      "reason": "Summarizes the analyst's contrast between immediate box office numbers and long-term brand risk."
+    }
+  ],
+  "rubric": {
+    "all_claims_identified": true,
+    "hook_specific": true,
+    "viewer_consequence": true,
+    "narrative_progression": true,
+    "concrete_payoff": true,
+    "generic_or_repetitive": false
+  },
+  "provider": "gemini",
+  "attempt": 2,
+  "status": "passed",
+  "script_sha256": "69deeb07f95aceb962272f9d426d104b09de82d71b3378fa66cd727b66bff149",
+  "reviewed_at": "2026-12-19T18:54:50.821304+00:00",
+  "attempts": [
+    {
+      "attempt": 1,
+      "passed": false,
+      "score": 90,
+      "errors": [
+        "The script does not explain a concrete viewer consequence."
+      ],
+      "feedback": "The script is factually precise, closely adhering to the provided source text without fabricating extra details. It features a strong curiosity hook, well-structured Q&A narrative progression, and a concrete payoff with record box office figures. To improve further, explicitly frame the takeaway in terms of direct viewer or investor impact.",
+      "script_sha256": "b20dd362744b6c2ee235632dd501d928df01f177680938b0e2fa12073ceea711"
+    },
+    {
+      "attempt": 2,
+      "passed": true,
+      "score": 95,
+      "errors": [],
+      "feedback": "The script is exceptionally well-structured, accurate, and concise. It grounds every statement in specific data points from the source text (40% RT score, $75M preview record, 2% rise to $129, Creutz's analyst warning). The narrative flows logically from the negative review hook to market reaction and concludes with a clear, balanced financial takeaway for investors.",
+      "script_sha256": "20f8b04e7257a6f40a80ce2b1fd6b4c17b3665177f1f613bcb3e3f95e61e5c56"
+    }
+  ]
+}

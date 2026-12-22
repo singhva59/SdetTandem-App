@@ -1,0 +1,43 @@
+{
+  "channel_id": "trendinshortsdaily",
+  "video_file": "Meta Muse on WhatsApp.mp4",
+  "thumbnail_file": "thumbnail.jpg",
+  "youtube_title": "Meta Muse on WhatsApp",
+  "youtube_description": "Meta launches Muse AI in India. What does it mean for WhatsApp users? Can AI agents replace human support? #MuseAI #WhatsAppIndia #TechNews",
+  "tags": [
+    "Meta",
+    "Muse AI",
+    "WhatsApp",
+    "India",
+    "AI agents",
+    "Tech News"
+  ],
+  "category_id": "27",
+  "default_language": "hi",
+  "contains_synthetic_media": true,
+  "privacy_status": "dry_run",
+  "source_label": "Google News India Business",
+  "format": "2-character-qa-signal_vs_noise",
+  "voices": [
+    "sarvam:bulbul:v4-flash:shubh_enhi_ads+sanchita_enhi_companion"
+  ],
+  "pinned_comment": "Will AI agents replace human support on WhatsApp?",
+  "story": {
+    "cluster_id": "20261217_meta-muse-whatsapp",
+    "slug": "meta-muse-whatsapp",
+    "is_mock": false,
+    "category": "tech",
+    "headline": "Meta Brings Muse AI to India",
+    "canonical_url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "sources": [
+      "Google News India Business"
+    ],
+    "keywords": [
+      "Meta",
+      "Muse AI",
+      "WhatsApp",
+      "India",
+      "AI agents"
+    ]
+  }
+}

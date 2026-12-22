@@ -1,0 +1,795 @@
+{
+  "total_duration_sec": 34.318,
+  "audio_rel": "run/master_audio.m4a",
+  "captions": [
+    {
+      "text": "How",
+      "startMs": 0.0,
+      "endMs": 300.7,
+      "timestampMs": 150.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " did",
+      "startMs": 300.7,
+      "endMs": 601.3,
+      "timestampMs": 451.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Shawarma",
+      "startMs": 601.3,
+      "endMs": 1403.1,
+      "timestampMs": 1002.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " searches",
+      "startMs": 1403.1,
+      "endMs": 2204.9,
+      "timestampMs": 1804.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " hit",
+      "startMs": 2204.9,
+      "endMs": 2505.6,
+      "timestampMs": 2355.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " 56",
+      "startMs": 2505.6,
+      "endMs": 2706.1,
+      "timestampMs": 2605.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " million",
+      "startMs": 2706.1,
+      "endMs": 3407.6,
+      "timestampMs": 3056.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " on",
+      "startMs": 3407.6,
+      "endMs": 3608.1,
+      "timestampMs": 3507.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Roblox?",
+      "startMs": 3608.1,
+      "endMs": 4409.9,
+      "timestampMs": 4009.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " 85%",
+      "startMs": 4499.9,
+      "endMs": 4664.6,
+      "timestampMs": 4582.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " of",
+      "startMs": 4664.6,
+      "endMs": 4829.2,
+      "timestampMs": 4746.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " searchers",
+      "startMs": 4829.2,
+      "endMs": 5570.2,
+      "timestampMs": 5199.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " were",
+      "startMs": 5570.2,
+      "endMs": 5899.5,
+      "timestampMs": 5734.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " playing",
+      "startMs": 5899.5,
+      "endMs": 6475.8,
+      "timestampMs": 6187.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " a",
+      "startMs": 6475.8,
+      "endMs": 6640.5,
+      "timestampMs": 6558.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Scary",
+      "startMs": 6640.5,
+      "endMs": 7052.1,
+      "timestampMs": 6846.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Shawarma",
+      "startMs": 7052.1,
+      "endMs": 7710.8,
+      "timestampMs": 7381.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " horror",
+      "startMs": 7710.8,
+      "endMs": 8204.8,
+      "timestampMs": 7957.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " game!",
+      "startMs": 8204.8,
+      "endMs": 8698.7,
+      "timestampMs": 8451.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Which",
+      "startMs": 8788.8,
+      "endMs": 9267.9,
+      "timestampMs": 9028.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " game",
+      "startMs": 9267.9,
+      "endMs": 9651.1,
+      "timestampMs": 9459.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " was",
+      "startMs": 9651.1,
+      "endMs": 9938.6,
+      "timestampMs": 9794.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " played",
+      "startMs": 9938.6,
+      "endMs": 10513.5,
+      "timestampMs": 10226.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " the",
+      "startMs": 10513.5,
+      "endMs": 10801.0,
+      "timestampMs": 10657.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " most",
+      "startMs": 10801.0,
+      "endMs": 11184.3,
+      "timestampMs": 10992.6,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " in",
+      "startMs": 11184.3,
+      "endMs": 11375.9,
+      "timestampMs": 11280.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " 2026?",
+      "startMs": 11375.9,
+      "endMs": 11950.8,
+      "timestampMs": 11663.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Brookhaven",
+      "startMs": 12040.8,
+      "endMs": 12986.9,
+      "timestampMs": 12513.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " RP",
+      "startMs": 12986.9,
+      "endMs": 13176.1,
+      "timestampMs": 13081.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " topped",
+      "startMs": 13176.1,
+      "endMs": 13743.7,
+      "timestampMs": 13459.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " playtime",
+      "startMs": 13743.7,
+      "endMs": 14500.5,
+      "timestampMs": 14122.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " with",
+      "startMs": 14500.5,
+      "endMs": 14879.0,
+      "timestampMs": 14689.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " 476",
+      "startMs": 14879.0,
+      "endMs": 15162.8,
+      "timestampMs": 15020.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " million",
+      "startMs": 15162.8,
+      "endMs": 15825.0,
+      "timestampMs": 15493.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " daily",
+      "startMs": 15825.0,
+      "endMs": 16298.0,
+      "timestampMs": 16061.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " avatar",
+      "startMs": 16298.0,
+      "endMs": 16865.6,
+      "timestampMs": 16581.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " updates!",
+      "startMs": 16865.6,
+      "endMs": 17717.1,
+      "timestampMs": 17291.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Are",
+      "startMs": 17807.1,
+      "endMs": 18032.0,
+      "timestampMs": 17919.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " live",
+      "startMs": 18032.0,
+      "endMs": 18331.8,
+      "timestampMs": 18181.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " music",
+      "startMs": 18331.8,
+      "endMs": 18706.6,
+      "timestampMs": 18519.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " events",
+      "startMs": 18706.6,
+      "endMs": 19156.3,
+      "timestampMs": 18931.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " pulling",
+      "startMs": 19156.3,
+      "endMs": 19681.1,
+      "timestampMs": 19418.7,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " in",
+      "startMs": 19681.1,
+      "endMs": 19831.0,
+      "timestampMs": 19756.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " record",
+      "startMs": 19831.0,
+      "endMs": 20280.7,
+      "timestampMs": 20055.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " audiences?",
+      "startMs": 20280.7,
+      "endMs": 21105.3,
+      "timestampMs": 20693.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Bruno",
+      "startMs": 21195.3,
+      "endMs": 21632.9,
+      "timestampMs": 21414.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Mars",
+      "startMs": 21632.9,
+      "endMs": 21983.0,
+      "timestampMs": 21808.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " set",
+      "startMs": 21983.0,
+      "endMs": 22245.6,
+      "timestampMs": 22114.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " a",
+      "startMs": 22245.6,
+      "endMs": 22420.6,
+      "timestampMs": 22333.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " record",
+      "startMs": 22420.6,
+      "endMs": 22945.8,
+      "timestampMs": 22683.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " with",
+      "startMs": 22945.8,
+      "endMs": 23295.8,
+      "timestampMs": 23120.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " 12.8",
+      "startMs": 23295.8,
+      "endMs": 23558.4,
+      "timestampMs": 23427.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " million",
+      "startMs": 23558.4,
+      "endMs": 24171.1,
+      "timestampMs": 23864.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " concurrent",
+      "startMs": 24171.1,
+      "endMs": 25046.3,
+      "timestampMs": 24608.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " concert",
+      "startMs": 25046.3,
+      "endMs": 25659.0,
+      "timestampMs": 25352.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " players!",
+      "startMs": 25659.0,
+      "endMs": 26446.7,
+      "timestampMs": 26052.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " How",
+      "startMs": 26536.7,
+      "endMs": 26849.4,
+      "timestampMs": 26693.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " are",
+      "startMs": 26849.4,
+      "endMs": 27162.2,
+      "timestampMs": 27005.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " creators",
+      "startMs": 27162.2,
+      "endMs": 27996.1,
+      "timestampMs": 27579.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " making",
+      "startMs": 27996.1,
+      "endMs": 28621.5,
+      "timestampMs": 28308.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " new",
+      "startMs": 28621.5,
+      "endMs": 28934.3,
+      "timestampMs": 28777.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " games",
+      "startMs": 28934.3,
+      "endMs": 29455.5,
+      "timestampMs": 29194.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " so",
+      "startMs": 29455.5,
+      "endMs": 29664.0,
+      "timestampMs": 29559.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " fast?",
+      "startMs": 29664.0,
+      "endMs": 30289.4,
+      "timestampMs": 29976.7,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Over",
+      "startMs": 30379.4,
+      "endMs": 30752.6,
+      "timestampMs": 30566.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " 80%",
+      "startMs": 30752.6,
+      "endMs": 30939.2,
+      "timestampMs": 30845.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " of",
+      "startMs": 30939.2,
+      "endMs": 31125.8,
+      "timestampMs": 31032.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " top",
+      "startMs": 31125.8,
+      "endMs": 31405.7,
+      "timestampMs": 31265.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " games",
+      "startMs": 31405.7,
+      "endMs": 31872.1,
+      "timestampMs": 31638.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " were",
+      "startMs": 31872.1,
+      "endMs": 32245.3,
+      "timestampMs": 32058.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " built",
+      "startMs": 32245.3,
+      "endMs": 32711.8,
+      "timestampMs": 32478.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " using",
+      "startMs": 32711.8,
+      "endMs": 33178.3,
+      "timestampMs": 32945.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " AI",
+      "startMs": 33178.3,
+      "endMs": 33364.9,
+      "timestampMs": 33271.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " tools!",
+      "startMs": 33364.9,
+      "endMs": 34017.9,
+      "timestampMs": 33691.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    }
+  ],
+  "hook_kicker": "",
+  "hook_line_1": "",
+  "hook_line_2": "",
+  "bottom_pill": "",
+  "headline": "Roblox's 2026 Replay: Brookhaven RP leads playtime, 'shawarma' searches hit 56 million",
+  "source_label": "Google Trends IN",
+  "accent_hex": "#12B5CB",
+  "thumbnail_headline": "ROBLOX 2026 REPLAY DECODED",
+  "channel_handle": "@trendinshortsdaily",
+  "scenes": [
+    {
+      "scene_index": 0,
+      "speaker": "curious",
+      "narration": "Roblox \u092a\u0930 Shawarma search 56 million \u0924\u0915 \u0915\u0948\u0938\u0947 \u092a\u0939\u0941\u0901\u091a \u0917\u092f\u093e?",
+      "start_sec": 0.0,
+      "duration_sec": 4.5,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261218_roblox-2026-replay-trends-breakdown/media/scene_01.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "Roblox \u092a\u0930 Shawarma search 56 million \u0924\u0915 \u0915\u0948\u0938\u0947 \u092a\u0939\u0941\u0901\u091a \u0917\u092f\u093e?",
+      "credit": "",
+      "asset_rel": "run/scene_01.jpg"
+    },
+    {
+      "scene_index": 1,
+      "speaker": "explainer",
+      "narration": "85% searchers Scary Shawarma horror game \u0916\u0947\u0932 \u0930\u0939\u0947 \u0925\u0947!",
+      "start_sec": 4.5,
+      "duration_sec": 4.289,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261218_roblox-2026-replay-trends-breakdown/media/scene_02.jpg",
+      "motion_effect": "pan_right",
+      "card_stat": "",
+      "card_label": "85% searchers Scary Shawarma horror game \u0916\u0947\u0932 \u0930\u0939\u0947 \u0925\u0947!",
+      "credit": "",
+      "asset_rel": "run/scene_02.jpg"
+    },
+    {
+      "scene_index": 2,
+      "speaker": "curious",
+      "narration": "2026 \u092e\u0947\u0902 \u0938\u092c\u0938\u0947 \u095b\u094d\u092f\u093e\u0926\u093e \u0915\u094c\u0928 \u0938\u093e game \u0916\u0947\u0932\u093e \u0917\u092f\u093e?",
+      "start_sec": 8.789,
+      "duration_sec": 3.252,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261218_roblox-2026-replay-trends-breakdown/media/scene_03.jpg",
+      "motion_effect": "pan_left",
+      "card_stat": "",
+      "card_label": "2026 \u092e\u0947\u0902 \u0938\u092c\u0938\u0947 \u095b\u094d\u092f\u093e\u0926\u093e \u0915\u094c\u0928 \u0938\u093e game \u0916\u0947\u0932\u093e \u0917\u092f\u093e?",
+      "credit": "",
+      "asset_rel": "run/scene_03.jpg"
+    },
+    {
+      "scene_index": 3,
+      "speaker": "explainer",
+      "narration": "Brookhaven RP top \u092a\u0930 \u0930\u0939\u093e, daily 476 million avatar updates \u0939\u0941\u090f!",
+      "start_sec": 12.041,
+      "duration_sec": 5.766,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261218_roblox-2026-replay-trends-breakdown/media/scene_04.jpg",
+      "motion_effect": "zoom_out",
+      "card_stat": "",
+      "card_label": "Brookhaven RP top \u092a\u0930 \u0930\u0939\u093e, daily 476 million avatar updates \u0939\u0941\u090f!",
+      "credit": "",
+      "asset_rel": "run/scene_04.jpg"
+    },
+    {
+      "scene_index": 4,
+      "speaker": "curious",
+      "narration": "Live music events \u092e\u0947\u0902 record audience \u0906 \u0930\u0939\u0940 \u0939\u0948?",
+      "start_sec": 17.807,
+      "duration_sec": 3.388,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261218_roblox-2026-replay-trends-breakdown/media/scene_05.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "Live music events \u092e\u0947\u0902 record audience \u0906 \u0930\u0939\u0940 \u0939\u0948?",
+      "credit": "",
+      "asset_rel": "run/scene_05.jpg"
+    },
+    {
+      "scene_index": 5,
+      "speaker": "explainer",
+      "narration": "Bruno Mars show \u0928\u0947 12.8 million concurrent users \u0915\u093e record \u092c\u0928\u093e\u092f\u093e!",
+      "start_sec": 21.195,
+      "duration_sec": 5.341,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261218_roblox-2026-replay-trends-breakdown/media/scene_06.jpg",
+      "motion_effect": "pan_right",
+      "card_stat": "",
+      "card_label": "Bruno Mars show \u0928\u0947 12.8 million concurrent users \u0915\u093e record \u092c\u0928\u093e\u092f\u093e",
+      "credit": "",
+      "asset_rel": "run/scene_06.jpg"
+    },
+    {
+      "scene_index": 6,
+      "speaker": "curious",
+      "narration": "Creators \u0928\u090f games \u0907\u0924\u0928\u0940 \u0924\u0947\u091c\u093c\u0940 \u0938\u0947 \u0915\u0948\u0938\u0947 \u092c\u0928\u093e \u0930\u0939\u0947 \u0939\u0948\u0902?",
+      "start_sec": 26.537,
+      "duration_sec": 3.843,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261218_roblox-2026-replay-trends-breakdown/media/scene_07.jpg",
+      "motion_effect": "pan_left",
+      "card_stat": "",
+      "card_label": "Creators \u0928\u090f games \u0907\u0924\u0928\u0940 \u0924\u0947\u091c\u093c\u0940 \u0938\u0947 \u0915\u0948\u0938\u0947 \u092c\u0928\u093e \u0930\u0939\u0947 \u0939\u0948\u0902?",
+      "credit": "",
+      "asset_rel": "run/scene_07.jpg"
+    },
+    {
+      "scene_index": 7,
+      "speaker": "explainer",
+      "narration": "80% top games AI tools \u0938\u0947 build \u0939\u0941\u090f \u0939\u0948\u0902!",
+      "start_sec": 30.379,
+      "duration_sec": 3.938,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261218_roblox-2026-replay-trends-breakdown/media/scene_08.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "80% top games AI tools \u0938\u0947 build \u0939\u0941\u090f \u0939\u0948\u0902!",
+      "credit": "",
+      "asset_rel": "run/scene_08.jpg"
+    }
+  ]
+}

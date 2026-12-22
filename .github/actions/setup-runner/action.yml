@@ -1,0 +1,117 @@
+name: Setup Shorts Pipeline Runner
+description: Zero-apt reusable machine setup caching .venv, Remotion node_modules, and Noto fonts.
+
+inputs:
+  install-node:
+    description: "Whether to set up Node.js 20 and Remotion dependencies"
+    required: false
+    default: "true"
+  install-remotion:
+    description: "Whether to verify ffmpeg, cache Noto fonts, and ensure Remotion headless browser"
+    required: false
+    default: "true"
+  pip-extras:
+    description: "Optional pip extras spec (e.g. .[full,dev] or .[full])"
+    required: false
+    default: ".[full,dev]"
+  cache-tag:
+    description: "Safe alphanumeric cache key suffix"
+    required: false
+    default: "full-dev"
+
+runs:
+  using: "composite"
+  steps:
+    - name: Set up Python 3.12
+      uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+
+    - name: Cache Python virtualenv
+      id: venv-cache
+      uses: actions/cache@v4
+      with:
+        path: .venv
+        key: venv-v1-${{ runner.os }}-py312-${{ inputs.cache-tag }}-${{ hashFiles('pyproject.toml') }}
+
+    - name: Create virtualenv and install Python dependencies (on cache miss)
+      if: steps.venv-cache.outputs.cache-hit != 'true'
+      shell: bash
+      run: |
+        python -m venv .venv
+        .venv/bin/python -m pip install --upgrade pip
+        .venv/bin/pip install "${{ inputs.pip-extras }}"
+
+    - name: Expose virtualenv on PATH
+      shell: bash
+      run: echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
+
+    - name: Set up Node.js 20
+      if: inputs.install-node == 'true'
+      uses: actions/setup-node@v4
+      with:
+        node-version: "20"
+
+    - name: Cache static FFmpeg & FFprobe
+      if: inputs.install-remotion == 'true'
+      id: ffmpeg-cache
+      uses: actions/cache@v4
+      with:
+        path: ~/.local/bin
+        key: ffmpeg-v1-${{ runner.os }}
+
+    - name: Install static FFmpeg & FFprobe (on cache miss)
+      if: inputs.install-remotion == 'true' && steps.ffmpeg-cache.outputs.cache-hit != 'true'
+      shell: bash
+      run: |
+        if command -v ffmpeg >/dev/null 2>&1 && command -v ffprobe >/dev/null 2>&1; then
+          exit 0
+        fi
+        mkdir -p ~/.local/bin
+        curl -fsSL "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz" -o /tmp/ffmpeg.tar.xz
+        tar -xJf /tmp/ffmpeg.tar.xz -C ~/.local/bin --strip-components=2 --wildcards '*/bin/ffmpeg' '*/bin/ffprobe'
+        chmod +x ~/.local/bin/ffmpeg ~/.local/bin/ffprobe
+        rm -f /tmp/ffmpeg.tar.xz
+
+    - name: Expose ~/.local/bin on PATH
+      if: inputs.install-remotion == 'true'
+      shell: bash
+      run: echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+    - name: Cache Noto fonts
+      if: inputs.install-remotion == 'true'
+      id: fonts-cache
+      uses: actions/cache@v4
+      with:
+        path: ~/.local/share/fonts
+        key: noto-fonts-v1-${{ runner.os }}
+
+    - name: Download Noto Sans & Devanagari fonts (on cache miss)
+      if: inputs.install-remotion == 'true' && steps.fonts-cache.outputs.cache-hit != 'true'
+      shell: bash
+      run: |
+        mkdir -p ~/.local/share/fonts
+        curl -fsSL "https://raw.githubusercontent.com/notofonts/notofonts.github.io/main/fonts/NotoSans/full/ttf/NotoSans-Regular.ttf" -o ~/.local/share/fonts/NotoSans-Regular.ttf
+        curl -fsSL "https://raw.githubusercontent.com/notofonts/notofonts.github.io/main/fonts/NotoSans/full/ttf/NotoSans-Bold.ttf" -o ~/.local/share/fonts/NotoSans-Bold.ttf
+        curl -fsSL "https://raw.githubusercontent.com/notofonts/notofonts.github.io/main/fonts/NotoSansDevanagari/full/ttf/NotoSansDevanagari-Regular.ttf" -o ~/.local/share/fonts/NotoSansDevanagari-Regular.ttf
+        curl -fsSL "https://raw.githubusercontent.com/notofonts/notofonts.github.io/main/fonts/NotoSansDevanagari/full/ttf/NotoSansDevanagari-Bold.ttf" -o ~/.local/share/fonts/NotoSansDevanagari-Bold.ttf
+        fc-cache -f ~/.local/share/fonts || true
+
+    - name: Refresh fontconfig cache on hit
+      if: inputs.install-remotion == 'true' && steps.fonts-cache.outputs.cache-hit == 'true'
+      shell: bash
+      run: fc-cache -f ~/.local/share/fonts || true
+
+    - name: Cache Remotion node_modules and browser
+      if: inputs.install-remotion == 'true'
+      id: remotion-cache
+      uses: actions/cache@v4
+      with:
+        path: remotion/node_modules
+        key: remotion-nm-v1-${{ runner.os }}-${{ hashFiles('remotion/package-lock.json') }}
+
+    - name: Install Remotion dependencies and browser (on cache miss)
+      if: inputs.install-remotion == 'true' && steps.remotion-cache.outputs.cache-hit != 'true'
+      shell: bash
+      working-directory: remotion
+      run: npm ci && npx remotion browser ensure

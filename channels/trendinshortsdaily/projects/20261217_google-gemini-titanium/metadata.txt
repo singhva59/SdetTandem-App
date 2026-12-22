@@ -1,0 +1,16 @@
+TITLE:
+Google Gemini: 140 Chrome खामियाँ
+
+DESCRIPTION:
+Google का Gemini Titanium मॉडल ने 140 नए Chrome खामियाँ ढूंढे! क्या आपका डेटा सुरक्षित है? #GoogleGemini #ChromeFlaws #CyberSecurity
+
+TAGS:
+Google Gemini, Chrome Flaws, Cyber Security, Artificial Intelligence, Machine Learning
+
+PINNED COMMENT:
+क्या Gemini Titanium से आपका डेटा सुरक्षित है? 🤔
+
+PRIVACY: public
+CONTAINS_SYNTHETIC_MEDIA: true
+CATEGORY_ID: 27
+LANGUAGE: hi

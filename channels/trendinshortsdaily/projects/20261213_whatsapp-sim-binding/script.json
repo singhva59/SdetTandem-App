@@ -1,0 +1,122 @@
+{
+  "hook_kicker": "INDIA TECH",
+  "hook_line_1": "",
+  "hook_line_2": "",
+  "bottom_pill": "",
+  "thumbnail_headline": "No SIM, No WhatsApp from Jan 1?",
+  "youtube_title": "No SIM, No WhatsApp from Jan 1?! New DoT Rule Twist 🤯",
+  "youtube_description": "Will WhatsApp & Telegram log out without a SIM card from Jan 1, 2027? Here is the real DoT SIM-binding rule explained.\n\n#WhatsApp #SIMBinding #DigitalIndia #TechNews #Shorts #YouTubeShorts",
+  "tags": [
+    "WhatsApp SIM binding",
+    "WhatsApp new rule 2027",
+    "DoT SIM binding",
+    "Telegram SIM binding"
+  ],
+  "archetype": {
+    "id": "signal_vs_noise",
+    "accent_hex": "#12B5CB"
+  },
+  "story": {
+    "cluster_id": "20261213_whatsapp_sim_binding",
+    "category": "tech",
+    "headline": "DoT issues graded SIM-binding guidelines for WhatsApp and Telegram",
+    "sources": [
+      "DoT India",
+      "Times of India"
+    ]
+  },
+  "scenes": [
+    {
+      "speaker": "curious",
+      "narration": "Wait! क्या 1 January से बिना SIM के",
+      "caption_en": "Wait! Will WhatsApp stop",
+      "visual_mode": "local_image",
+      "local_asset": "sim_01.jpg",
+      "visual_query": "Rohan shocked holding phone SIM alert",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "curious",
+      "narration": "WhatsApp बंद होने वाला है?",
+      "caption_en": "without a SIM from Jan 1?",
+      "visual_mode": "local_image",
+      "local_asset": "sim_02.jpg",
+      "visual_query": "SIM card floating glowing warning",
+      "motion_effect": "zoom_out"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "DoT का SIM-binding rule आ तो रहा है, पर एक बड़ा twist है!",
+      "caption_en": "DoT's SIM-binding rule is coming, with a twist!",
+      "visual_mode": "local_image",
+      "local_asset": "sim_03.jpg",
+      "visual_query": "Aanya explaining DoT telecom rule",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "यह rule digital arrest और cyber scams रोकने के लिए है,",
+      "caption_en": "It targets digital arrest & cyber scams,",
+      "visual_mode": "local_image",
+      "local_asset": "sim_04.jpg",
+      "visual_query": "Cyber scammer shadow dark room shield",
+      "motion_effect": "pan_right"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "ताकि कोई बिना SIM, बाहर बैठकर आपका number न चलाए।",
+      "caption_en": "blocking frauds running your number from abroad.",
+      "visual_mode": "local_image",
+      "local_asset": "sim_05.jpg",
+      "visual_query": "Globe connection blocked shield phone",
+      "motion_effect": "pan_left"
+    },
+    {
+      "speaker": "curious",
+      "narration": "तो क्या मेरा पुराना WhatsApp और Web logout हो जाएगा?",
+      "caption_en": "Wait, will my old WhatsApp and Web log out?",
+      "visual_mode": "local_image",
+      "local_asset": "sim_06.jpg",
+      "visual_query": "Rohan worried looking at laptop and phone",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "नहीं! 1 January 2027 से सिर्फ नए accounts पर यह strict होगा।",
+      "caption_en": "No! From Jan 1, 2027, only NEW accounts need it.",
+      "visual_mode": "local_image",
+      "local_asset": "sim_07.jpg",
+      "visual_query": "Aanya calm reassuring calendar glowing phone",
+      "motion_effect": "zoom_out"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "पुराने users को sudden logout नहीं मिलेगा,",
+      "caption_en": "Existing users stay safe from sudden lockouts,",
+      "visual_mode": "local_image",
+      "local_asset": "sim_08.jpg",
+      "visual_query": "Everyday Indian cafe chat phone safe check",
+      "motion_effect": "pan_right"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "बस suspicious login पर WhatsApp Web बंद हो सकता है!",
+      "caption_en": "unless suspicious logins log out WhatsApp Web!",
+      "visual_mode": "local_image",
+      "local_asset": "sim_09.jpg",
+      "visual_query": "Laptop screen security lock alert",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "curious",
+      "narration": "पर क्या इससे scams सच में रुकेंगे?",
+      "caption_en": "Wait, will this really stop scammers?",
+      "visual_mode": "local_image",
+      "local_asset": "sim_10.jpg",
+      "visual_query": "Rohan thoughtful close up curious question",
+      "motion_effect": "zoom_out"
+    }
+  ],
+  "channel_id": "trendinshortsdaily",
+  "channel_handle": "@trendinshortsdaily"
+}

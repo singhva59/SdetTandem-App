@@ -1,0 +1,677 @@
+[
+  {
+    "text": "How",
+    "startMs": 0.0,
+    "endMs": 302.4,
+    "timestampMs": 151.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " important",
+    "startMs": 302.4,
+    "endMs": 1209.8,
+    "timestampMs": 756.1,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " will",
+    "startMs": 1209.8,
+    "endMs": 1613.0,
+    "timestampMs": 1411.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Sentry",
+    "startMs": 1613.0,
+    "endMs": 2217.9,
+    "timestampMs": 1915.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " be",
+    "startMs": 2217.9,
+    "endMs": 2419.5,
+    "timestampMs": 2318.7,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " in",
+    "startMs": 2419.5,
+    "endMs": 2621.2,
+    "timestampMs": 2520.3,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Secret",
+    "startMs": 2621.2,
+    "endMs": 3226.1,
+    "timestampMs": 2923.6,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Wars",
+    "startMs": 3226.1,
+    "endMs": 3629.3,
+    "timestampMs": 3427.7,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " after",
+    "startMs": 3629.3,
+    "endMs": 4133.4,
+    "timestampMs": 3881.3,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Doomsday?",
+    "startMs": 4133.4,
+    "endMs": 5141.5,
+    "timestampMs": 4637.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Theory",
+    "startMs": 5231.5,
+    "endMs": 5770.9,
+    "timestampMs": 5501.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " suggests",
+    "startMs": 5770.9,
+    "endMs": 6490.1,
+    "timestampMs": 6130.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Sentry",
+    "startMs": 6490.1,
+    "endMs": 7029.5,
+    "timestampMs": 6759.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " will",
+    "startMs": 7029.5,
+    "endMs": 7389.1,
+    "timestampMs": 7209.3,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " be",
+    "startMs": 7389.1,
+    "endMs": 7568.9,
+    "timestampMs": 7479.0,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " far",
+    "startMs": 7568.9,
+    "endMs": 7838.6,
+    "timestampMs": 7703.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " more",
+    "startMs": 7838.6,
+    "endMs": 8198.2,
+    "timestampMs": 8018.4,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " important",
+    "startMs": 8198.2,
+    "endMs": 9007.2,
+    "timestampMs": 8602.7,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " than",
+    "startMs": 9007.2,
+    "endMs": 9366.8,
+    "timestampMs": 9187.0,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " expected!",
+    "startMs": 9366.8,
+    "endMs": 10265.8,
+    "timestampMs": 9816.3,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Will",
+    "startMs": 10355.8,
+    "endMs": 10626.0,
+    "timestampMs": 10490.9,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Sentry",
+    "startMs": 10626.0,
+    "endMs": 11031.2,
+    "timestampMs": 10828.6,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " become",
+    "startMs": 11031.2,
+    "endMs": 11436.5,
+    "timestampMs": 11233.9,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " a",
+    "startMs": 11436.5,
+    "endMs": 11571.5,
+    "timestampMs": 11504.0,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " key",
+    "startMs": 11571.5,
+    "endMs": 11774.2,
+    "timestampMs": 11672.9,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " figure",
+    "startMs": 11774.2,
+    "endMs": 12179.4,
+    "timestampMs": 11976.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " after",
+    "startMs": 12179.4,
+    "endMs": 12517.1,
+    "timestampMs": 12348.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " the",
+    "startMs": 12517.1,
+    "endMs": 12719.7,
+    "timestampMs": 12618.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Doomsday",
+    "startMs": 12719.7,
+    "endMs": 13260.1,
+    "timestampMs": 12989.9,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " event?",
+    "startMs": 13260.1,
+    "endMs": 13732.9,
+    "timestampMs": 13496.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " According",
+    "startMs": 13822.9,
+    "endMs": 14530.4,
+    "timestampMs": 14176.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " to",
+    "startMs": 14530.4,
+    "endMs": 14687.6,
+    "timestampMs": 14609.0,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Secret",
+    "startMs": 14687.6,
+    "endMs": 15159.4,
+    "timestampMs": 14923.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Wars",
+    "startMs": 15159.4,
+    "endMs": 15473.8,
+    "timestampMs": 15316.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " theories,",
+    "startMs": 15473.8,
+    "endMs": 16260.0,
+    "timestampMs": 15866.9,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Sentry's",
+    "startMs": 16260.0,
+    "endMs": 16810.3,
+    "timestampMs": 16535.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " impact",
+    "startMs": 16810.3,
+    "endMs": 17282.0,
+    "timestampMs": 17046.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " will",
+    "startMs": 17282.0,
+    "endMs": 17596.5,
+    "timestampMs": 17439.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " be",
+    "startMs": 17596.5,
+    "endMs": 17753.7,
+    "timestampMs": 17675.1,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " massive.",
+    "startMs": 17753.7,
+    "endMs": 18461.3,
+    "timestampMs": 18107.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Will",
+    "startMs": 18551.3,
+    "endMs": 18934.3,
+    "timestampMs": 18742.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Sentry",
+    "startMs": 18934.3,
+    "endMs": 19508.8,
+    "timestampMs": 19221.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " be",
+    "startMs": 19508.8,
+    "endMs": 19700.4,
+    "timestampMs": 19604.6,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " more",
+    "startMs": 19700.4,
+    "endMs": 20083.4,
+    "timestampMs": 19891.9,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " central",
+    "startMs": 20083.4,
+    "endMs": 20753.7,
+    "timestampMs": 20418.6,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " than",
+    "startMs": 20753.7,
+    "endMs": 21136.7,
+    "timestampMs": 20945.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " his",
+    "startMs": 21136.7,
+    "endMs": 21424.0,
+    "timestampMs": 21280.3,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " expected",
+    "startMs": 21424.0,
+    "endMs": 22190.0,
+    "timestampMs": 21807.0,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " role?",
+    "startMs": 22190.0,
+    "endMs": 22764.5,
+    "timestampMs": 22477.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Sentry",
+    "startMs": 22854.5,
+    "endMs": 23372.7,
+    "timestampMs": 23113.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " will",
+    "startMs": 23372.7,
+    "endMs": 23718.1,
+    "timestampMs": 23545.4,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " receive",
+    "startMs": 23718.1,
+    "endMs": 24322.7,
+    "timestampMs": 24020.4,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " a",
+    "startMs": 24322.7,
+    "endMs": 24495.4,
+    "timestampMs": 24409.1,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " major",
+    "startMs": 24495.4,
+    "endMs": 24927.2,
+    "timestampMs": 24711.3,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " focus",
+    "startMs": 24927.2,
+    "endMs": 25359.0,
+    "timestampMs": 25143.1,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " in",
+    "startMs": 25359.0,
+    "endMs": 25531.7,
+    "timestampMs": 25445.3,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Secret",
+    "startMs": 25531.7,
+    "endMs": 26049.9,
+    "timestampMs": 25790.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Wars.",
+    "startMs": 26049.9,
+    "endMs": 26568.0,
+    "timestampMs": 26309.0,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " What",
+    "startMs": 26658.0,
+    "endMs": 26941.4,
+    "timestampMs": 26799.7,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " changes",
+    "startMs": 26941.4,
+    "endMs": 27437.3,
+    "timestampMs": 27189.3,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " for",
+    "startMs": 27437.3,
+    "endMs": 27649.9,
+    "timestampMs": 27543.6,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Marvel",
+    "startMs": 27649.9,
+    "endMs": 28075.0,
+    "timestampMs": 27862.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " fans",
+    "startMs": 28075.0,
+    "endMs": 28358.4,
+    "timestampMs": 28216.7,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " in",
+    "startMs": 28358.4,
+    "endMs": 28500.0,
+    "timestampMs": 28429.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Secret",
+    "startMs": 28500.0,
+    "endMs": 28925.1,
+    "timestampMs": 28712.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Wars?",
+    "startMs": 28925.1,
+    "endMs": 29350.2,
+    "timestampMs": 29137.7,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Sentry's",
+    "startMs": 29440.2,
+    "endMs": 30128.3,
+    "timestampMs": 29784.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " role",
+    "startMs": 30128.3,
+    "endMs": 30521.5,
+    "timestampMs": 30324.9,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " will",
+    "startMs": 30521.5,
+    "endMs": 30914.8,
+    "timestampMs": 30718.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " completely",
+    "startMs": 30914.8,
+    "endMs": 31897.8,
+    "timestampMs": 31406.3,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " transform",
+    "startMs": 31897.8,
+    "endMs": 32782.5,
+    "timestampMs": 32340.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " the",
+    "startMs": 32782.5,
+    "endMs": 33077.4,
+    "timestampMs": 32929.9,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Secret",
+    "startMs": 33077.4,
+    "endMs": 33667.3,
+    "timestampMs": 33372.4,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Wars",
+    "startMs": 33667.3,
+    "endMs": 34060.5,
+    "timestampMs": 33863.9,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " dynamic!",
+    "startMs": 34060.5,
+    "endMs": 34945.2,
+    "timestampMs": 34502.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  }
+]

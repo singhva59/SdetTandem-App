@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "metrics": {
+    "channel_id": "trendinshortsloop",
+    "project_id": "20261217_google-cyber-ai",
+    "title_length": 22,
+    "category_id": "27",
+    "total_duration_sec": 24.662,
+    "caption_word_count": 53,
+    "scene_count": 8,
+    "thumbnail_size": [
+      1080,
+      1920
+    ],
+    "qa_frame_count": 6
+  }
+}

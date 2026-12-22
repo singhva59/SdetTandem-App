@@ -1,0 +1,57 @@
+{
+  "engine_used": "bulbul:v4-flash",
+  "voice": "shubh_enhi_ads+sanchita_enhi_companion",
+  "total_duration_sec": 31.853,
+  "master_audio_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsloop/projects/20261220_avengers-doomsday-disney-stock-impact/audio/master_audio.m4a",
+  "captions_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsloop/projects/20261220_avengers-doomsday-disney-stock-impact/captions.json",
+  "scene_timings": [
+    {
+      "scene_index": 0,
+      "start_sec": 0.0,
+      "duration_sec": 3.771,
+      "speech_duration_sec": 3.681
+    },
+    {
+      "scene_index": 1,
+      "start_sec": 3.771,
+      "duration_sec": 3.977,
+      "speech_duration_sec": 3.887
+    },
+    {
+      "scene_index": 2,
+      "start_sec": 7.748,
+      "duration_sec": 2.795,
+      "speech_duration_sec": 2.705
+    },
+    {
+      "scene_index": 3,
+      "start_sec": 10.543,
+      "duration_sec": 3.962,
+      "speech_duration_sec": 3.872
+    },
+    {
+      "scene_index": 4,
+      "start_sec": 14.505,
+      "duration_sec": 4.277,
+      "speech_duration_sec": 4.187
+    },
+    {
+      "scene_index": 5,
+      "start_sec": 18.782,
+      "duration_sec": 4.817,
+      "speech_duration_sec": 4.727
+    },
+    {
+      "scene_index": 6,
+      "start_sec": 23.599,
+      "duration_sec": 2.919,
+      "speech_duration_sec": 2.829
+    },
+    {
+      "scene_index": 7,
+      "start_sec": 26.518,
+      "duration_sec": 5.335,
+      "speech_duration_sec": 5.335
+    }
+  ]
+}

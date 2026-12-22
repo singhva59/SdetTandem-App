@@ -1,0 +1,57 @@
+{
+  "engine_used": "bulbul:v4-flash",
+  "voice": "shubh_enhi_ads+sanchita_enhi_companion",
+  "total_duration_sec": 29.877,
+  "master_audio_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsloop/projects/20261221_kirti-azad-whip-row-explained/audio/master_audio.m4a",
+  "captions_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsloop/projects/20261221_kirti-azad-whip-row-explained/captions.json",
+  "scene_timings": [
+    {
+      "scene_index": 0,
+      "start_sec": 0.0,
+      "duration_sec": 2.691,
+      "speech_duration_sec": 2.601
+    },
+    {
+      "scene_index": 1,
+      "start_sec": 2.691,
+      "duration_sec": 4.407,
+      "speech_duration_sec": 4.317
+    },
+    {
+      "scene_index": 2,
+      "start_sec": 7.098,
+      "duration_sec": 2.936,
+      "speech_duration_sec": 2.846
+    },
+    {
+      "scene_index": 3,
+      "start_sec": 10.034,
+      "duration_sec": 3.807,
+      "speech_duration_sec": 3.717
+    },
+    {
+      "scene_index": 4,
+      "start_sec": 13.841,
+      "duration_sec": 3.229,
+      "speech_duration_sec": 3.139
+    },
+    {
+      "scene_index": 5,
+      "start_sec": 17.07,
+      "duration_sec": 5.689,
+      "speech_duration_sec": 5.599
+    },
+    {
+      "scene_index": 6,
+      "start_sec": 22.759,
+      "duration_sec": 3.217,
+      "speech_duration_sec": 3.127
+    },
+    {
+      "scene_index": 7,
+      "start_sec": 25.976,
+      "duration_sec": 3.901,
+      "speech_duration_sec": 3.901
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+[
+  {
+    "text": "Can",
+    "startMs": 0.0,
+    "endMs": 267.9,
+    "timestampMs": 133.9,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " this",
+    "startMs": 267.9,
+    "endMs": 625.0,
+    "timestampMs": 446.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " pipeline",
+    "startMs": 625.0,
+    "endMs": 1339.4,
+    "timestampMs": 982.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " test",
+    "startMs": 1339.4,
+    "endMs": 1696.5,
+    "timestampMs": 1518.0,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " with",
+    "startMs": 1696.5,
+    "endMs": 2053.7,
+    "timestampMs": 1875.1,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " zero",
+    "startMs": 2053.7,
+    "endMs": 2410.8,
+    "timestampMs": 2232.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " API",
+    "startMs": 2410.8,
+    "endMs": 2678.7,
+    "timestampMs": 2544.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " cost?",
+    "startMs": 2678.7,
+    "endMs": 3214.5,
+    "timestampMs": 2946.6,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Usually",
+    "startMs": 3284.5,
+    "endMs": 3876.6,
+    "timestampMs": 3580.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " dry",
+    "startMs": 3876.6,
+    "endMs": 4130.4,
+    "timestampMs": 4003.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " run",
+    "startMs": 4130.4,
+    "endMs": 4384.1,
+    "timestampMs": 4257.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " only",
+    "startMs": 4384.1,
+    "endMs": 4722.5,
+    "timestampMs": 4553.3,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " skips",
+    "startMs": 4722.5,
+    "endMs": 5145.5,
+    "timestampMs": 4934.0,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " the",
+    "startMs": 5145.5,
+    "endMs": 5399.2,
+    "timestampMs": 5272.4,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " final",
+    "startMs": 5399.2,
+    "endMs": 5822.2,
+    "timestampMs": 5610.7,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " upload.",
+    "startMs": 5822.2,
+    "endMs": 6498.9,
+    "timestampMs": 6160.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " So",
+    "startMs": 6568.9,
+    "endMs": 6725.7,
+    "timestampMs": 6647.3,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " cloud",
+    "startMs": 6725.7,
+    "endMs": 7117.7,
+    "timestampMs": 6921.7,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " LLMs",
+    "startMs": 7117.7,
+    "endMs": 7431.3,
+    "timestampMs": 7274.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " and",
+    "startMs": 7431.3,
+    "endMs": 7666.5,
+    "timestampMs": 7548.9,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " image",
+    "startMs": 7666.5,
+    "endMs": 8058.5,
+    "timestampMs": 7862.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " APIs",
+    "startMs": 8058.5,
+    "endMs": 8372.1,
+    "timestampMs": 8215.3,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " keep",
+    "startMs": 8372.1,
+    "endMs": 8685.8,
+    "timestampMs": 8529.0,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " burning",
+    "startMs": 8685.8,
+    "endMs": 9234.6,
+    "timestampMs": 8960.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " quota?",
+    "startMs": 9234.6,
+    "endMs": 9783.4,
+    "timestampMs": 9509.0,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Yes.",
+    "startMs": 9853.4,
+    "endMs": 10162.5,
+    "timestampMs": 10008.0,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Mock",
+    "startMs": 10162.5,
+    "endMs": 10409.7,
+    "timestampMs": 10286.1,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " mode",
+    "startMs": 10409.7,
+    "endMs": 10657.0,
+    "timestampMs": 10533.4,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " uses",
+    "startMs": 10657.0,
+    "endMs": 10904.3,
+    "timestampMs": 10780.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " local",
+    "startMs": 10904.3,
+    "endMs": 11213.3,
+    "timestampMs": 11058.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " fixtures",
+    "startMs": 11213.3,
+    "endMs": 11707.9,
+    "timestampMs": 11460.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " and",
+    "startMs": 11707.9,
+    "endMs": 11893.3,
+    "timestampMs": 11800.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " placeholder",
+    "startMs": 11893.3,
+    "endMs": 12573.3,
+    "timestampMs": 12233.3,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " frames.",
+    "startMs": 12573.3,
+    "endMs": 13067.8,
+    "timestampMs": 12820.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Do",
+    "startMs": 13137.8,
+    "endMs": 13290.8,
+    "timestampMs": 13214.3,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Remotion",
+    "startMs": 13290.8,
+    "endMs": 13902.5,
+    "timestampMs": 13596.6,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " rendering",
+    "startMs": 13902.5,
+    "endMs": 14590.7,
+    "timestampMs": 14246.6,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " and",
+    "startMs": 14590.7,
+    "endMs": 14820.1,
+    "timestampMs": 14705.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " captions",
+    "startMs": 14820.1,
+    "endMs": 15431.8,
+    "timestampMs": 15126.0,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " still",
+    "startMs": 15431.8,
+    "endMs": 15814.1,
+    "timestampMs": 15623.0,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " run",
+    "startMs": 15814.1,
+    "endMs": 16043.5,
+    "timestampMs": 15928.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " real?",
+    "startMs": 16043.5,
+    "endMs": 16502.3,
+    "timestampMs": 16272.9,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Yes,",
+    "startMs": 16572.3,
+    "endMs": 16929.5,
+    "timestampMs": 16750.9,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " FFmpeg",
+    "startMs": 16929.5,
+    "endMs": 17358.0,
+    "timestampMs": 17143.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " and",
+    "startMs": 17358.0,
+    "endMs": 17572.3,
+    "timestampMs": 17465.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Remotion",
+    "startMs": 17572.3,
+    "endMs": 18143.8,
+    "timestampMs": 17858.0,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " render",
+    "startMs": 18143.8,
+    "endMs": 18572.4,
+    "timestampMs": 18358.1,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " the",
+    "startMs": 18572.4,
+    "endMs": 18786.7,
+    "timestampMs": 18679.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " real",
+    "startMs": 18786.7,
+    "endMs": 19072.4,
+    "timestampMs": 18929.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " 9:16",
+    "startMs": 19072.4,
+    "endMs": 19286.7,
+    "timestampMs": 19179.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " video.",
+    "startMs": 19286.7,
+    "endMs": 19786.7,
+    "timestampMs": 19536.7,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Can",
+    "startMs": 19856.7,
+    "endMs": 20066.4,
+    "timestampMs": 19961.6,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " this",
+    "startMs": 20066.4,
+    "endMs": 20345.9,
+    "timestampMs": 20206.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " mock",
+    "startMs": 20345.9,
+    "endMs": 20625.4,
+    "timestampMs": 20485.7,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " video",
+    "startMs": 20625.4,
+    "endMs": 20974.8,
+    "timestampMs": 20800.1,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " ever",
+    "startMs": 20974.8,
+    "endMs": 21254.3,
+    "timestampMs": 21114.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " upload",
+    "startMs": 21254.3,
+    "endMs": 21673.6,
+    "timestampMs": 21463.9,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " to",
+    "startMs": 21673.6,
+    "endMs": 21813.4,
+    "timestampMs": 21743.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " YouTube",
+    "startMs": 21813.4,
+    "endMs": 22302.5,
+    "timestampMs": 22058.0,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " by",
+    "startMs": 22302.5,
+    "endMs": 22442.3,
+    "timestampMs": 22372.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " mistake?",
+    "startMs": 22442.3,
+    "endMs": 23071.2,
+    "timestampMs": 22756.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Never.",
+    "startMs": 23141.2,
+    "endMs": 23679.7,
+    "timestampMs": 23410.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Safety",
+    "startMs": 23679.7,
+    "endMs": 24141.2,
+    "timestampMs": 23910.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " guards",
+    "startMs": 24141.2,
+    "endMs": 24602.8,
+    "timestampMs": 24372.0,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " block",
+    "startMs": 24602.8,
+    "endMs": 24987.4,
+    "timestampMs": 24795.1,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " any",
+    "startMs": 24987.4,
+    "endMs": 25218.2,
+    "timestampMs": 25102.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " non",
+    "startMs": 25218.2,
+    "endMs": 25449.0,
+    "timestampMs": 25333.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " dry",
+    "startMs": 25449.0,
+    "endMs": 25679.8,
+    "timestampMs": 25564.4,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " run",
+    "startMs": 25679.8,
+    "endMs": 25910.5,
+    "timestampMs": 25795.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " upload.",
+    "startMs": 25910.5,
+    "endMs": 26525.9,
+    "timestampMs": 26218.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  }
+]

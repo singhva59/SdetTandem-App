@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "metrics": {
+    "channel_id": "trendinshortsloop",
+    "project_id": "20261219_sonamarg-snowfall-rescue-chains",
+    "title_length": 67,
+    "category_id": "27",
+    "total_duration_sec": 30.218,
+    "caption_word_count": 84,
+    "scene_count": 8,
+    "thumbnail_size": [
+      1080,
+      1920
+    ],
+    "qa_frame_count": 6
+  }
+}

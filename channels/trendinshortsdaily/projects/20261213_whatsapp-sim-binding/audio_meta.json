@@ -1,0 +1,69 @@
+{
+  "engine_used": "bulbul:v4-flash",
+  "voice": "shubh_enhi_ads+sanchita_enhi_companion",
+  "total_duration_sec": 32.9,
+  "master_audio_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_whatsapp-sim-binding/audio/master_audio.m4a",
+  "captions_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_whatsapp-sim-binding/captions.json",
+  "scene_timings": [
+    {
+      "scene_index": 0,
+      "start_sec": 0.0,
+      "duration_sec": 2.762,
+      "speech_duration_sec": 2.762
+    },
+    {
+      "scene_index": 1,
+      "start_sec": 2.762,
+      "duration_sec": 1.816,
+      "speech_duration_sec": 1.726
+    },
+    {
+      "scene_index": 2,
+      "start_sec": 4.579,
+      "duration_sec": 4.987,
+      "speech_duration_sec": 4.987
+    },
+    {
+      "scene_index": 3,
+      "start_sec": 9.566,
+      "duration_sec": 3.657,
+      "speech_duration_sec": 3.657
+    },
+    {
+      "scene_index": 4,
+      "start_sec": 13.223,
+      "duration_sec": 3.415,
+      "speech_duration_sec": 3.325
+    },
+    {
+      "scene_index": 5,
+      "start_sec": 16.638,
+      "duration_sec": 2.369,
+      "speech_duration_sec": 2.279
+    },
+    {
+      "scene_index": 6,
+      "start_sec": 19.006,
+      "duration_sec": 4.641,
+      "speech_duration_sec": 4.641
+    },
+    {
+      "scene_index": 7,
+      "start_sec": 23.647,
+      "duration_sec": 2.707,
+      "speech_duration_sec": 2.707
+    },
+    {
+      "scene_index": 8,
+      "start_sec": 26.355,
+      "duration_sec": 3.958,
+      "speech_duration_sec": 3.868
+    },
+    {
+      "scene_index": 9,
+      "start_sec": 30.312,
+      "duration_sec": 2.588,
+      "speech_duration_sec": 2.588
+    }
+  ]
+}

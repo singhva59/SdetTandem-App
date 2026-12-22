@@ -1,0 +1,16 @@
+TITLE:
+Meta Muse on WhatsApp
+
+DESCRIPTION:
+Meta launches Muse AI in India. What does it mean for WhatsApp users? Can AI agents replace human support? #MuseAI #WhatsAppIndia #TechNews
+
+TAGS:
+Meta, Muse AI, WhatsApp, India, AI agents, Tech News
+
+PINNED COMMENT:
+Will AI agents replace human support on WhatsApp?
+
+PRIVACY: dry_run
+CONTAINS_SYNTHETIC_MEDIA: true
+CATEGORY_ID: 27
+LANGUAGE: hi

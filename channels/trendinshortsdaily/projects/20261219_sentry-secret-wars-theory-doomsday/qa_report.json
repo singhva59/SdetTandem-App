@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [
+    "Audio duration 35.24s slightly exceeds rubric max 35.0s (within 1.5s tolerance)."
+  ],
+  "metrics": {
+    "channel_id": "trendinshortsdaily",
+    "project_id": "20261219_sentry-secret-wars-theory-doomsday",
+    "title_length": 62,
+    "category_id": "27",
+    "total_duration_sec": 35.245,
+    "caption_word_count": 75,
+    "scene_count": 8,
+    "thumbnail_size": [
+      1080,
+      1920
+    ],
+    "qa_frame_count": 6
+  }
+}

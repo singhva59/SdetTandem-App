@@ -1,0 +1,142 @@
+{
+  "hook_kicker": "INDIA TECH",
+  "hook_line_1": "",
+  "hook_line_2": "",
+  "bottom_pill": "",
+  "thumbnail_headline": "UPI Is Free, Yet Beats the World?",
+  "youtube_title": "UPI Is Free, Yet Beats the World? 16 Billion Secret!",
+  "youtube_description": "Zero fee होने के बावजूद भारत का UPI हर महीने 16 billion+ transactions और 6,000+ payments/second के साथ दुनिया के 7 देशों में कैसे पहुंचा?\n\n#UPI #DigitalIndia #FintechIndia #IndiaTech #Shorts",
+  "tags": [
+    "UPI",
+    "UPI 16 billion transactions",
+    "Digital India",
+    "NPCI",
+    "UPI Lite",
+    "Fintech India",
+    "India Tech"
+  ],
+  "archetype": {
+    "id": "numbers_breakdown",
+    "accent_hex": "#12B5CB"
+  },
+  "story": {
+    "category": "tech",
+    "headline": "India's UPI crosses 16 billion monthly transactions",
+    "sources": [
+      "NPCI",
+      "PIB India"
+    ]
+  },
+  "scenes": [
+    {
+      "speaker": "curious",
+      "narration": "अरे एक second! UPI हर payment FREE में देता है—",
+      "caption_en": "Wait a sec! UPI is FREE,",
+      "visual_mode": "local_image",
+      "local_asset": "qa_01.jpg",
+      "visual_query": "Unified Payments Interface India QR code",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "curious",
+      "narration": "फिर भी दुनिया का number one system कैसे बन गया?",
+      "caption_en": "so how did it beat the whole world?",
+      "visual_mode": "local_image",
+      "local_asset": "qa_05.jpg",
+      "visual_query": "UPI global crown leader",
+      "motion_effect": "zoom_out"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "क्योंकि सिर्फ एक महीने में UPI ने 16 billion",
+      "caption_en": "Because UPI cleared over 16 BILLION",
+      "visual_mode": "local_image",
+      "local_asset": "qa_02.jpg",
+      "visual_query": "digital payments india skyline",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "से ज़्यादा transactions clear कर दिए—",
+      "caption_en": "transactions in one month,",
+      "visual_mode": "local_image",
+      "local_asset": "qa_06.jpg",
+      "visual_query": "indian metropolis transactions light trails",
+      "motion_effect": "pan_right"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "मतलब हर second 6,000 से ज़्यादा payments!",
+      "caption_en": "that's 6,000+ payments every single second!",
+      "visual_mode": "local_image",
+      "local_asset": "cartoon_05.jpg",
+      "visual_query": "digital payments india skyline",
+      "motion_effect": "pan_left"
+    },
+    {
+      "speaker": "curious",
+      "narration": "क्या, 6,000 हर second?!",
+      "caption_en": "6,000 a second?!",
+      "visual_mode": "local_image",
+      "local_asset": "qa_03.jpg",
+      "visual_query": "Indian shopping mall",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "curious",
+      "narration": "इतने सारे payments सिर्फ big city malls से आते हैं क्या?",
+      "caption_en": "Are those all just big city malls?",
+      "visual_mode": "local_image",
+      "local_asset": "qa_07.jpg",
+      "visual_query": "Indian luxury mall boutique",
+      "motion_effect": "pan_right"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "अरे बिल्कुल नहीं! आधे से ज़्यादा",
+      "caption_en": "Not at all! Over HALF",
+      "visual_mode": "local_image",
+      "local_asset": "qa_04.jpg",
+      "visual_query": "Indian street market vendor",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "payments छोटे chai और street vendors से आते हैं—",
+      "caption_en": "come from chai & street vendors,",
+      "visual_mode": "local_image",
+      "local_asset": "qa_08.jpg",
+      "visual_query": "Indian street vendors rickshaw QR",
+      "motion_effect": "pan_left"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "और UPI Lite ने तो offline भी इन्हें super fast बना दिया!",
+      "caption_en": "and UPI Lite makes them lightning fast even offline!",
+      "visual_mode": "local_image",
+      "local_asset": "qa_09.jpg",
+      "visual_query": "UPI Lite offline hillside payment",
+      "motion_effect": "zoom_out"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "इसीलिए अब France, Singapore और UAE समेत 7 countries UPI चला रही हैं!",
+      "caption_en": "Now 7 nations, France, Singapore & UAE, run UPI!",
+      "visual_mode": "local_image",
+      "local_asset": "cartoon_04.jpg",
+      "visual_query": "global upi map",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "curious",
+      "narration": "मतलब अब cash खत्म होने वाला है क्या?",
+      "caption_en": "Wait, so is cash done?",
+      "visual_mode": "local_image",
+      "local_asset": "qa_10.jpg",
+      "visual_query": "empty leather wallet cash question",
+      "motion_effect": "zoom_out"
+    }
+  ],
+  "channel_id": "trendinshortsdaily",
+  "channel_handle": "@trendinshortsdaily"
+}

@@ -1,0 +1,94 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "5EIt7OTp1qRdoUhdJLMYmDVBw-4",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "oB4mkWH8_SUSC-tGtzDIzmXTpT8",
+      "id": "njnyVrjGn5Q",
+      "snippet": {
+        "publishedAt": "2026-12-13T11:46:29Z",
+        "channelId": "UC7FJAtqIzACxIskUjMNAAuA",
+        "title": "India's UPI Hit 16 Billion Transactions! अब 7 देशों में चलेगा UPI 🤯 #Shorts",
+        "description": "भारत का UPI network हर महीने 16 billion+ transactions और 6,000+ payments/second के साथ world record तोड़ रहा है!\n\nStreet vendors, UPI Lite offline wallets और France, Singapore, UAE, Sri Lanka, Mauritius, Nepal और Bhutan में global expansion की पूरी कहानी जानिए सिर्फ 36 seconds में।\n\nReporting Sources: NPCI / PIB India\n\n#UPI #DigitalIndia #FintechIndia #IndiaTech #Shorts\n\nReporting Sources: NPCI / PIB India",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/njnyVrjGn5Q/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/njnyVrjGn5Q/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/njnyVrjGn5Q/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/njnyVrjGn5Q/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/njnyVrjGn5Q/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/njnyVrjGn5Q/sardefault.jpg",
+            "width": 1080,
+            "height": 1920
+          }
+        },
+        "channelTitle": "trendinshortsdaily",
+        "tags": [
+          "16 billion UPI transactions",
+          "Digital India",
+          "Fintech India",
+          "Hindi news shorts",
+          "India tech news",
+          "NPCI",
+          "UPI",
+          "UPI Lite",
+          "UPI in France",
+          "UPI in Singapore",
+          "UPI in UAE",
+          "UPI international",
+          "UPI news",
+          "UPI record"
+        ],
+        "categoryId": "25",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "hi",
+        "localized": {
+          "title": "India's UPI Hit 16 Billion Transactions! अब 7 देशों में चलेगा UPI 🤯 #Shorts",
+          "description": "भारत का UPI network हर महीने 16 billion+ transactions और 6,000+ payments/second के साथ world record तोड़ रहा है!\n\nStreet vendors, UPI Lite offline wallets और France, Singapore, UAE, Sri Lanka, Mauritius, Nepal और Bhutan में global expansion की पूरी कहानी जानिए सिर्फ 36 seconds में।\n\nReporting Sources: NPCI / PIB India\n\n#UPI #DigitalIndia #FintechIndia #IndiaTech #Shorts\n\nReporting Sources: NPCI / PIB India"
+        },
+        "defaultAudioLanguage": "hi"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "statistics": {
+        "viewCount": "4",
+        "likeCount": "1",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 1
+  }
+}

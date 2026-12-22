@@ -1,0 +1,931 @@
+{
+  "total_duration_sec": 44.495,
+  "audio_rel": "run/master_audio.m4a",
+  "captions": [
+    {
+      "text": "Grab",
+      "startMs": 0.0,
+      "endMs": 790.3,
+      "timestampMs": 395.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " a",
+      "startMs": 790.3,
+      "endMs": 1185.5,
+      "timestampMs": 987.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " \u20b910",
+      "startMs": 1185.5,
+      "endMs": 1580.7,
+      "timestampMs": 1383.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " coin,",
+      "startMs": 1580.7,
+      "endMs": 2766.2,
+      "timestampMs": 2173.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " that",
+      "startMs": 2766.2,
+      "endMs": 3556.6,
+      "timestampMs": 3161.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " tiny",
+      "startMs": 3556.6,
+      "endMs": 4346.9,
+      "timestampMs": 3951.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " mark",
+      "startMs": 4346.9,
+      "endMs": 5137.3,
+      "timestampMs": 4742.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " is",
+      "startMs": 5137.3,
+      "endMs": 5532.4,
+      "timestampMs": 5334.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " a",
+      "startMs": 5532.4,
+      "endMs": 5927.6,
+      "timestampMs": 5730.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " secret",
+      "startMs": 5927.6,
+      "endMs": 7113.1,
+      "timestampMs": 6520.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " code!",
+      "startMs": 7113.1,
+      "endMs": 8298.6,
+      "timestampMs": 7705.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Wait,",
+      "startMs": 8388.6,
+      "endMs": 8879.6,
+      "timestampMs": 8634.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " is",
+      "startMs": 8879.6,
+      "endMs": 9043.2,
+      "timestampMs": 8961.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " a",
+      "startMs": 9043.2,
+      "endMs": 9206.9,
+      "timestampMs": 9125.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " coin",
+      "startMs": 9206.9,
+      "endMs": 9534.2,
+      "timestampMs": 9370.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " without",
+      "startMs": 9534.2,
+      "endMs": 10107.0,
+      "timestampMs": 9820.6,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " any",
+      "startMs": 10107.0,
+      "endMs": 10352.5,
+      "timestampMs": 10229.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " mark",
+      "startMs": 10352.5,
+      "endMs": 10679.8,
+      "timestampMs": 10516.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " fake?!",
+      "startMs": 10679.8,
+      "endMs": 11170.7,
+      "timestampMs": 10925.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " No!",
+      "startMs": 11260.7,
+      "endMs": 11565.7,
+      "timestampMs": 11413.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " That's",
+      "startMs": 11565.7,
+      "endMs": 11946.9,
+      "timestampMs": 11756.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " the",
+      "startMs": 11946.9,
+      "endMs": 12175.6,
+      "timestampMs": 12061.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " exact",
+      "startMs": 12175.6,
+      "endMs": 12556.8,
+      "timestampMs": 12366.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " myth",
+      "startMs": 12556.8,
+      "endMs": 12861.8,
+      "timestampMs": 12709.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " 99%",
+      "startMs": 12861.8,
+      "endMs": 13014.2,
+      "timestampMs": 12938.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " people",
+      "startMs": 13014.2,
+      "endMs": 13471.7,
+      "timestampMs": 13243.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " believe!",
+      "startMs": 13471.7,
+      "endMs": 14157.9,
+      "timestampMs": 13814.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " That",
+      "startMs": 14157.9,
+      "endMs": 14578.3,
+      "timestampMs": 14368.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " tiny",
+      "startMs": 14578.3,
+      "endMs": 14998.7,
+      "timestampMs": 14788.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " symbol",
+      "startMs": 14998.7,
+      "endMs": 15629.4,
+      "timestampMs": 15314.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " reveals",
+      "startMs": 15629.4,
+      "endMs": 16365.2,
+      "timestampMs": 15997.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " which",
+      "startMs": 16365.2,
+      "endMs": 16890.8,
+      "timestampMs": 16628.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " of",
+      "startMs": 16890.8,
+      "endMs": 17101.0,
+      "timestampMs": 16995.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " India's",
+      "startMs": 17101.0,
+      "endMs": 17731.7,
+      "timestampMs": 17416.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " 4",
+      "startMs": 17731.7,
+      "endMs": 17941.9,
+      "timestampMs": 17836.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " mints",
+      "startMs": 17941.9,
+      "endMs": 18467.4,
+      "timestampMs": 18204.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " made",
+      "startMs": 18467.4,
+      "endMs": 18887.9,
+      "timestampMs": 18677.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " it!",
+      "startMs": 18887.9,
+      "endMs": 19308.3,
+      "timestampMs": 19098.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Solid",
+      "startMs": 19308.3,
+      "endMs": 19831.4,
+      "timestampMs": 19569.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " diamond",
+      "startMs": 19831.4,
+      "endMs": 20563.8,
+      "timestampMs": 20197.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " under",
+      "startMs": 20563.8,
+      "endMs": 21086.9,
+      "timestampMs": 20825.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " the",
+      "startMs": 21086.9,
+      "endMs": 21400.7,
+      "timestampMs": 21243.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " year?",
+      "startMs": 21400.7,
+      "endMs": 22028.4,
+      "timestampMs": 21714.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Minted",
+      "startMs": 22028.4,
+      "endMs": 22656.1,
+      "timestampMs": 22342.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " in",
+      "startMs": 22656.1,
+      "endMs": 22865.4,
+      "timestampMs": 22760.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Mumbai;",
+      "startMs": 22865.4,
+      "endMs": 23493.1,
+      "timestampMs": 23179.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Five-pointed",
+      "startMs": 23493.1,
+      "endMs": 24262.9,
+      "timestampMs": 23878.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " star?",
+      "startMs": 24262.9,
+      "endMs": 24682.7,
+      "timestampMs": 24472.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " It",
+      "startMs": 24682.7,
+      "endMs": 24822.7,
+      "timestampMs": 24752.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " came",
+      "startMs": 24822.7,
+      "endMs": 25102.6,
+      "timestampMs": 24962.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " straight",
+      "startMs": 25102.6,
+      "endMs": 25662.5,
+      "timestampMs": 25382.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " from",
+      "startMs": 25662.5,
+      "endMs": 25942.4,
+      "timestampMs": 25802.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Hyderabad!",
+      "startMs": 25942.4,
+      "endMs": 26712.1,
+      "timestampMs": 26327.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Wait,",
+      "startMs": 26802.1,
+      "endMs": 27372.1,
+      "timestampMs": 27087.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " mine",
+      "startMs": 27372.1,
+      "endMs": 27752.1,
+      "timestampMs": 27562.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " just",
+      "startMs": 27752.1,
+      "endMs": 28132.0,
+      "timestampMs": 27942.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " has",
+      "startMs": 28132.0,
+      "endMs": 28417.0,
+      "timestampMs": 28274.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " a",
+      "startMs": 28417.0,
+      "endMs": 28607.0,
+      "timestampMs": 28512.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " single",
+      "startMs": 28607.0,
+      "endMs": 29176.9,
+      "timestampMs": 28892.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " round",
+      "startMs": 29176.9,
+      "endMs": 29651.9,
+      "timestampMs": 29414.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " dot?",
+      "startMs": 29651.9,
+      "endMs": 30126.8,
+      "timestampMs": 29889.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " That's",
+      "startMs": 30216.8,
+      "endMs": 30841.0,
+      "timestampMs": 30528.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Noida,",
+      "startMs": 30841.0,
+      "endMs": 31714.9,
+      "timestampMs": 31278.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " India's",
+      "startMs": 31714.9,
+      "endMs": 32463.9,
+      "timestampMs": 32089.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " newest",
+      "startMs": 32463.9,
+      "endMs": 33212.9,
+      "timestampMs": 32838.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " mint",
+      "startMs": 33212.9,
+      "endMs": 33712.3,
+      "timestampMs": 33462.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " from",
+      "startMs": 33712.3,
+      "endMs": 34211.6,
+      "timestampMs": 33961.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " 1988!",
+      "startMs": 34211.6,
+      "endMs": 34960.6,
+      "timestampMs": 34586.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " And",
+      "startMs": 34960.6,
+      "endMs": 35296.3,
+      "timestampMs": 35128.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " totally",
+      "startMs": 35296.3,
+      "endMs": 36079.4,
+      "timestampMs": 35687.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " blank?",
+      "startMs": 36079.4,
+      "endMs": 36862.6,
+      "timestampMs": 36471.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " That's",
+      "startMs": 36862.6,
+      "endMs": 37422.0,
+      "timestampMs": 37142.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Kolkata,",
+      "startMs": 37422.0,
+      "endMs": 38429.0,
+      "timestampMs": 37925.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " India's",
+      "startMs": 38429.0,
+      "endMs": 39100.2,
+      "timestampMs": 38764.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " oldest",
+      "startMs": 39100.2,
+      "endMs": 39771.5,
+      "timestampMs": 39435.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " 1757",
+      "startMs": 39771.5,
+      "endMs": 40219.1,
+      "timestampMs": 39995.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " mint!",
+      "startMs": 40219.1,
+      "endMs": 40890.4,
+      "timestampMs": 40554.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Check",
+      "startMs": 40980.4,
+      "endMs": 41388.5,
+      "timestampMs": 41184.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " your",
+      "startMs": 41388.5,
+      "endMs": 41715.0,
+      "timestampMs": 41551.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " coin",
+      "startMs": 41715.0,
+      "endMs": 42041.5,
+      "timestampMs": 41878.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " &",
+      "startMs": 42041.5,
+      "endMs": 42204.7,
+      "timestampMs": 42123.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " comment",
+      "startMs": 42204.7,
+      "endMs": 42776.1,
+      "timestampMs": 42490.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " your",
+      "startMs": 42776.1,
+      "endMs": 43102.6,
+      "timestampMs": 42939.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " city",
+      "startMs": 43102.6,
+      "endMs": 43429.1,
+      "timestampMs": 43265.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " right",
+      "startMs": 43429.1,
+      "endMs": 43837.2,
+      "timestampMs": 43633.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " now!",
+      "startMs": 43837.2,
+      "endMs": 44245.4,
+      "timestampMs": 44041.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    }
+  ],
+  "hook_kicker": "TRENDING TWIST",
+  "hook_line_1": "",
+  "hook_line_2": "",
+  "bottom_pill": "",
+  "headline": "What the tiny diamond, star, dot, or blank space below the year on Indian coins means",
+  "source_label": "SPMCIL India Government Mints / RBI Coinage Guide",
+  "accent_hex": "#12B5CB",
+  "thumbnail_headline": "Apne \u20b910 Coin Ka Secret Mark Dekho!",
+  "channel_handle": "@trendinshortsloop",
+  "scenes": [
+    {
+      "scene_index": 0,
+      "speaker": "explainer",
+      "narration": "\u0905\u092a\u0928\u0940 \u091c\u0947\u092c \u0938\u0947 10 \u0930\u0941\u092a\u092f\u0947 \u0915\u093e \u0938\u093f\u0915\u094d\u0915\u093e \u0928\u093f\u0915\u093e\u0932\u094b\u2014\u0938\u093e\u0932 \u0915\u0947 \u0928\u0940\u091a\u0947 \u092f\u0947 \u091b\u094b\u091f\u093e \u0938\u093e dot \u092f\u093e star \u0928\u0915\u0932\u0940 \u0928\u0939\u0940\u0902, \u090f\u0915 secret code \u0939\u0948!",
+      "start_sec": 0.0,
+      "duration_sec": 8.389,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsloop/projects/20261214_10-rupee-coin-mint-mark/media/coin_01.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "TRENDING TWIST",
+      "card_label": "\u0905\u092a\u0928\u0940 \u091c\u0947\u092c \u0938\u0947 10 \u0930\u0941\u092a\u092f\u0947 \u0915\u093e \u0938\u093f\u0915\u094d\u0915\u093e \u0928\u093f\u0915\u093e\u0932\u094b\u2014\u0938\u093e\u0932 \u0915\u0947 \u0928\u0940\u091a\u0947 \u092f\u0947 \u091b\u094b\u091f\u093e \u0938\u093e dot",
+      "credit": "",
+      "asset_rel": "run/coin_01.jpg"
+    },
+    {
+      "scene_index": 1,
+      "speaker": "curious",
+      "narration": "Wait! \u092e\u0924\u0932\u092c \u092c\u093f\u0928\u093e mark \u0935\u093e\u0932\u093e coin \u0905\u0938\u0932\u0940 \u0928\u0939\u0940\u0902 \u0939\u094b\u0924\u093e?",
+      "start_sec": 8.389,
+      "duration_sec": 2.872,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsloop/projects/20261214_10-rupee-coin-mint-mark/media/coin_02.jpg",
+      "motion_effect": "zoom_out",
+      "card_stat": "TRENDING TWIST",
+      "card_label": "Wait! \u092e\u0924\u0932\u092c \u092c\u093f\u0928\u093e mark \u0935\u093e\u0932\u093e coin \u0905\u0938\u0932\u0940 \u0928\u0939\u0940\u0902 \u0939\u094b\u0924\u093e?",
+      "credit": "",
+      "asset_rel": "run/coin_02.jpg"
+    },
+    {
+      "scene_index": 2,
+      "speaker": "explainer",
+      "narration": "\u0928\u0939\u0940\u0902, \u092f\u0939\u0940 \u0924\u094b 99 percent \u0932\u094b\u0917 \u0917\u0932\u0924 \u0938\u092e\u091d\u0924\u0947 \u0939\u0948\u0902!",
+      "start_sec": 11.261,
+      "duration_sec": 2.897,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsloop/projects/20261214_10-rupee-coin-mint-mark/media/coin_03.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "TRENDING TWIST",
+      "card_label": "\u0928\u0939\u0940\u0902, \u092f\u0939\u0940 \u0924\u094b 99 percent \u0932\u094b\u0917 \u0917\u0932\u0924 \u0938\u092e\u091d\u0924\u0947 \u0939\u0948\u0902!",
+      "credit": "",
+      "asset_rel": "run/coin_03.jpg"
+    },
+    {
+      "scene_index": 3,
+      "speaker": "explainer",
+      "narration": "\u092f\u0947 \u0928\u093f\u0936\u093e\u0928 \u092c\u0924\u093e\u0924\u093e \u0939\u0948 \u0915\u093f \u0906\u092a\u0915\u093e \u0938\u093f\u0915\u094d\u0915\u093e \u092d\u093e\u0930\u0924 \u0915\u0940 \u0915\u094c\u0928-\u0938\u0940 \u091a\u093e\u0930 \u0938\u0930\u0915\u093e\u0930\u0940 mints \u092e\u0947\u0902 \u092c\u0928\u093e \u0939\u0948!",
+      "start_sec": 14.158,
+      "duration_sec": 5.15,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsloop/projects/20261214_10-rupee-coin-mint-mark/media/coin_04.jpg",
+      "motion_effect": "pan_right",
+      "card_stat": "TRENDING TWIST",
+      "card_label": "\u092f\u0947 \u0928\u093f\u0936\u093e\u0928 \u092c\u0924\u093e\u0924\u093e \u0939\u0948 \u0915\u093f \u0906\u092a\u0915\u093e \u0938\u093f\u0915\u094d\u0915\u093e \u092d\u093e\u0930\u0924 \u0915\u0940 \u0915\u094c\u0928-\u0938\u0940 \u091a\u093e\u0930 \u0938\u0930\u0915\u093e\u0930\u0940 mints",
+      "credit": "",
+      "asset_rel": "run/coin_04.jpg"
+    },
+    {
+      "scene_index": 4,
+      "speaker": "explainer",
+      "narration": "\u0905\u0917\u0930 \u0938\u093e\u0932 \u0915\u0947 \u0928\u0940\u091a\u0947 solid diamond \u0939\u0948, \u0924\u094b \u0935\u094b Mumbai \u092e\u0947\u0902 \u0922\u0932\u093e \u0939\u0948;",
+      "start_sec": 19.308,
+      "duration_sec": 4.185,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsloop/projects/20261214_10-rupee-coin-mint-mark/media/coin_05.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "TRENDING TWIST",
+      "card_label": "\u0905\u0917\u0930 \u0938\u093e\u0932 \u0915\u0947 \u0928\u0940\u091a\u0947 solid diamond \u0939\u0948, \u0924\u094b \u0935\u094b Mumbai \u092e\u0947\u0902 \u0922\u0932\u093e \u0939\u0948;",
+      "credit": "",
+      "asset_rel": "run/coin_05.jpg"
+    },
+    {
+      "scene_index": 5,
+      "speaker": "explainer",
+      "narration": "Five-pointed star \u0926\u093f\u0916\u0947, \u0924\u094b \u0935\u094b Hyderabad mint \u0938\u0947 \u0906\u092f\u093e \u0939\u0948;",
+      "start_sec": 23.493,
+      "duration_sec": 3.309,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsloop/projects/20261214_10-rupee-coin-mint-mark/media/coin_06.jpg",
+      "motion_effect": "pan_left",
+      "card_stat": "TRENDING TWIST",
+      "card_label": "Five-pointed star \u0926\u093f\u0916\u0947, \u0924\u094b \u0935\u094b Hyderabad mint \u0938\u0947 \u0906\u092f\u093e \u0939\u0948;",
+      "credit": "",
+      "asset_rel": "run/coin_06.jpg"
+    },
+    {
+      "scene_index": 6,
+      "speaker": "curious",
+      "narration": "\u0905\u091a\u094d\u091b\u093e! \u0914\u0930 \u092e\u0947\u0930\u0947 \u0935\u093e\u0932\u0947 \u092a\u0930 \u0924\u094b \u0938\u093f\u0930\u094d\u092b \u090f\u0915 round dot \u092c\u0928\u093e \u0939\u0948?",
+      "start_sec": 26.802,
+      "duration_sec": 3.415,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsloop/projects/20261214_10-rupee-coin-mint-mark/media/coin_07.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "TRENDING TWIST",
+      "card_label": "\u0905\u091a\u094d\u091b\u093e! \u0914\u0930 \u092e\u0947\u0930\u0947 \u0935\u093e\u0932\u0947 \u092a\u0930 \u0924\u094b \u0938\u093f\u0930\u094d\u092b \u090f\u0915 round dot \u092c\u0928\u093e \u0939\u0948?",
+      "credit": "",
+      "asset_rel": "run/coin_07.jpg"
+    },
+    {
+      "scene_index": 7,
+      "speaker": "explainer",
+      "narration": "\u0935\u094b Noida mint \u0939\u0948\u2014\u092d\u093e\u0930\u0924 \u0915\u0940 \u0938\u092c\u0938\u0947 \u0928\u0908, \u0909\u0928\u094d\u0928\u0940\u0938 \u0938\u094c \u0905\u091f\u094d\u0920\u093e\u0938\u0940 \u0935\u093e\u0932\u0940 mint!",
+      "start_sec": 30.217,
+      "duration_sec": 4.744,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsloop/projects/20261214_10-rupee-coin-mint-mark/media/coin_08.jpg",
+      "motion_effect": "zoom_out",
+      "card_stat": "TRENDING TWIST",
+      "card_label": "\u0935\u094b Noida mint \u0939\u0948\u2014\u092d\u093e\u0930\u0924 \u0915\u0940 \u0938\u092c\u0938\u0947 \u0928\u0908, \u0909\u0928\u094d\u0928\u0940\u0938 \u0938\u094c \u0905\u091f\u094d\u0920\u093e\u0938\u0940 \u0935\u093e\u0932\u0940 mint!",
+      "credit": "",
+      "asset_rel": "run/coin_08.jpg"
+    },
+    {
+      "scene_index": 8,
+      "speaker": "explainer",
+      "narration": "\u0914\u0930 \u0905\u0917\u0930 \u091c\u0917\u0939 \u092c\u093f\u0932\u094d\u0915\u0941\u0932 \u0916\u093e\u0932\u0940 \u0939\u094b, \u0924\u094b \u0935\u094b 1757 \u0915\u0940 \u0938\u092c\u0938\u0947 \u092a\u0941\u0930\u093e\u0928\u0940 Kolkata mint \u0939\u0948!",
+      "start_sec": 34.961,
+      "duration_sec": 6.02,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsloop/projects/20261214_10-rupee-coin-mint-mark/media/coin_09.jpg",
+      "motion_effect": "pan_right",
+      "card_stat": "TRENDING TWIST",
+      "card_label": "\u0914\u0930 \u0905\u0917\u0930 \u091c\u0917\u0939 \u092c\u093f\u0932\u094d\u0915\u0941\u0932 \u0916\u093e\u0932\u0940 \u0939\u094b, \u0924\u094b \u0935\u094b 1757 \u0915\u0940 \u0938\u092c\u0938\u0947 \u092a\u0941\u0930\u093e\u0928\u0940 Kolkata mi",
+      "credit": "",
+      "asset_rel": "run/coin_09.jpg"
+    },
+    {
+      "scene_index": 9,
+      "speaker": "curious",
+      "narration": "\u0905\u092d\u0940 check \u0915\u0930\u0915\u0947 comment \u092e\u0947\u0902 \u0905\u092a\u0928\u093e city \u0932\u093f\u0916\u094b, \u0914\u0930 \u0926\u094b\u0938\u094d\u0924 \u0938\u0947 \u092d\u0940 \u092c\u094b\u0932\u094b\u2014",
+      "start_sec": 40.98,
+      "duration_sec": 3.515,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsloop/projects/20261214_10-rupee-coin-mint-mark/media/coin_10.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "TRENDING TWIST",
+      "card_label": "\u0905\u092d\u0940 check \u0915\u0930\u0915\u0947 comment \u092e\u0947\u0902 \u0905\u092a\u0928\u093e city \u0932\u093f\u0916\u094b, \u0914\u0930 \u0926\u094b\u0938\u094d\u0924 \u0938\u0947 \u092d\u0940 \u092c\u094b\u0932\u094b\u2014",
+      "credit": "",
+      "asset_rel": "run/coin_10.jpg"
+    }
+  ]
+}

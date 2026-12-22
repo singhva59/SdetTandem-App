@@ -1,0 +1,57 @@
+{
+  "engine_used": "mock-tts",
+  "voice": "mock:curious+mock:explainer",
+  "total_duration_sec": 26.826,
+  "master_audio_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261217_mock-smoke-test/audio/master_audio.m4a",
+  "captions_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261217_mock-smoke-test/captions.json",
+  "scene_timings": [
+    {
+      "scene_index": 0,
+      "start_sec": 0.0,
+      "duration_sec": 3.284,
+      "speech_duration_sec": 3.214
+    },
+    {
+      "scene_index": 1,
+      "start_sec": 3.284,
+      "duration_sec": 3.284,
+      "speech_duration_sec": 3.214
+    },
+    {
+      "scene_index": 2,
+      "start_sec": 6.569,
+      "duration_sec": 3.284,
+      "speech_duration_sec": 3.214
+    },
+    {
+      "scene_index": 3,
+      "start_sec": 9.853,
+      "duration_sec": 3.284,
+      "speech_duration_sec": 3.214
+    },
+    {
+      "scene_index": 4,
+      "start_sec": 13.138,
+      "duration_sec": 3.434,
+      "speech_duration_sec": 3.364
+    },
+    {
+      "scene_index": 5,
+      "start_sec": 16.572,
+      "duration_sec": 3.284,
+      "speech_duration_sec": 3.214
+    },
+    {
+      "scene_index": 6,
+      "start_sec": 19.857,
+      "duration_sec": 3.284,
+      "speech_duration_sec": 3.214
+    },
+    {
+      "scene_index": 7,
+      "start_sec": 23.141,
+      "duration_sec": 3.685,
+      "speech_duration_sec": 3.685
+    }
+  ]
+}

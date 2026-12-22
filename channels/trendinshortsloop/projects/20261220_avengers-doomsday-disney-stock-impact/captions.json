@@ -1,0 +1,650 @@
+[
+  {
+    "text": "Avengers",
+    "startMs": 0.0,
+    "endMs": 601.0,
+    "timestampMs": 300.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Doomsday's",
+    "startMs": 601.0,
+    "endMs": 1277.1,
+    "timestampMs": 939.0,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Rotten",
+    "startMs": 1277.1,
+    "endMs": 1727.8,
+    "timestampMs": 1502.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Tomatoes",
+    "startMs": 1727.8,
+    "endMs": 2328.8,
+    "timestampMs": 2028.3,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " score",
+    "startMs": 2328.8,
+    "endMs": 2704.4,
+    "timestampMs": 2516.6,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " dropped",
+    "startMs": 2704.4,
+    "endMs": 3230.3,
+    "timestampMs": 2967.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " to",
+    "startMs": 3230.3,
+    "endMs": 3380.5,
+    "timestampMs": 3305.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " 40%!",
+    "startMs": 3380.5,
+    "endMs": 3681.0,
+    "timestampMs": 3530.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Yes,",
+    "startMs": 3771.0,
+    "endMs": 4193.6,
+    "timestampMs": 3982.3,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " it",
+    "startMs": 4193.6,
+    "endMs": 4362.6,
+    "timestampMs": 4278.1,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " became",
+    "startMs": 4362.6,
+    "endMs": 4869.6,
+    "timestampMs": 4616.1,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " the",
+    "startMs": 4869.6,
+    "endMs": 5123.2,
+    "timestampMs": 4996.4,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " lowest-rated",
+    "startMs": 5123.2,
+    "endMs": 6052.8,
+    "timestampMs": 5588.0,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " movie",
+    "startMs": 6052.8,
+    "endMs": 6475.3,
+    "timestampMs": 6264.1,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " in",
+    "startMs": 6475.3,
+    "endMs": 6644.4,
+    "timestampMs": 6559.9,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " MCU",
+    "startMs": 6644.4,
+    "endMs": 6897.9,
+    "timestampMs": 6771.1,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " history.",
+    "startMs": 6897.9,
+    "endMs": 7658.5,
+    "timestampMs": 7278.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " So",
+    "startMs": 7748.5,
+    "endMs": 7883.7,
+    "timestampMs": 7816.1,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " will",
+    "startMs": 7883.7,
+    "endMs": 8154.2,
+    "timestampMs": 8018.9,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " bad",
+    "startMs": 8154.2,
+    "endMs": 8357.1,
+    "timestampMs": 8255.6,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " reviews",
+    "startMs": 8357.1,
+    "endMs": 8830.4,
+    "timestampMs": 8593.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " crash",
+    "startMs": 8830.4,
+    "endMs": 9168.5,
+    "timestampMs": 8999.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Disney's",
+    "startMs": 9168.5,
+    "endMs": 9641.9,
+    "timestampMs": 9405.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " stock",
+    "startMs": 9641.9,
+    "endMs": 9980.0,
+    "timestampMs": 9811.0,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " price?",
+    "startMs": 9980.0,
+    "endMs": 10453.4,
+    "timestampMs": 10216.7,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Analyst",
+    "startMs": 10543.4,
+    "endMs": 11145.6,
+    "timestampMs": 10844.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Creutz",
+    "startMs": 11145.6,
+    "endMs": 11661.9,
+    "timestampMs": 11403.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " warned",
+    "startMs": 11661.9,
+    "endMs": 12178.1,
+    "timestampMs": 11920.0,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " that",
+    "startMs": 12178.1,
+    "endMs": 12522.3,
+    "timestampMs": 12350.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " the",
+    "startMs": 12522.3,
+    "endMs": 12780.4,
+    "timestampMs": 12651.3,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " brand",
+    "startMs": 12780.4,
+    "endMs": 13210.6,
+    "timestampMs": 12995.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " could",
+    "startMs": 13210.6,
+    "endMs": 13640.8,
+    "timestampMs": 13425.7,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " get",
+    "startMs": 13640.8,
+    "endMs": 13899.0,
+    "timestampMs": 13769.9,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " hurt.",
+    "startMs": 13899.0,
+    "endMs": 14415.2,
+    "timestampMs": 14157.1,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " But",
+    "startMs": 14505.2,
+    "endMs": 14778.2,
+    "timestampMs": 14641.7,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " the",
+    "startMs": 14778.2,
+    "endMs": 15051.3,
+    "timestampMs": 14914.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " movie",
+    "startMs": 15051.3,
+    "endMs": 15506.3,
+    "timestampMs": 15278.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " made",
+    "startMs": 15506.3,
+    "endMs": 15870.4,
+    "timestampMs": 15688.3,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " a",
+    "startMs": 15870.4,
+    "endMs": 16052.4,
+    "timestampMs": 15961.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " record",
+    "startMs": 16052.4,
+    "endMs": 16598.5,
+    "timestampMs": 16325.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " $75",
+    "startMs": 16598.5,
+    "endMs": 16780.5,
+    "timestampMs": 16689.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " million",
+    "startMs": 16780.5,
+    "endMs": 17417.6,
+    "timestampMs": 17099.0,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " in",
+    "startMs": 17417.6,
+    "endMs": 17599.6,
+    "timestampMs": 17508.6,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " US",
+    "startMs": 17599.6,
+    "endMs": 17781.6,
+    "timestampMs": 17690.6,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " previews!",
+    "startMs": 17781.6,
+    "endMs": 18691.7,
+    "timestampMs": 18236.7,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " And",
+    "startMs": 18781.7,
+    "endMs": 19186.9,
+    "timestampMs": 18984.3,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Disney",
+    "startMs": 19186.9,
+    "endMs": 19997.3,
+    "timestampMs": 19592.1,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " stock",
+    "startMs": 19997.3,
+    "endMs": 20672.6,
+    "timestampMs": 20334.9,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " actually",
+    "startMs": 20672.6,
+    "endMs": 21753.1,
+    "timestampMs": 21212.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " rose",
+    "startMs": 21753.1,
+    "endMs": 22293.4,
+    "timestampMs": 22023.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " 2%",
+    "startMs": 22293.4,
+    "endMs": 22563.5,
+    "timestampMs": 22428.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " to",
+    "startMs": 22563.5,
+    "endMs": 22833.6,
+    "timestampMs": 22698.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " $129.",
+    "startMs": 22833.6,
+    "endMs": 23508.9,
+    "timestampMs": 23171.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Does",
+    "startMs": 23598.9,
+    "endMs": 23829.9,
+    "timestampMs": 23714.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " initial",
+    "startMs": 23829.9,
+    "endMs": 24234.1,
+    "timestampMs": 24032.0,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " viewing",
+    "startMs": 24234.1,
+    "endMs": 24638.3,
+    "timestampMs": 24436.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " hype",
+    "startMs": 24638.3,
+    "endMs": 24869.3,
+    "timestampMs": 24753.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " offer",
+    "startMs": 24869.3,
+    "endMs": 25158.0,
+    "timestampMs": 25013.7,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " investors",
+    "startMs": 25158.0,
+    "endMs": 25677.6,
+    "timestampMs": 25417.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " safe",
+    "startMs": 25677.6,
+    "endMs": 25908.6,
+    "timestampMs": 25793.1,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " profits?",
+    "startMs": 25908.6,
+    "endMs": 26428.3,
+    "timestampMs": 26168.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Short-term",
+    "startMs": 26518.3,
+    "endMs": 27256.5,
+    "timestampMs": 26887.4,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " cash",
+    "startMs": 27256.5,
+    "endMs": 27584.5,
+    "timestampMs": 27420.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " came",
+    "startMs": 27584.5,
+    "endMs": 27912.6,
+    "timestampMs": 27748.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " in,",
+    "startMs": 27912.6,
+    "endMs": 28240.7,
+    "timestampMs": 28076.7,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " but",
+    "startMs": 28240.7,
+    "endMs": 28486.7,
+    "timestampMs": 28363.7,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " rushed",
+    "startMs": 28486.7,
+    "endMs": 28978.8,
+    "timestampMs": 28732.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " quality",
+    "startMs": 28978.8,
+    "endMs": 29553.0,
+    "timestampMs": 29265.9,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " risks",
+    "startMs": 29553.0,
+    "endMs": 29963.1,
+    "timestampMs": 29758.0,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " long-term",
+    "startMs": 29963.1,
+    "endMs": 30619.2,
+    "timestampMs": 30291.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " stock",
+    "startMs": 30619.2,
+    "endMs": 31029.3,
+    "timestampMs": 30824.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " value.",
+    "startMs": 31029.3,
+    "endMs": 31603.4,
+    "timestampMs": 31316.3,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  }
+]

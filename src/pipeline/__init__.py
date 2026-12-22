@@ -1,0 +1,1 @@
+"""TrendInShortsDaily pipeline package."""

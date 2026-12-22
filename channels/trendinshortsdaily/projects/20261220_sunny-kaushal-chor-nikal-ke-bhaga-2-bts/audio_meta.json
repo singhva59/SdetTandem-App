@@ -1,0 +1,57 @@
+{
+  "engine_used": "bulbul:v4-flash",
+  "voice": "shubh_enhi_companion+sanchita_enhi_companion",
+  "total_duration_sec": 34.43,
+  "master_audio_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261220_sunny-kaushal-chor-nikal-ke-bhaga-2-bts/audio/master_audio.m4a",
+  "captions_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261220_sunny-kaushal-chor-nikal-ke-bhaga-2-bts/captions.json",
+  "scene_timings": [
+    {
+      "scene_index": 0,
+      "start_sec": 0.0,
+      "duration_sec": 3.84,
+      "speech_duration_sec": 3.75
+    },
+    {
+      "scene_index": 1,
+      "start_sec": 3.84,
+      "duration_sec": 3.872,
+      "speech_duration_sec": 3.782
+    },
+    {
+      "scene_index": 2,
+      "start_sec": 7.712,
+      "duration_sec": 3.069,
+      "speech_duration_sec": 2.979
+    },
+    {
+      "scene_index": 3,
+      "start_sec": 10.78,
+      "duration_sec": 3.937,
+      "speech_duration_sec": 3.847
+    },
+    {
+      "scene_index": 4,
+      "start_sec": 14.717,
+      "duration_sec": 3.437,
+      "speech_duration_sec": 3.347
+    },
+    {
+      "scene_index": 5,
+      "start_sec": 18.154,
+      "duration_sec": 5.033,
+      "speech_duration_sec": 4.943
+    },
+    {
+      "scene_index": 6,
+      "start_sec": 23.187,
+      "duration_sec": 5.137,
+      "speech_duration_sec": 5.047
+    },
+    {
+      "scene_index": 7,
+      "start_sec": 28.324,
+      "duration_sec": 6.106,
+      "speech_duration_sec": 6.106
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "hook_kicker": "",
+  "hook_line_1": "",
+  "hook_line_2": "",
+  "bottom_pill": "",
+  "thumbnail_headline": "DISNEY STOCK TRAP",
+  "category_id": "27",
+  "youtube_title": "Will Avengers Doomsday Crash Disney Stock After Low Reviews?",
+  "youtube_description": "Avengers Doomsday hit a 40 percent Rotten Tomatoes score, yet Disney stock rose to $129 on record previews. Will negative reviews hurt long term MCU investors?\n\n#Disney #Marvel #Stocks",
+  "tags": [
+    "Disney Stock",
+    "Avengers Doomsday",
+    "MCU",
+    "Rotten Tomatoes",
+    "Stock Market",
+    "Investing"
+  ],
+  "pinned_comment": "Can short-term box office records protect Disney stock from bad reviews long-term?",
+  "archetype": {
+    "id": "myth_vs_mechanism",
+    "accent_hex": "#FA903E"
+  },
+  "story": {
+    "cluster_id": "20261220_avengers-doomsday-disney-stock-impact",
+    "slug": "avengers-doomsday-disney-stock-impact",
+    "is_mock": false,
+    "language_mode": "hinglish",
+    "category": "money",
+    "headline": "Is Doomsday so bad that it will hurt Disney stock?",
+    "canonical_url": "https://www.morningbrew.com/stories/is-doomsday-so-bad-that-it-will-hurt-disneys-stock",
+    "source_summary": "",
+    "sources": [
+      "Google Trends IN"
+    ],
+    "keywords": [
+      "Disney Stock",
+      "Avengers Doomsday",
+      "MCU",
+      "Rotten Tomatoes",
+      "Stock Market"
+    ],
+    "source_evidence": "Skip to main content Loading story content… News Topics Games Podcast Video 2026 Gift Guide Events Subscribe News Topics Games Podcast Video Brew Recs Events Newsletter About Morning Brew About Morning Brew Inc. Advertise with us Refer a friend Shop Careers FAQ Business, work, and money by Morning Brew Inc. © 2026 Morning Brew Inc. All Rights Reserved. Privacy Terms of Service Do Not Sell / Share My Personal Information Cookie Preferences Is ‘Doomsday’ so bad that it will hurt Disney’s stock? Finance Is ‘Doomsday’ so bad that it will hurt Disney’s stock? One analyst warned that so many negative reviews may have long-term repercussions Frederic J. Brown/Getty Images By Dave Lozo December 19, 2026 • less than 3 min read TOPICS: Finance / Markets, Stocks &amp; Investing Strategy / Investor Behavioral Trends Loading story content… Become smarter in just 5 minutes Morning Brew delivers quick and insightful updates about the business world every day of the week from Wall St. to Silicon Valley. Website Email address Subscribe By subscribing, you accept our Terms &amp; Privacy Policy . Negative reviews are piling up so high for Avengers: Doomsday that there’s a Wall Street analyst who believes its Rotten Tomatoes score makes Marvel’s parent company, Disney, a potentially bearish long-term bet. Doomsday is the lowest-rated movie in MCU history, with a critics score of 40% on Rotten Tomatoes. In advance of the movie’s opening this weekend, TD Cowen’s Doug Creutz sent a note to clients on Tuesday warning that the global critical panning of the film puts Disney in a difficult place with the next MCU installment, Avengers: Secret Wars . Doomsday was shot without a finished script, and Creutz believes that rushing Secret Wars could spell doom (get it?) for the follow-up’s quality and lead to more negativity around the brand. However, he said delaying the movie also wouldn’t guarantee a better final product and would “likely cause a cascade of timing issues for the MCU slate” scheduled to follow. The next Marvel movie is set to be released next December, although filming has yet to begin. Still, Creutz maintained a hold rating and price target of $123 for Disney shares, and though Disney’s stock dipped briefly earlier in the week, the stock rose more than 2% to $129 as of 4pm ET yesterday. It’s not all bad: Doomsday , despite one critic giving it an F+, earned a record $75 million in US previews. That puts it on track to become the first movie to earn $400 million domestically during its opening weekend. —DL Investing news that won’t put you to sleep Brew Markets &#x27; newsletter breaks down what moved the market today, why, and what it means for your money. Join 200K+ investors reading for free. Learn More and Subscribe Copy About the author Dave Lozo Morning Brew You might also like... Finance AI cybersecurity warning causes crypto panic Government Farm Bill passes, staving off SNAP cuts Tech Videos of OpenAI’s new flagship model are creating privacy headaches"
+  },
+  "scenes": [
+    {
+      "speaker": "curious",
+      "narration": "Avengers Doomsday का Rotten Tomatoes score 40% गिर गया!",
+      "caption_en": "Avengers Doomsday's Rotten Tomatoes score dropped to 40%!",
+      "visual_mode": "local_image",
+      "local_asset": "scene_01.jpg",
+      "visual_query": "2D Ghibli style warm sunlit Indian bazaar scene, Kabir wearing mustard hoodie sitting on a bench looking at a cinema flyer with a shocked expression, warm amber emerald palette",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "हाँ, यह MCU history की सबसे low rated movie बनी।",
+      "caption_en": "Yes, it became the lowest-rated movie in MCU history.",
+      "visual_mode": "local_image",
+      "local_asset": "scene_02.jpg",
+      "visual_query": "2D Ghibli style warm sunlit balcony, Meera in sage overshirt pointing to a movie poster on a street wall below, macro warm amber tones",
+      "motion_effect": "pan_right",
+      "tts_narration": "हाँ, यह एम सी यू history की सबसे low rated movie बनी।"
+    },
+    {
+      "speaker": "curious",
+      "narration": "तो क्या bad reviews से Disney stock crash होगा?",
+      "caption_en": "So will bad reviews crash Disney's stock price?",
+      "visual_mode": "local_image",
+      "local_asset": "scene_03.jpg",
+      "visual_query": "2D Ghibli style cozy room, Kabir in mustard hoodie nervously holding a physical stock paper share certificate near a window, sunlight, amber tones",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "Analyst Creutz ने warning दी कि brand hurt हो सकता है।",
+      "caption_en": "Analyst Creutz warned that the brand could get hurt.",
+      "visual_mode": "local_image",
+      "local_asset": "scene_04.jpg",
+      "visual_query": "2D Ghibli style street corner, Meera in sage overshirt explaining thoughtfully, holding a small wooden scales of justice toy, warm sunlight emerald background",
+      "motion_effect": "pan_left"
+    },
+    {
+      "speaker": "curious",
+      "narration": "लेकिन movie ने $75 million US preview record बनाया!",
+      "caption_en": "But the movie made a record $75 million in US previews!",
+      "visual_mode": "local_image",
+      "local_asset": "scene_05.jpg",
+      "visual_query": "2D Ghibli style cinema hall entrance, Kabir in mustard hoodie holding a large glowing golden ticket with excitement, warm amber light",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "और Disney का stock 2% बढ़कर $129 हो गया।",
+      "caption_en": "And Disney stock actually rose 2% to $129.",
+      "visual_mode": "local_image",
+      "local_asset": "scene_06.jpg",
+      "visual_query": "2D Ghibli style sunlit balcony, Meera in sage overshirt pointing upwards at a small rising wooden arrow craft piece, warm amber atmosphere",
+      "motion_effect": "zoom_out"
+    },
+    {
+      "speaker": "curious",
+      "narration": "तो viewing hype investors को safe profit देती है?",
+      "caption_en": "Does initial viewing hype offer investors safe profits?",
+      "visual_mode": "local_image",
+      "local_asset": "scene_07.jpg",
+      "visual_query": "2D Ghibli style quiet tea stall, Kabir in mustard hoodie drinking chai while pondering thoughtfully, warm sunlit background",
+      "motion_effect": "pan_right"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "Short-term cash मिला, पर rush long-term Disney stock डुबो सकती है।",
+      "caption_en": "Short-term cash came in, but rushed quality risks long-term stock value.",
+      "visual_mode": "local_image",
+      "local_asset": "scene_08.jpg",
+      "visual_query": "2D Ghibli style warm street view, Meera in sage overshirt holding a small piggy bank next to a movie reel, looking directly ahead, amber emerald tones",
+      "motion_effect": "zoom_in"
+    }
+  ],
+  "channel_id": "trendinshortsloop",
+  "channel_handle": "@trendinshortsloop"
+}

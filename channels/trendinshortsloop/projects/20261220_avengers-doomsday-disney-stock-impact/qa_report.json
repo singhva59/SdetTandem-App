@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "metrics": {
+    "channel_id": "trendinshortsloop",
+    "project_id": "20261220_avengers-doomsday-disney-stock-impact",
+    "title_length": 60,
+    "category_id": "27",
+    "total_duration_sec": 31.853,
+    "caption_word_count": 72,
+    "scene_count": 8,
+    "thumbnail_size": [
+      1080,
+      1920
+    ],
+    "qa_frame_count": 6
+  }
+}

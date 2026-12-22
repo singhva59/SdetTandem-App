@@ -1,0 +1,695 @@
+[
+  {
+    "text": "How",
+    "startMs": 0.0,
+    "endMs": 218.1,
+    "timestampMs": 109.0,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " did",
+    "startMs": 218.1,
+    "endMs": 436.3,
+    "timestampMs": 327.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " West",
+    "startMs": 436.3,
+    "endMs": 727.1,
+    "timestampMs": 581.7,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Indies",
+    "startMs": 727.1,
+    "endMs": 1163.4,
+    "timestampMs": 945.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Women",
+    "startMs": 1163.4,
+    "endMs": 1527.0,
+    "timestampMs": 1345.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " turn",
+    "startMs": 1527.0,
+    "endMs": 1817.8,
+    "timestampMs": 1672.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " the",
+    "startMs": 1817.8,
+    "endMs": 2035.9,
+    "timestampMs": 1926.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " 2nd",
+    "startMs": 2035.9,
+    "endMs": 2254.1,
+    "timestampMs": 2145.0,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " ODI",
+    "startMs": 2254.1,
+    "endMs": 2472.2,
+    "timestampMs": 2363.1,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " match",
+    "startMs": 2472.2,
+    "endMs": 2835.8,
+    "timestampMs": 2654.0,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " around?",
+    "startMs": 2835.8,
+    "endMs": 3417.5,
+    "timestampMs": 3126.7,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Chinelle",
+    "startMs": 3507.5,
+    "endMs": 4377.0,
+    "timestampMs": 3942.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Henry",
+    "startMs": 4377.0,
+    "endMs": 4920.5,
+    "timestampMs": 4648.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " scored",
+    "startMs": 4920.5,
+    "endMs": 5572.7,
+    "timestampMs": 5246.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " a",
+    "startMs": 5572.7,
+    "endMs": 5790.1,
+    "timestampMs": 5681.4,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " maiden",
+    "startMs": 5790.1,
+    "endMs": 6442.2,
+    "timestampMs": 6116.1,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " 110",
+    "startMs": 6442.2,
+    "endMs": 6768.3,
+    "timestampMs": 6605.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " off",
+    "startMs": 6768.3,
+    "endMs": 7094.4,
+    "timestampMs": 6931.4,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " 91",
+    "startMs": 7094.4,
+    "endMs": 7311.8,
+    "timestampMs": 7203.1,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " balls!",
+    "startMs": 7311.8,
+    "endMs": 8072.6,
+    "timestampMs": 7692.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " How",
+    "startMs": 8162.6,
+    "endMs": 8438.1,
+    "timestampMs": 8300.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " did",
+    "startMs": 8438.1,
+    "endMs": 8713.6,
+    "timestampMs": 8575.9,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " they",
+    "startMs": 8713.6,
+    "endMs": 9080.9,
+    "timestampMs": 8897.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " recover",
+    "startMs": 9080.9,
+    "endMs": 9723.7,
+    "timestampMs": 9402.3,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " after",
+    "startMs": 9723.7,
+    "endMs": 10182.8,
+    "timestampMs": 9953.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " falling",
+    "startMs": 10182.8,
+    "endMs": 10825.6,
+    "timestampMs": 10504.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " to",
+    "startMs": 10825.6,
+    "endMs": 11009.3,
+    "timestampMs": 10917.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " 54",
+    "startMs": 11009.3,
+    "endMs": 11193.0,
+    "timestampMs": 11101.1,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " for",
+    "startMs": 11193.0,
+    "endMs": 11468.4,
+    "timestampMs": 11330.7,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " 4?",
+    "startMs": 11468.4,
+    "endMs": 11835.8,
+    "timestampMs": 11652.1,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Henry",
+    "startMs": 11925.8,
+    "endMs": 12285.5,
+    "timestampMs": 12105.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " and",
+    "startMs": 12285.5,
+    "endMs": 12501.4,
+    "timestampMs": 12393.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Campbelle",
+    "startMs": 12501.4,
+    "endMs": 13149.0,
+    "timestampMs": 12825.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " built",
+    "startMs": 13149.0,
+    "endMs": 13508.8,
+    "timestampMs": 13328.9,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " a",
+    "startMs": 13508.8,
+    "endMs": 13652.7,
+    "timestampMs": 13580.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " massive",
+    "startMs": 13652.7,
+    "endMs": 14156.4,
+    "timestampMs": 13904.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " 182-run",
+    "startMs": 14156.4,
+    "endMs": 14588.2,
+    "timestampMs": 14372.3,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " partnership.",
+    "startMs": 14588.2,
+    "endMs": 15523.6,
+    "timestampMs": 15055.9,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Was",
+    "startMs": 15613.6,
+    "endMs": 15789.4,
+    "timestampMs": 15701.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Pakistan",
+    "startMs": 15789.4,
+    "endMs": 16258.2,
+    "timestampMs": 16023.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " in",
+    "startMs": 16258.2,
+    "endMs": 16375.4,
+    "timestampMs": 16316.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " a",
+    "startMs": 16375.4,
+    "endMs": 16492.6,
+    "timestampMs": 16434.0,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " strong",
+    "startMs": 16492.6,
+    "endMs": 16844.2,
+    "timestampMs": 16668.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " position",
+    "startMs": 16844.2,
+    "endMs": 17313.0,
+    "timestampMs": 17078.6,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " during",
+    "startMs": 17313.0,
+    "endMs": 17664.6,
+    "timestampMs": 17488.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " the",
+    "startMs": 17664.6,
+    "endMs": 17840.4,
+    "timestampMs": 17752.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " chase?",
+    "startMs": 17840.4,
+    "endMs": 18250.6,
+    "timestampMs": 18045.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Yes,",
+    "startMs": 18340.6,
+    "endMs": 18792.4,
+    "timestampMs": 18566.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " but",
+    "startMs": 18792.4,
+    "endMs": 19063.4,
+    "timestampMs": 18927.9,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " they",
+    "startMs": 19063.4,
+    "endMs": 19424.8,
+    "timestampMs": 19244.1,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " lost",
+    "startMs": 19424.8,
+    "endMs": 19786.2,
+    "timestampMs": 19605.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " 4",
+    "startMs": 19786.2,
+    "endMs": 19966.9,
+    "timestampMs": 19876.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " wickets",
+    "startMs": 19966.9,
+    "endMs": 20599.4,
+    "timestampMs": 20283.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " for",
+    "startMs": 20599.4,
+    "endMs": 20870.4,
+    "timestampMs": 20734.9,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " just",
+    "startMs": 20870.4,
+    "endMs": 21231.8,
+    "timestampMs": 21051.1,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " 27",
+    "startMs": 21231.8,
+    "endMs": 21412.5,
+    "timestampMs": 21322.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " runs!",
+    "startMs": 21412.5,
+    "endMs": 21954.6,
+    "timestampMs": 21683.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Did",
+    "startMs": 22044.6,
+    "endMs": 22408.3,
+    "timestampMs": 22226.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " the",
+    "startMs": 22408.3,
+    "endMs": 22771.9,
+    "timestampMs": 22590.1,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " 39-run",
+    "startMs": 22771.9,
+    "endMs": 23378.0,
+    "timestampMs": 23075.0,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " win",
+    "startMs": 23378.0,
+    "endMs": 23741.6,
+    "timestampMs": 23559.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " level",
+    "startMs": 23741.6,
+    "endMs": 24347.7,
+    "timestampMs": 24044.7,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " the",
+    "startMs": 24347.7,
+    "endMs": 24711.3,
+    "timestampMs": 24529.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " series",
+    "startMs": 24711.3,
+    "endMs": 25438.6,
+    "timestampMs": 25074.9,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " at",
+    "startMs": 25438.6,
+    "endMs": 25681.0,
+    "timestampMs": 25559.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " 1-1?",
+    "startMs": 25681.0,
+    "endMs": 26165.8,
+    "timestampMs": 25923.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Yes,",
+    "startMs": 26255.8,
+    "endMs": 26726.5,
+    "timestampMs": 26491.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " and",
+    "startMs": 26726.5,
+    "endMs": 27008.8,
+    "timestampMs": 26867.7,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " before",
+    "startMs": 27008.8,
+    "endMs": 27573.6,
+    "timestampMs": 27291.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " the",
+    "startMs": 27573.6,
+    "endMs": 27856.0,
+    "timestampMs": 27714.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " decider,",
+    "startMs": 27856.0,
+    "endMs": 28703.1,
+    "timestampMs": 28279.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Henry",
+    "startMs": 28703.1,
+    "endMs": 29173.7,
+    "timestampMs": 28938.4,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " said",
+    "startMs": 29173.7,
+    "endMs": 29550.2,
+    "timestampMs": 29362.0,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " job",
+    "startMs": 29550.2,
+    "endMs": 29832.6,
+    "timestampMs": 29691.4,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " is",
+    "startMs": 29832.6,
+    "endMs": 30020.8,
+    "timestampMs": 29926.7,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " not",
+    "startMs": 30020.8,
+    "endMs": 30303.2,
+    "timestampMs": 30162.0,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " done!",
+    "startMs": 30303.2,
+    "endMs": 30867.9,
+    "timestampMs": 30585.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  }
+]

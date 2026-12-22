@@ -1,0 +1,606 @@
+{
+  "total_duration_sec": 25.599,
+  "audio_rel": "run/master_audio.m4a",
+  "captions": [
+    {
+      "text": "Will",
+      "startMs": 0.0,
+      "endMs": 542.3,
+      "timestampMs": 271.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Muse",
+      "startMs": 542.3,
+      "endMs": 1084.6,
+      "timestampMs": 813.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " AI",
+      "startMs": 1084.6,
+      "endMs": 1355.8,
+      "timestampMs": 1220.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " replace",
+      "startMs": 1355.8,
+      "endMs": 2304.8,
+      "timestampMs": 1830.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Instinct?",
+      "startMs": 2304.8,
+      "endMs": 3660.5,
+      "timestampMs": 2982.7,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Meta",
+      "startMs": 3750.5,
+      "endMs": 4157.3,
+      "timestampMs": 3953.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " removed",
+      "startMs": 4157.3,
+      "endMs": 4869.2,
+      "timestampMs": 4513.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Instinct",
+      "startMs": 4869.2,
+      "endMs": 5682.8,
+      "timestampMs": 5276.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " from",
+      "startMs": 5682.8,
+      "endMs": 6089.6,
+      "timestampMs": 5886.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " WhatsApp",
+      "startMs": 6089.6,
+      "endMs": 6903.2,
+      "timestampMs": 6496.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " What",
+      "startMs": 6993.2,
+      "endMs": 7446.7,
+      "timestampMs": 7219.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " will",
+      "startMs": 7446.7,
+      "endMs": 7900.2,
+      "timestampMs": 7673.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Muse",
+      "startMs": 7900.2,
+      "endMs": 8353.7,
+      "timestampMs": 8127.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " AI",
+      "startMs": 8353.7,
+      "endMs": 8580.4,
+      "timestampMs": 8467.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " do?",
+      "startMs": 8580.4,
+      "endMs": 9033.9,
+      "timestampMs": 8807.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Muse",
+      "startMs": 9123.9,
+      "endMs": 9534.3,
+      "timestampMs": 9329.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " AI",
+      "startMs": 9534.3,
+      "endMs": 9739.5,
+      "timestampMs": 9636.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " will",
+      "startMs": 9739.5,
+      "endMs": 10149.8,
+      "timestampMs": 9944.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " help",
+      "startMs": 10149.8,
+      "endMs": 10560.2,
+      "timestampMs": 10355.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " with",
+      "startMs": 10560.2,
+      "endMs": 10970.5,
+      "timestampMs": 10765.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " travel,",
+      "startMs": 10970.5,
+      "endMs": 11791.3,
+      "timestampMs": 11380.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " food",
+      "startMs": 11791.3,
+      "endMs": 12201.6,
+      "timestampMs": 11996.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " orders,",
+      "startMs": 12201.6,
+      "endMs": 13022.3,
+      "timestampMs": 12612.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " and",
+      "startMs": 13022.3,
+      "endMs": 13330.1,
+      "timestampMs": 13176.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " UPI",
+      "startMs": 13330.1,
+      "endMs": 13637.9,
+      "timestampMs": 13484.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " payments",
+      "startMs": 13637.9,
+      "endMs": 14458.6,
+      "timestampMs": 14048.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Will",
+      "startMs": 14548.6,
+      "endMs": 14822.3,
+      "timestampMs": 14685.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " it",
+      "startMs": 14822.3,
+      "endMs": 14959.2,
+      "timestampMs": 14890.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " benefit",
+      "startMs": 14959.2,
+      "endMs": 15438.3,
+      "timestampMs": 15198.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " WhatsApp",
+      "startMs": 15438.3,
+      "endMs": 15985.8,
+      "timestampMs": 15712.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " users?",
+      "startMs": 15985.8,
+      "endMs": 16464.9,
+      "timestampMs": 16225.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Yes,",
+      "startMs": 16554.9,
+      "endMs": 17114.1,
+      "timestampMs": 16834.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Muse",
+      "startMs": 17114.1,
+      "endMs": 17561.5,
+      "timestampMs": 17337.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " AI",
+      "startMs": 17561.5,
+      "endMs": 17785.2,
+      "timestampMs": 17673.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " will",
+      "startMs": 17785.2,
+      "endMs": 18232.5,
+      "timestampMs": 18008.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " provide",
+      "startMs": 18232.5,
+      "endMs": 19015.4,
+      "timestampMs": 18624.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " more",
+      "startMs": 19015.4,
+      "endMs": 19462.8,
+      "timestampMs": 19239.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " convenience",
+      "startMs": 19462.8,
+      "endMs": 20693.1,
+      "timestampMs": 20077.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " What",
+      "startMs": 20783.1,
+      "endMs": 20992.2,
+      "timestampMs": 20887.7,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " do",
+      "startMs": 20992.2,
+      "endMs": 21096.7,
+      "timestampMs": 21044.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " we",
+      "startMs": 21096.7,
+      "endMs": 21201.3,
+      "timestampMs": 21149.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " need",
+      "startMs": 21201.3,
+      "endMs": 21410.4,
+      "timestampMs": 21305.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " to",
+      "startMs": 21410.4,
+      "endMs": 21514.9,
+      "timestampMs": 21462.7,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " do?",
+      "startMs": 21514.9,
+      "endMs": 21724.0,
+      "timestampMs": 21619.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " You",
+      "startMs": 21814.0,
+      "endMs": 22112.7,
+      "timestampMs": 21963.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " just",
+      "startMs": 22112.7,
+      "endMs": 22510.9,
+      "timestampMs": 22311.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " need",
+      "startMs": 22510.9,
+      "endMs": 22909.2,
+      "timestampMs": 22710.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " to",
+      "startMs": 22909.2,
+      "endMs": 23108.3,
+      "timestampMs": 23008.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " access",
+      "startMs": 23108.3,
+      "endMs": 23705.7,
+      "timestampMs": 23407.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Muse",
+      "startMs": 23705.7,
+      "endMs": 24103.9,
+      "timestampMs": 23904.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " AI",
+      "startMs": 24103.9,
+      "endMs": 24303.0,
+      "timestampMs": 24203.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " on",
+      "startMs": 24303.0,
+      "endMs": 24502.1,
+      "timestampMs": 24402.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " WhatsApp",
+      "startMs": 24502.1,
+      "endMs": 25298.6,
+      "timestampMs": 24900.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    }
+  ],
+  "hook_kicker": "",
+  "hook_line_1": "",
+  "hook_line_2": "",
+  "bottom_pill": "",
+  "headline": "Meta Brings Muse AI to India",
+  "source_label": "Google News India Business",
+  "accent_hex": "#FCC934",
+  "thumbnail_headline": "Muse AI India",
+  "channel_handle": "@trendinshortsdaily",
+  "scenes": [
+    {
+      "scene_index": 0,
+      "speaker": "curious",
+      "narration": "\u0915\u094d\u092f\u093e Muse AI \u0935\u094d\u0939\u093e\u091f\u094d\u0938\u090f\u092a \u092a\u0930 \u0907\u0902\u0938\u094d\u091f\u093f\u0902\u0915\u094d\u091f \u0915\u094b \u0930\u093f\u092a\u094d\u0932\u0947\u0938 \u0915\u0930\u0947\u0917\u093e?",
+      "start_sec": 0.0,
+      "duration_sec": 3.751,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261217_meta-muse-whatsapp/media/scene_01.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "\u0915\u094d\u092f\u093e Muse AI \u0935\u094d\u0939\u093e\u091f\u094d\u0938\u090f\u092a \u092a\u0930 \u0907\u0902\u0938\u094d\u091f\u093f\u0902\u0915\u094d\u091f \u0915\u094b \u0930\u093f\u092a\u094d\u0932\u0947\u0938 \u0915\u0930\u0947\u0917\u093e?",
+      "credit": "",
+      "asset_rel": "run/scene_01.jpg"
+    },
+    {
+      "scene_index": 1,
+      "speaker": "explainer",
+      "narration": "\u092e\u0947\u091f\u093e \u0928\u0947 \u0907\u0902\u0938\u094d\u091f\u093f\u0902\u0915\u094d\u091f \u0915\u094b \u0935\u094d\u0939\u093e\u091f\u094d\u0938\u090f\u092a \u0938\u0947 \u0939\u091f\u093e \u0926\u093f\u092f\u093e \u0939\u0948",
+      "start_sec": 3.751,
+      "duration_sec": 3.243,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261217_meta-muse-whatsapp/media/scene_02.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "\u092e\u0947\u091f\u093e \u0928\u0947 \u0907\u0902\u0938\u094d\u091f\u093f\u0902\u0915\u094d\u091f \u0915\u094b \u0935\u094d\u0939\u093e\u091f\u094d\u0938\u090f\u092a \u0938\u0947 \u0939\u091f\u093e \u0926\u093f\u092f\u093e \u0939\u0948",
+      "credit": "",
+      "asset_rel": "run/scene_02.jpg"
+    },
+    {
+      "scene_index": 2,
+      "speaker": "curious",
+      "narration": "\u0924\u094b \u0915\u094d\u092f\u093e \u0939\u094b\u0917\u093e \u092e\u094d\u092f\u0942\u091c\u093c \u090f\u0906\u0908 \u0915\u093e \u0915\u093e\u092e?",
+      "start_sec": 6.993,
+      "duration_sec": 2.131,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261217_meta-muse-whatsapp/media/scene_03.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "\u0924\u094b \u0915\u094d\u092f\u093e \u0939\u094b\u0917\u093e \u092e\u094d\u092f\u0942\u091c\u093c \u090f\u0906\u0908 \u0915\u093e \u0915\u093e\u092e?",
+      "credit": "",
+      "asset_rel": "run/scene_03.jpg"
+    },
+    {
+      "scene_index": 3,
+      "speaker": "explainer",
+      "narration": "\u092e\u094d\u092f\u0942\u091c\u093c \u090f\u0906\u0908 \u092f\u0942\u091c\u093c\u0930\u094d\u0938 \u0915\u094b \u091f\u094d\u0930\u0948\u0935\u0932, \u092b\u093c\u0942\u0921 \u0911\u0930\u094d\u0921\u0930 \u0914\u0930 \u092f\u0942\u092a\u0940\u0906\u0908 \u092a\u0947\u092e\u0947\u0902\u091f \u092e\u0947\u0902 \u092e\u0926\u0926 \u0915\u0930\u0947\u0917\u093e",
+      "start_sec": 9.124,
+      "duration_sec": 5.425,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261217_meta-muse-whatsapp/media/scene_04.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "\u092e\u094d\u092f\u0942\u091c\u093c \u090f\u0906\u0908 \u092f\u0942\u091c\u093c\u0930\u094d\u0938 \u0915\u094b \u091f\u094d\u0930\u0948\u0935\u0932, \u092b\u093c\u0942\u0921 \u0911\u0930\u094d\u0921\u0930 \u0914\u0930 \u092f\u0942\u092a\u0940\u0906\u0908 \u092a\u0947\u092e\u0947\u0902\u091f \u092e\u0947\u0902 \u092e\u0926",
+      "credit": "",
+      "asset_rel": "run/scene_04.jpg"
+    },
+    {
+      "scene_index": 4,
+      "speaker": "curious",
+      "narration": "\u0915\u094d\u092f\u093e \u092f\u0939 \u0935\u094d\u0939\u093e\u091f\u094d\u0938\u090f\u092a \u092f\u0942\u091c\u093c\u0930\u094d\u0938 \u0915\u0947 \u0932\u093f\u090f \u092b\u093c\u093e\u092f\u0926\u0947\u092e\u0902\u0926 \u0939\u094b\u0917\u093e?",
+      "start_sec": 14.549,
+      "duration_sec": 2.006,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261217_meta-muse-whatsapp/media/scene_05.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "\u0915\u094d\u092f\u093e \u092f\u0939 \u0935\u094d\u0939\u093e\u091f\u094d\u0938\u090f\u092a \u092f\u0942\u091c\u093c\u0930\u094d\u0938 \u0915\u0947 \u0932\u093f\u090f \u092b\u093c\u093e\u092f\u0926\u0947\u092e\u0902\u0926 \u0939\u094b\u0917\u093e?",
+      "credit": "",
+      "asset_rel": "run/scene_05.jpg"
+    },
+    {
+      "scene_index": 5,
+      "speaker": "explainer",
+      "narration": "\u0939\u093e\u0901, \u092e\u094d\u092f\u0942\u091c\u093c \u090f\u0906\u0908 \u0935\u094d\u0939\u093e\u091f\u094d\u0938\u090f\u092a \u092f\u0942\u091c\u093c\u0930\u094d\u0938 \u0915\u094b \u0905\u0927\u093f\u0915 \u0938\u0941\u0935\u093f\u0927\u093e \u092a\u094d\u0930\u0926\u093e\u0928 \u0915\u0930\u0947\u0917\u093e",
+      "start_sec": 16.555,
+      "duration_sec": 4.228,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261217_meta-muse-whatsapp/media/scene_06.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "\u0939\u093e\u0901, \u092e\u094d\u092f\u0942\u091c\u093c \u090f\u0906\u0908 \u0935\u094d\u0939\u093e\u091f\u094d\u0938\u090f\u092a \u092f\u0942\u091c\u093c\u0930\u094d\u0938 \u0915\u094b \u0905\u0927\u093f\u0915 \u0938\u0941\u0935\u093f\u0927\u093e \u092a\u094d\u0930\u0926\u093e\u0928 \u0915\u0930\u0947\u0917\u093e",
+      "credit": "",
+      "asset_rel": "run/scene_06.jpg"
+    },
+    {
+      "scene_index": 6,
+      "speaker": "curious",
+      "narration": "\u0924\u094b \u0939\u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0928\u093e \u0939\u094b\u0917\u093e?",
+      "start_sec": 20.783,
+      "duration_sec": 1.031,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261217_meta-muse-whatsapp/media/scene_07.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "\u0924\u094b \u0939\u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0928\u093e \u0939\u094b\u0917\u093e?",
+      "credit": "",
+      "asset_rel": "run/scene_07.jpg"
+    },
+    {
+      "scene_index": 7,
+      "speaker": "explainer",
+      "narration": "\u0906\u092a\u0915\u094b \u092c\u0938 \u092e\u094d\u092f\u0942\u091c\u093c \u090f\u0906\u0908 \u0915\u094b \u0935\u094d\u0939\u093e\u091f\u094d\u0938\u090f\u092a \u092a\u0930 \u090f\u0915\u094d\u0938\u0947\u0938 \u0915\u0930\u0928\u093e \u0939\u094b\u0917\u093e",
+      "start_sec": 21.814,
+      "duration_sec": 3.785,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261217_meta-muse-whatsapp/media/scene_08.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "\u0906\u092a\u0915\u094b \u092c\u0938 \u092e\u094d\u092f\u0942\u091c\u093c \u090f\u0906\u0908 \u0915\u094b \u0935\u094d\u0939\u093e\u091f\u094d\u0938\u090f\u092a \u092a\u0930 \u090f\u0915\u094d\u0938\u0947\u0938 \u0915\u0930\u0928\u093e \u0939\u094b\u0917\u093e",
+      "credit": "",
+      "asset_rel": "run/scene_08.jpg"
+    }
+  ]
+}

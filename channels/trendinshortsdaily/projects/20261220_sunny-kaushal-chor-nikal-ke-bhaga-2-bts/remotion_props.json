@@ -1,0 +1,840 @@
+{
+  "total_duration_sec": 34.43,
+  "audio_rel": "run/master_audio.m4a",
+  "captions": [
+    {
+      "text": "Is",
+      "startMs": 0.0,
+      "endMs": 202.7,
+      "timestampMs": 101.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Chor",
+      "startMs": 202.7,
+      "endMs": 608.0,
+      "timestampMs": 405.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Nikal",
+      "startMs": 608.0,
+      "endMs": 1114.7,
+      "timestampMs": 861.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Ke",
+      "startMs": 1114.7,
+      "endMs": 1317.4,
+      "timestampMs": 1216.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Bhaga",
+      "startMs": 1317.4,
+      "endMs": 1824.1,
+      "timestampMs": 1570.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " 2",
+      "startMs": 1824.1,
+      "endMs": 2026.8,
+      "timestampMs": 1925.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " out",
+      "startMs": 2026.8,
+      "endMs": 2330.8,
+      "timestampMs": 2178.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " on",
+      "startMs": 2330.8,
+      "endMs": 2533.5,
+      "timestampMs": 2432.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Netflix",
+      "startMs": 2533.5,
+      "endMs": 3242.9,
+      "timestampMs": 2888.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " now?",
+      "startMs": 3242.9,
+      "endMs": 3749.6,
+      "timestampMs": 3496.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Yes!",
+      "startMs": 3839.6,
+      "endMs": 4250.6,
+      "timestampMs": 4045.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Sunny",
+      "startMs": 4250.6,
+      "endMs": 4661.7,
+      "timestampMs": 4456.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Kaushal",
+      "startMs": 4661.7,
+      "endMs": 5237.3,
+      "timestampMs": 4949.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " is",
+      "startMs": 5237.3,
+      "endMs": 5401.7,
+      "timestampMs": 5319.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " back",
+      "startMs": 5401.7,
+      "endMs": 5730.6,
+      "timestampMs": 5566.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " playing",
+      "startMs": 5730.6,
+      "endMs": 6306.1,
+      "timestampMs": 6018.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " his",
+      "startMs": 6306.1,
+      "endMs": 6552.7,
+      "timestampMs": 6429.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " role",
+      "startMs": 6552.7,
+      "endMs": 6881.6,
+      "timestampMs": 6717.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " as",
+      "startMs": 6881.6,
+      "endMs": 7046.0,
+      "timestampMs": 6963.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Ankit.",
+      "startMs": 7046.0,
+      "endMs": 7621.6,
+      "timestampMs": 7333.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " What",
+      "startMs": 7711.6,
+      "endMs": 8017.1,
+      "timestampMs": 7864.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " is",
+      "startMs": 8017.1,
+      "endMs": 8169.8,
+      "timestampMs": 8093.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " the",
+      "startMs": 8169.8,
+      "endMs": 8399.0,
+      "timestampMs": 8284.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " plot",
+      "startMs": 8399.0,
+      "endMs": 8704.5,
+      "timestampMs": 8551.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " of",
+      "startMs": 8704.5,
+      "endMs": 8857.2,
+      "timestampMs": 8780.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " this",
+      "startMs": 8857.2,
+      "endMs": 9162.7,
+      "timestampMs": 9010.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " new",
+      "startMs": 9162.7,
+      "endMs": 9391.9,
+      "timestampMs": 9277.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " sequel",
+      "startMs": 9391.9,
+      "endMs": 9850.2,
+      "timestampMs": 9621.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " focused",
+      "startMs": 9850.2,
+      "endMs": 10384.8,
+      "timestampMs": 10117.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " on?",
+      "startMs": 10384.8,
+      "endMs": 10690.3,
+      "timestampMs": 10537.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " It",
+      "startMs": 10780.3,
+      "endMs": 10937.3,
+      "timestampMs": 10858.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " is",
+      "startMs": 10937.3,
+      "endMs": 11094.3,
+      "timestampMs": 11015.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " a",
+      "startMs": 11094.3,
+      "endMs": 11251.3,
+      "timestampMs": 11172.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " cruise",
+      "startMs": 11251.3,
+      "endMs": 11722.3,
+      "timestampMs": 11486.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " heist",
+      "startMs": 11722.3,
+      "endMs": 12114.8,
+      "timestampMs": 11918.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " thriller",
+      "startMs": 12114.8,
+      "endMs": 12742.8,
+      "timestampMs": 12428.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " getting",
+      "startMs": 12742.8,
+      "endMs": 13292.3,
+      "timestampMs": 13017.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " love",
+      "startMs": 13292.3,
+      "endMs": 13606.3,
+      "timestampMs": 13449.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " from",
+      "startMs": 13606.3,
+      "endMs": 13920.3,
+      "timestampMs": 13763.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " viewers.",
+      "startMs": 13920.3,
+      "endMs": 14626.8,
+      "timestampMs": 14273.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " What",
+      "startMs": 14716.8,
+      "endMs": 15014.3,
+      "timestampMs": 14865.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " did",
+      "startMs": 15014.3,
+      "endMs": 15237.5,
+      "timestampMs": 15125.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Sunny",
+      "startMs": 15237.5,
+      "endMs": 15609.4,
+      "timestampMs": 15423.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Kaushal",
+      "startMs": 15609.4,
+      "endMs": 16130.0,
+      "timestampMs": 15869.7,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " share",
+      "startMs": 16130.0,
+      "endMs": 16501.9,
+      "timestampMs": 16316.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " with",
+      "startMs": 16501.9,
+      "endMs": 16799.4,
+      "timestampMs": 16650.7,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " his",
+      "startMs": 16799.4,
+      "endMs": 17022.6,
+      "timestampMs": 16911.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " fans",
+      "startMs": 17022.6,
+      "endMs": 17320.1,
+      "timestampMs": 17171.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " recently?",
+      "startMs": 17320.1,
+      "endMs": 18063.9,
+      "timestampMs": 17692.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " He",
+      "startMs": 18153.9,
+      "endMs": 18347.7,
+      "timestampMs": 18250.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " shared",
+      "startMs": 18347.7,
+      "endMs": 18929.2,
+      "timestampMs": 18638.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " unseen",
+      "startMs": 18929.2,
+      "endMs": 19510.8,
+      "timestampMs": 19220.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " BTS",
+      "startMs": 19510.8,
+      "endMs": 19801.5,
+      "timestampMs": 19656.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " pictures",
+      "startMs": 19801.5,
+      "endMs": 20576.9,
+      "timestampMs": 20189.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " to",
+      "startMs": 20576.9,
+      "endMs": 20770.7,
+      "timestampMs": 20673.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " express",
+      "startMs": 20770.7,
+      "endMs": 21449.2,
+      "timestampMs": 21110.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " gratitude",
+      "startMs": 21449.2,
+      "endMs": 22321.5,
+      "timestampMs": 21885.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " to",
+      "startMs": 22321.5,
+      "endMs": 22515.3,
+      "timestampMs": 22418.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " fans.",
+      "startMs": 22515.3,
+      "endMs": 23096.9,
+      "timestampMs": 22806.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Are",
+      "startMs": 23186.9,
+      "endMs": 23452.5,
+      "timestampMs": 23319.7,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " OTT",
+      "startMs": 23452.5,
+      "endMs": 23718.1,
+      "timestampMs": 23585.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " heist",
+      "startMs": 23718.1,
+      "endMs": 24160.8,
+      "timestampMs": 23939.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " thrillers",
+      "startMs": 24160.8,
+      "endMs": 24957.7,
+      "timestampMs": 24559.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " becoming",
+      "startMs": 24957.7,
+      "endMs": 25666.0,
+      "timestampMs": 25311.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " a",
+      "startMs": 25666.0,
+      "endMs": 25843.1,
+      "timestampMs": 25754.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " big",
+      "startMs": 25843.1,
+      "endMs": 26108.8,
+      "timestampMs": 25975.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " favorite",
+      "startMs": 26108.8,
+      "endMs": 26817.1,
+      "timestampMs": 26462.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " among",
+      "startMs": 26817.1,
+      "endMs": 27259.8,
+      "timestampMs": 27038.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " audiences?",
+      "startMs": 27259.8,
+      "endMs": 28233.8,
+      "timestampMs": 27746.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Yes,",
+      "startMs": 28323.8,
+      "endMs": 28770.4,
+      "timestampMs": 28547.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " strong",
+      "startMs": 28770.4,
+      "endMs": 29306.4,
+      "timestampMs": 29038.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " suspense",
+      "startMs": 29306.4,
+      "endMs": 30021.1,
+      "timestampMs": 29663.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " and",
+      "startMs": 30021.1,
+      "endMs": 30289.0,
+      "timestampMs": 30155.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " exciting",
+      "startMs": 30289.0,
+      "endMs": 31003.7,
+      "timestampMs": 30646.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " sequels",
+      "startMs": 31003.7,
+      "endMs": 31629.0,
+      "timestampMs": 31316.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " are",
+      "startMs": 31629.0,
+      "endMs": 31897.0,
+      "timestampMs": 31763.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " leading",
+      "startMs": 31897.0,
+      "endMs": 32522.3,
+      "timestampMs": 32209.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " streaming",
+      "startMs": 32522.3,
+      "endMs": 33326.3,
+      "timestampMs": 32924.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " choices.",
+      "startMs": 33326.3,
+      "endMs": 34130.3,
+      "timestampMs": 33728.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    }
+  ],
+  "hook_kicker": "",
+  "hook_line_1": "",
+  "hook_line_2": "",
+  "bottom_pill": "",
+  "headline": "Sunny Kaushal shares unseen BTS photos to thank fans for Chor Nikal Ke Bhaga 2 response",
+  "source_label": "Google Trends IN / Google News India Entertainment",
+  "accent_hex": "#FA903E",
+  "thumbnail_headline": "CHOR NIKAL KE BHAGA 2",
+  "channel_handle": "@trendinshortsdaily",
+  "scenes": [
+    {
+      "scene_index": 0,
+      "speaker": "curious",
+      "narration": "\u0915\u094d\u092f\u093e Chor Nikal Ke Bhaga 2 Netflix \u092a\u0930 release \u0939\u094b \u0917\u0908?",
+      "start_sec": 0.0,
+      "duration_sec": 3.84,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261220_sunny-kaushal-chor-nikal-ke-bhaga-2-bts/media/scene_01.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "\u0915\u094d\u092f\u093e Chor Nikal Ke Bhaga 2 Netflix \u092a\u0930 release \u0939\u094b \u0917\u0908?",
+      "credit": "",
+      "asset_rel": "run/scene_01.jpg"
+    },
+    {
+      "scene_index": 1,
+      "speaker": "explainer",
+      "narration": "\u0939\u093e\u0901! Sunny Kaushal Ankit \u092c\u0928\u0915\u0930 \u092b\u093f\u0930 \u0935\u093e\u092a\u0938 \u0932\u094c\u091f\u0947 \u0939\u0948\u0902.",
+      "start_sec": 3.84,
+      "duration_sec": 3.872,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261220_sunny-kaushal-chor-nikal-ke-bhaga-2-bts/media/scene_02.jpg",
+      "motion_effect": "pan_right",
+      "card_stat": "",
+      "card_label": "\u0939\u093e\u0901! Sunny Kaushal Ankit \u092c\u0928\u0915\u0930 \u092b\u093f\u0930 \u0935\u093e\u092a\u0938 \u0932\u094c\u091f\u0947 \u0939\u0948\u0902.",
+      "credit": "",
+      "asset_rel": "run/scene_02.jpg"
+    },
+    {
+      "scene_index": 2,
+      "speaker": "curious",
+      "narration": "\u0907\u0938 sequel \u092e\u0947\u0902 story \u0915\u093f\u0938 \u091a\u0940\u095b \u092a\u0930 focused \u0939\u0948?",
+      "start_sec": 7.712,
+      "duration_sec": 3.069,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261220_sunny-kaushal-chor-nikal-ke-bhaga-2-bts/media/scene_03.jpg",
+      "motion_effect": "pan_left",
+      "card_stat": "",
+      "card_label": "\u0907\u0938 sequel \u092e\u0947\u0902 story \u0915\u093f\u0938 \u091a\u0940\u095b \u092a\u0930 focused \u0939\u0948?",
+      "credit": "",
+      "asset_rel": "run/scene_03.jpg"
+    },
+    {
+      "scene_index": 3,
+      "speaker": "explainer",
+      "narration": "\u092f\u0947 cruise heist thriller \u0926\u0930\u094d\u0936\u0915\u094b\u0902 \u0915\u094b \u0915\u093e\u092b\u0940 \u092a\u0938\u0902\u0926 \u0906 \u0930\u0939\u0940.",
+      "start_sec": 10.78,
+      "duration_sec": 3.937,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261220_sunny-kaushal-chor-nikal-ke-bhaga-2-bts/media/scene_04.jpg",
+      "motion_effect": "zoom_out",
+      "card_stat": "",
+      "card_label": "\u092f\u0947 cruise heist thriller \u0926\u0930\u094d\u0936\u0915\u094b\u0902 \u0915\u094b \u0915\u093e\u092b\u0940 \u092a\u0938\u0902\u0926 \u0906 \u0930\u0939\u0940.",
+      "credit": "",
+      "asset_rel": "run/scene_04.jpg"
+    },
+    {
+      "scene_index": 4,
+      "speaker": "curious",
+      "narration": "Sunny Kaushal \u0928\u0947 fans \u0915\u0947 \u0932\u093f\u090f \u0915\u094d\u092f\u093e share \u0915\u093f\u092f\u093e?",
+      "start_sec": 14.717,
+      "duration_sec": 3.437,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261220_sunny-kaushal-chor-nikal-ke-bhaga-2-bts/media/scene_05.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "Sunny Kaushal \u0928\u0947 fans \u0915\u0947 \u0932\u093f\u090f \u0915\u094d\u092f\u093e share \u0915\u093f\u092f\u093e?",
+      "credit": "",
+      "asset_rel": "run/scene_05.jpg"
+    },
+    {
+      "scene_index": 5,
+      "speaker": "explainer",
+      "narration": "\u0909\u0928\u094d\u0939\u094b\u0902\u0928\u0947 unseen BTS pictures \u0936\u0947\u092f\u0930 \u0915\u0930\u0915\u0947 fans \u0915\u094b thank \u0915\u093f\u092f\u093e.",
+      "start_sec": 18.154,
+      "duration_sec": 5.033,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261220_sunny-kaushal-chor-nikal-ke-bhaga-2-bts/media/scene_06.jpg",
+      "motion_effect": "pan_right",
+      "card_stat": "",
+      "card_label": "\u0909\u0928\u094d\u0939\u094b\u0902\u0928\u0947 unseen BTS pictures \u0936\u0947\u092f\u0930 \u0915\u0930\u0915\u0947 fans \u0915\u094b thank \u0915\u093f\u092f\u093e.",
+      "credit": "",
+      "asset_rel": "run/scene_06.jpg"
+    },
+    {
+      "scene_index": 6,
+      "speaker": "curious",
+      "narration": "\u0915\u094d\u092f\u093e OTT heist thrillers \u0926\u0930\u094d\u0936\u0915 \u091c\u094d\u092f\u093e\u0926\u093e \u092a\u0938\u0902\u0926 \u0915\u0930 \u0930\u0939\u0947?",
+      "start_sec": 23.187,
+      "duration_sec": 5.137,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261220_sunny-kaushal-chor-nikal-ke-bhaga-2-bts/media/scene_07.jpg",
+      "motion_effect": "pan_left",
+      "card_stat": "",
+      "card_label": "\u0915\u094d\u092f\u093e OTT heist thrillers \u0926\u0930\u094d\u0936\u0915 \u091c\u094d\u092f\u093e\u0926\u093e \u092a\u0938\u0902\u0926 \u0915\u0930 \u0930\u0939\u0947?",
+      "credit": "",
+      "asset_rel": "run/scene_07.jpg"
+    },
+    {
+      "scene_index": 7,
+      "speaker": "explainer",
+      "narration": "\u092c\u093f\u0932\u094d\u0915\u0941\u0932, strong suspense \u0914\u0930 sequels OTT viewing choice decide \u0915\u0930\u0924\u0947 \u0939\u0948\u0902.",
+      "start_sec": 28.324,
+      "duration_sec": 6.106,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261220_sunny-kaushal-chor-nikal-ke-bhaga-2-bts/media/scene_08.jpg",
+      "motion_effect": "zoom_out",
+      "card_stat": "",
+      "card_label": "\u092c\u093f\u0932\u094d\u0915\u0941\u0932, strong suspense \u0914\u0930 sequels OTT viewing choice decide \u0915\u0930",
+      "credit": "",
+      "asset_rel": "run/scene_08.jpg"
+    }
+  ]
+}

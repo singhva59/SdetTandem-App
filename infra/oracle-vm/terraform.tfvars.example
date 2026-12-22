@@ -1,0 +1,9 @@
+tenancy_ocid   = "ocid1.tenancy.oc1..replace_me"
+region         = "ap-mumbai-1"
+auth_mode      = "InstancePrincipal" # Set "APIKey" if running locally with ~/.oci/config
+ssh_public_key = "ssh-ed25519 AAAA... replace_with_your_public_key"
+
+# Always Free Ampere A1 cap (do not raise unless upgrading away from Always Free)
+ocpus          = 2
+memory_in_gbs  = 12
+boot_volume_gb = 100

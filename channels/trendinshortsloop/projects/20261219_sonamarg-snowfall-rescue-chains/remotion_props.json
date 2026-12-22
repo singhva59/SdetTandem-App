@@ -1,0 +1,885 @@
+{
+  "total_duration_sec": 30.218,
+  "audio_rel": "run/master_audio.m4a",
+  "captions": [
+    {
+      "text": "Why",
+      "startMs": 0.0,
+      "endMs": 206.2,
+      "timestampMs": 103.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " do",
+      "startMs": 206.2,
+      "endMs": 343.6,
+      "timestampMs": 274.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " normal",
+      "startMs": 343.6,
+      "endMs": 756.0,
+      "timestampMs": 549.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " car",
+      "startMs": 756.0,
+      "endMs": 962.2,
+      "timestampMs": 859.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " tyres",
+      "startMs": 962.2,
+      "endMs": 1305.8,
+      "timestampMs": 1134.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " slip",
+      "startMs": 1305.8,
+      "endMs": 1580.8,
+      "timestampMs": 1443.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " during",
+      "startMs": 1580.8,
+      "endMs": 1993.1,
+      "timestampMs": 1786.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Sonamarg",
+      "startMs": 1993.1,
+      "endMs": 2542.9,
+      "timestampMs": 2268.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " snowfall?",
+      "startMs": 2542.9,
+      "endMs": 3230.2,
+      "timestampMs": 2886.6,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Because",
+      "startMs": 3320.2,
+      "endMs": 3791.6,
+      "timestampMs": 3555.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " in",
+      "startMs": 3791.6,
+      "endMs": 3926.3,
+      "timestampMs": 3858.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " sub-zero",
+      "startMs": 3926.3,
+      "endMs": 4397.8,
+      "timestampMs": 4162.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " conditions,",
+      "startMs": 4397.8,
+      "endMs": 5205.9,
+      "timestampMs": 4801.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " tyres",
+      "startMs": 5205.9,
+      "endMs": 5542.6,
+      "timestampMs": 5374.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " without",
+      "startMs": 5542.6,
+      "endMs": 6014.0,
+      "timestampMs": 5778.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " snow",
+      "startMs": 6014.0,
+      "endMs": 6283.4,
+      "timestampMs": 6148.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " chains",
+      "startMs": 6283.4,
+      "endMs": 6687.5,
+      "timestampMs": 6485.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " cannot",
+      "startMs": 6687.5,
+      "endMs": 7091.6,
+      "timestampMs": 6889.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " grip",
+      "startMs": 7091.6,
+      "endMs": 7360.9,
+      "timestampMs": 7226.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " the",
+      "startMs": 7360.9,
+      "endMs": 7563.0,
+      "timestampMs": 7461.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " snow.",
+      "startMs": 7563.0,
+      "endMs": 7967.0,
+      "timestampMs": 7765.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " So",
+      "startMs": 8057.0,
+      "endMs": 8188.4,
+      "timestampMs": 8122.7,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " what",
+      "startMs": 8188.4,
+      "endMs": 8451.0,
+      "timestampMs": 8319.7,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " happened",
+      "startMs": 8451.0,
+      "endMs": 8976.3,
+      "timestampMs": 8713.6,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " to",
+      "startMs": 8976.3,
+      "endMs": 9107.6,
+      "timestampMs": 9042.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " stranded",
+      "startMs": 9107.6,
+      "endMs": 9632.9,
+      "timestampMs": 9370.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " tourists",
+      "startMs": 9632.9,
+      "endMs": 10158.1,
+      "timestampMs": 9895.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " at",
+      "startMs": 10158.1,
+      "endMs": 10289.5,
+      "timestampMs": 10223.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " minus",
+      "startMs": 10289.5,
+      "endMs": 10617.8,
+      "timestampMs": 10453.6,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " 8.3",
+      "startMs": 10617.8,
+      "endMs": 10749.1,
+      "timestampMs": 10683.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " degrees?",
+      "startMs": 10749.1,
+      "endMs": 11340.0,
+      "timestampMs": 11044.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Kulan",
+      "startMs": 11430.0,
+      "endMs": 11768.0,
+      "timestampMs": 11599.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " locals",
+      "startMs": 11768.0,
+      "endMs": 12173.6,
+      "timestampMs": 11970.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " offered",
+      "startMs": 12173.6,
+      "endMs": 12646.8,
+      "timestampMs": 12410.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " warmth",
+      "startMs": 12646.8,
+      "endMs": 13052.4,
+      "timestampMs": 12849.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " and",
+      "startMs": 13052.4,
+      "endMs": 13255.2,
+      "timestampMs": 13153.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " shelter",
+      "startMs": 13255.2,
+      "endMs": 13728.4,
+      "timestampMs": 13491.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " to",
+      "startMs": 13728.4,
+      "endMs": 13863.6,
+      "timestampMs": 13796.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " the",
+      "startMs": 13863.6,
+      "endMs": 14066.4,
+      "timestampMs": 13965.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " stranded",
+      "startMs": 14066.4,
+      "endMs": 14607.2,
+      "timestampMs": 14336.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " tourists.",
+      "startMs": 14607.2,
+      "endMs": 15283.2,
+      "timestampMs": 14945.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " What",
+      "startMs": 15373.2,
+      "endMs": 15525.2,
+      "timestampMs": 15449.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " else",
+      "startMs": 15525.2,
+      "endMs": 15677.3,
+      "timestampMs": 15601.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " did",
+      "startMs": 15677.3,
+      "endMs": 15791.3,
+      "timestampMs": 15734.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " tourists",
+      "startMs": 15791.3,
+      "endMs": 16095.4,
+      "timestampMs": 15943.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " receive",
+      "startMs": 16095.4,
+      "endMs": 16361.5,
+      "timestampMs": 16228.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " besides",
+      "startMs": 16361.5,
+      "endMs": 16627.5,
+      "timestampMs": 16494.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " shelter",
+      "startMs": 16627.5,
+      "endMs": 16893.6,
+      "timestampMs": 16760.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " during",
+      "startMs": 16893.6,
+      "endMs": 17121.7,
+      "timestampMs": 17007.7,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " the",
+      "startMs": 17121.7,
+      "endMs": 17235.7,
+      "timestampMs": 17178.7,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " freezing",
+      "startMs": 17235.7,
+      "endMs": 17539.8,
+      "timestampMs": 17387.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " night?",
+      "startMs": 17539.8,
+      "endMs": 17805.9,
+      "timestampMs": 17672.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " They",
+      "startMs": 17895.9,
+      "endMs": 18145.8,
+      "timestampMs": 18020.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " received",
+      "startMs": 18145.8,
+      "endMs": 18645.7,
+      "timestampMs": 18395.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " hot",
+      "startMs": 18645.7,
+      "endMs": 18833.2,
+      "timestampMs": 18739.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " meals,",
+      "startMs": 18833.2,
+      "endMs": 19270.5,
+      "timestampMs": 19051.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " blankets,",
+      "startMs": 19270.5,
+      "endMs": 19895.4,
+      "timestampMs": 19583.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " warm",
+      "startMs": 19895.4,
+      "endMs": 20145.3,
+      "timestampMs": 20020.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " water,",
+      "startMs": 20145.3,
+      "endMs": 20582.7,
+      "timestampMs": 20364.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " and",
+      "startMs": 20582.7,
+      "endMs": 20770.2,
+      "timestampMs": 20676.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " traditional",
+      "startMs": 20770.2,
+      "endMs": 21457.5,
+      "timestampMs": 21113.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " kangris.",
+      "startMs": 21457.5,
+      "endMs": 22019.8,
+      "timestampMs": 21738.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " So",
+      "startMs": 22109.8,
+      "endMs": 22204.3,
+      "timestampMs": 22157.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " what",
+      "startMs": 22204.3,
+      "endMs": 22393.3,
+      "timestampMs": 22298.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " is",
+      "startMs": 22393.3,
+      "endMs": 22487.7,
+      "timestampMs": 22440.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " the",
+      "startMs": 22487.7,
+      "endMs": 22629.5,
+      "timestampMs": 22558.6,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " main",
+      "startMs": 22629.5,
+      "endMs": 22818.4,
+      "timestampMs": 22724.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " rule",
+      "startMs": 22818.4,
+      "endMs": 23007.4,
+      "timestampMs": 22912.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " for",
+      "startMs": 23007.4,
+      "endMs": 23149.1,
+      "timestampMs": 23078.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " vehicle",
+      "startMs": 23149.1,
+      "endMs": 23479.8,
+      "timestampMs": 23314.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " safety",
+      "startMs": 23479.8,
+      "endMs": 23763.2,
+      "timestampMs": 23621.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " during",
+      "startMs": 23763.2,
+      "endMs": 24046.6,
+      "timestampMs": 23904.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " snow",
+      "startMs": 24046.6,
+      "endMs": 24235.6,
+      "timestampMs": 24141.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " travel?",
+      "startMs": 24235.6,
+      "endMs": 24613.5,
+      "timestampMs": 24424.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Always",
+      "startMs": 24703.5,
+      "endMs": 25375.6,
+      "timestampMs": 25039.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " attach",
+      "startMs": 25375.6,
+      "endMs": 26047.8,
+      "timestampMs": 25711.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " snow",
+      "startMs": 26047.8,
+      "endMs": 26495.8,
+      "timestampMs": 26271.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " chains",
+      "startMs": 26495.8,
+      "endMs": 27168.0,
+      "timestampMs": 26831.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " to",
+      "startMs": 27168.0,
+      "endMs": 27392.0,
+      "timestampMs": 27280.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " your",
+      "startMs": 27392.0,
+      "endMs": 27840.1,
+      "timestampMs": 27616.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " tyres",
+      "startMs": 27840.1,
+      "endMs": 28400.2,
+      "timestampMs": 28120.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " on",
+      "startMs": 28400.2,
+      "endMs": 28624.2,
+      "timestampMs": 28512.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " snowy",
+      "startMs": 28624.2,
+      "endMs": 29184.4,
+      "timestampMs": 28904.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " roads!",
+      "startMs": 29184.4,
+      "endMs": 29968.5,
+      "timestampMs": 29576.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    }
+  ],
+  "hook_kicker": "",
+  "hook_line_1": "",
+  "hook_line_2": "",
+  "bottom_pill": "",
+  "headline": "Locals open doors to stranded tourists near Sonamarg",
+  "source_label": "Google Trends IN",
+  "accent_hex": "#FA903E",
+  "thumbnail_headline": "KASHMIR SNOW RESCUE",
+  "channel_handle": "@trendinshortsloop",
+  "scenes": [
+    {
+      "scene_index": 0,
+      "speaker": "curious",
+      "narration": "Sonamarg snowfall \u092e\u0947\u0902 normal car tyres slip \u0915\u094d\u092f\u094b\u0902 \u0939\u094b\u0924\u0947 \u0939\u0948\u0902?",
+      "start_sec": 0.0,
+      "duration_sec": 3.32,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsloop/projects/20261219_sonamarg-snowfall-rescue-chains/media/scene_01.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "Sonamarg snowfall \u092e\u0947\u0902 normal car tyres slip \u0915\u094d\u092f\u094b\u0902 \u0939\u094b\u0924\u0947 \u0939\u0948\u0902?",
+      "credit": "",
+      "asset_rel": "run/scene_01.jpg"
+    },
+    {
+      "scene_index": 1,
+      "speaker": "explainer",
+      "narration": "\u0915\u094d\u092f\u094b\u0902\u0915\u093f sub-zero conditions \u092e\u0947\u0902 \u092c\u093f\u0928\u093e snow chains tyres grip \u0928\u0939\u0940\u0902 \u092c\u0928\u093e\u0924\u0947\u0964",
+      "start_sec": 3.32,
+      "duration_sec": 4.737,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsloop/projects/20261219_sonamarg-snowfall-rescue-chains/media/scene_02.jpg",
+      "motion_effect": "pan_right",
+      "card_stat": "",
+      "card_label": "\u0915\u094d\u092f\u094b\u0902\u0915\u093f sub-zero conditions \u092e\u0947\u0902 \u092c\u093f\u0928\u093e snow chains tyres grip \u0928\u0939\u0940\u0902",
+      "credit": "",
+      "asset_rel": "run/scene_02.jpg"
+    },
+    {
+      "scene_index": 2,
+      "speaker": "curious",
+      "narration": "\u0924\u094b minus 8.3 degrees \u092e\u0947\u0902 stranded tourists \u0915\u093e \u0915\u094d\u092f\u093e \u0939\u0941\u0906?",
+      "start_sec": 8.057,
+      "duration_sec": 3.373,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsloop/projects/20261219_sonamarg-snowfall-rescue-chains/media/scene_03.jpg",
+      "motion_effect": "zoom_out",
+      "card_stat": "",
+      "card_label": "\u0924\u094b minus 8.3 degrees \u092e\u0947\u0902 stranded tourists \u0915\u093e \u0915\u094d\u092f\u093e \u0939\u0941\u0906?",
+      "credit": "",
+      "asset_rel": "run/scene_03.jpg"
+    },
+    {
+      "scene_index": 3,
+      "speaker": "explainer",
+      "narration": "Kulan locals \u0928\u0947 stranded tourists \u0915\u094b warmth \u0914\u0930 shelter \u0926\u0940\u0964",
+      "start_sec": 11.43,
+      "duration_sec": 3.943,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsloop/projects/20261219_sonamarg-snowfall-rescue-chains/media/scene_04.jpg",
+      "motion_effect": "pan_left",
+      "card_stat": "",
+      "card_label": "Kulan locals \u0928\u0947 stranded tourists \u0915\u094b warmth \u0914\u0930 shelter \u0926\u0940\u0964",
+      "credit": "",
+      "asset_rel": "run/scene_04.jpg"
+    },
+    {
+      "scene_index": 4,
+      "speaker": "curious",
+      "narration": "freezing night \u092e\u0947\u0902 shelter \u0915\u0947 \u0905\u0932\u093e\u0935\u093e tourists \u0915\u094b \u0915\u094d\u092f\u093e \u092e\u093f\u0932\u093e?",
+      "start_sec": 15.373,
+      "duration_sec": 2.523,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsloop/projects/20261219_sonamarg-snowfall-rescue-chains/media/scene_05.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "freezing night \u092e\u0947\u0902 shelter \u0915\u0947 \u0905\u0932\u093e\u0935\u093e tourists \u0915\u094b \u0915\u094d\u092f\u093e \u092e\u093f\u0932\u093e?",
+      "credit": "",
+      "asset_rel": "run/scene_05.jpg"
+    },
+    {
+      "scene_index": 5,
+      "speaker": "explainer",
+      "narration": "\u0909\u0928\u094d\u0939\u0947\u0902 hot meals, blankets, warm water \u0914\u0930 kangris \u092e\u093f\u0932\u0947\u0964",
+      "start_sec": 17.896,
+      "duration_sec": 4.214,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsloop/projects/20261219_sonamarg-snowfall-rescue-chains/media/scene_06.jpg",
+      "motion_effect": "pan_right",
+      "card_stat": "",
+      "card_label": "\u0909\u0928\u094d\u0939\u0947\u0902 hot meals, blankets, warm water \u0914\u0930 kangris \u092e\u093f\u0932\u0947\u0964",
+      "credit": "",
+      "asset_rel": "run/scene_06.jpg"
+    },
+    {
+      "scene_index": 6,
+      "speaker": "curious",
+      "narration": "\u0924\u094b snow travel \u092e\u0947\u0902 vehicle safety \u0915\u093e main rule \u0915\u094d\u092f\u093e \u0939\u0948?",
+      "start_sec": 22.11,
+      "duration_sec": 2.594,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsloop/projects/20261219_sonamarg-snowfall-rescue-chains/media/scene_07.jpg",
+      "motion_effect": "zoom_out",
+      "card_stat": "",
+      "card_label": "\u0924\u094b snow travel \u092e\u0947\u0902 vehicle safety \u0915\u093e main rule \u0915\u094d\u092f\u093e \u0939\u0948?",
+      "credit": "",
+      "asset_rel": "run/scene_07.jpg"
+    },
+    {
+      "scene_index": 7,
+      "speaker": "explainer",
+      "narration": "Snowy roads \u092a\u0930 tyres \u092e\u0947\u0902 snow chains always attach \u0915\u0930\u0947\u0902!",
+      "start_sec": 24.704,
+      "duration_sec": 5.515,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsloop/projects/20261219_sonamarg-snowfall-rescue-chains/media/scene_08.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "Snowy roads \u092a\u0930 tyres \u092e\u0947\u0902 snow chains always attach \u0915\u0930\u0947\u0902!",
+      "credit": "",
+      "asset_rel": "run/scene_08.jpg"
+    }
+  ]
+}

@@ -1,0 +1,579 @@
+{
+  "total_duration_sec": 26.049,
+  "audio_rel": "run/master_audio.m4a",
+  "captions": [
+    {
+      "text": "New",
+      "startMs": 0.0,
+      "endMs": 353.8,
+      "timestampMs": 176.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Google",
+      "startMs": 353.8,
+      "endMs": 1061.4,
+      "timestampMs": 707.6,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " model",
+      "startMs": 1061.4,
+      "endMs": 1651.0,
+      "timestampMs": 1356.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " finds",
+      "startMs": 1651.0,
+      "endMs": 2240.6,
+      "timestampMs": 1945.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " 140",
+      "startMs": 2240.6,
+      "endMs": 2594.4,
+      "timestampMs": 2417.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Chrome",
+      "startMs": 2594.4,
+      "endMs": 3302.0,
+      "timestampMs": 2948.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " flaws",
+      "startMs": 3302.0,
+      "endMs": 3891.6,
+      "timestampMs": 3596.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Gemini",
+      "startMs": 3981.6,
+      "endMs": 5320.4,
+      "timestampMs": 4651.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Titanium",
+      "startMs": 5320.4,
+      "endMs": 7105.5,
+      "timestampMs": 6212.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " is",
+      "startMs": 7105.5,
+      "endMs": 7551.7,
+      "timestampMs": 7328.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " an",
+      "startMs": 7551.7,
+      "endMs": 7998.0,
+      "timestampMs": 7774.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " AI",
+      "startMs": 7998.0,
+      "endMs": 8444.3,
+      "timestampMs": 8221.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " model",
+      "startMs": 8444.3,
+      "endMs": 9559.9,
+      "timestampMs": 9002.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Can",
+      "startMs": 9649.9,
+      "endMs": 9940.8,
+      "timestampMs": 9795.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " it",
+      "startMs": 9940.8,
+      "endMs": 10134.7,
+      "timestampMs": 10037.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " keep",
+      "startMs": 10134.7,
+      "endMs": 10522.5,
+      "timestampMs": 10328.6,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " my",
+      "startMs": 10522.5,
+      "endMs": 10716.4,
+      "timestampMs": 10619.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " data",
+      "startMs": 10716.4,
+      "endMs": 11104.2,
+      "timestampMs": 10910.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " safe?",
+      "startMs": 11104.2,
+      "endMs": 11685.9,
+      "timestampMs": 11395.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Yes,",
+      "startMs": 11775.9,
+      "endMs": 12506.4,
+      "timestampMs": 12141.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " it",
+      "startMs": 12506.4,
+      "endMs": 12798.6,
+      "timestampMs": 12652.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " can",
+      "startMs": 12798.6,
+      "endMs": 13236.9,
+      "timestampMs": 13017.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " help",
+      "startMs": 13236.9,
+      "endMs": 13821.3,
+      "timestampMs": 13529.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " prevent",
+      "startMs": 13821.3,
+      "endMs": 14844.0,
+      "timestampMs": 14332.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " cyber",
+      "startMs": 14844.0,
+      "endMs": 15574.5,
+      "timestampMs": 15209.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " attacks",
+      "startMs": 15574.5,
+      "endMs": 16597.2,
+      "timestampMs": 16085.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " How",
+      "startMs": 16687.2,
+      "endMs": 16820.5,
+      "timestampMs": 16753.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " many",
+      "startMs": 16820.5,
+      "endMs": 16998.1,
+      "timestampMs": 16909.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " flaws",
+      "startMs": 16998.1,
+      "endMs": 17220.1,
+      "timestampMs": 17109.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " were",
+      "startMs": 17220.1,
+      "endMs": 17397.7,
+      "timestampMs": 17308.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " found?",
+      "startMs": 17397.7,
+      "endMs": 17708.5,
+      "timestampMs": 17553.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " 140",
+      "startMs": 17798.5,
+      "endMs": 18123.4,
+      "timestampMs": 17961.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " new",
+      "startMs": 18123.4,
+      "endMs": 18448.4,
+      "timestampMs": 18285.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Chrome",
+      "startMs": 18448.4,
+      "endMs": 19098.4,
+      "timestampMs": 18773.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " flaws",
+      "startMs": 19098.4,
+      "endMs": 19640.0,
+      "timestampMs": 19369.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " were",
+      "startMs": 19640.0,
+      "endMs": 20073.3,
+      "timestampMs": 19856.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " found",
+      "startMs": 20073.3,
+      "endMs": 20615.0,
+      "timestampMs": 20344.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Should",
+      "startMs": 20705.0,
+      "endMs": 21132.3,
+      "timestampMs": 20918.7,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " I",
+      "startMs": 21132.3,
+      "endMs": 21274.7,
+      "timestampMs": 21203.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " update",
+      "startMs": 21274.7,
+      "endMs": 21702.0,
+      "timestampMs": 21488.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " my",
+      "startMs": 21702.0,
+      "endMs": 21844.5,
+      "timestampMs": 21773.2,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " browser?",
+      "startMs": 21844.5,
+      "endMs": 22485.5,
+      "timestampMs": 22165.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Yes,",
+      "startMs": 22575.5,
+      "endMs": 23016.2,
+      "timestampMs": 22795.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " updating",
+      "startMs": 23016.2,
+      "endMs": 23721.3,
+      "timestampMs": 23368.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " your",
+      "startMs": 23721.3,
+      "endMs": 24073.8,
+      "timestampMs": 23897.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " browser",
+      "startMs": 24073.8,
+      "endMs": 24690.8,
+      "timestampMs": 24382.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " is",
+      "startMs": 24690.8,
+      "endMs": 24867.1,
+      "timestampMs": 24778.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " a",
+      "startMs": 24867.1,
+      "endMs": 25043.4,
+      "timestampMs": 24955.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " good",
+      "startMs": 25043.4,
+      "endMs": 25396.0,
+      "timestampMs": 25219.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " idea",
+      "startMs": 25396.0,
+      "endMs": 25748.5,
+      "timestampMs": 25572.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    }
+  ],
+  "hook_kicker": "",
+  "hook_line_1": "",
+  "hook_line_2": "",
+  "bottom_pill": "",
+  "headline": "Google Gemini Titanium Found 140 Hidden Flaws in Chromium",
+  "source_label": "Google News India Tech",
+  "accent_hex": "#FCC934",
+  "thumbnail_headline": "Google Gemini",
+  "channel_handle": "@trendinshortsdaily",
+  "scenes": [
+    {
+      "scene_index": 0,
+      "speaker": "curious",
+      "narration": "\u0928\u092f\u093e Google Gemini Titanium \u092e\u0949\u0921\u0932 \u0928\u0947 140 Chrome \u0916\u093e\u092e\u093f\u092f\u093e\u0901 \u0922\u0942\u0902\u0922\u0947!",
+      "start_sec": 0.0,
+      "duration_sec": 3.982,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261217_google-gemini-titanium/media/scene_01.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "\u0928\u092f\u093e Google Gemini Titanium \u092e\u0949\u0921\u0932 \u0928\u0947 140 Chrome \u0916\u093e\u092e\u093f\u092f\u093e\u0901 \u0922\u0942\u0902\u0922\u0947!",
+      "credit": "",
+      "asset_rel": "run/scene_01.jpg"
+    },
+    {
+      "scene_index": 1,
+      "speaker": "explainer",
+      "narration": "Gemini Titanium \u090f\u0915 AI \u092e\u0949\u0921\u0932 \u0939\u0948 \u091c\u094b \u0938\u093e\u0907\u092c\u0930 \u0939\u092e\u0932\u094b\u0902 \u0915\u094b \u0930\u094b\u0915\u0928\u0947 \u092e\u0947\u0902 \u092e\u0926\u0926 \u0915\u0930\u0924\u093e \u0939\u0948",
+      "start_sec": 3.982,
+      "duration_sec": 5.668,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261217_google-gemini-titanium/media/scene_02.jpg",
+      "motion_effect": "zoom_out",
+      "card_stat": "",
+      "card_label": "Gemini Titanium \u090f\u0915 AI \u092e\u0949\u0921\u0932 \u0939\u0948 \u091c\u094b \u0938\u093e\u0907\u092c\u0930 \u0939\u092e\u0932\u094b\u0902 \u0915\u094b \u0930\u094b\u0915\u0928\u0947 \u092e\u0947\u0902 \u092e\u0926\u0926 \u0915\u0930",
+      "credit": "",
+      "asset_rel": "run/scene_02.jpg"
+    },
+    {
+      "scene_index": 2,
+      "speaker": "curious",
+      "narration": "\u0915\u094d\u092f\u093e \u092f\u0939 \u092e\u0949\u0921\u0932 \u092e\u0947\u0930\u0947 \u0921\u0947\u091f\u093e \u0915\u094b \u0938\u0941\u0930\u0915\u094d\u0937\u093f\u0924 \u0930\u0916 \u0938\u0915\u0924\u093e \u0939\u0948?",
+      "start_sec": 9.65,
+      "duration_sec": 2.126,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261217_google-gemini-titanium/media/scene_03.jpg",
+      "motion_effect": "pan_left",
+      "card_stat": "",
+      "card_label": "\u0915\u094d\u092f\u093e \u092f\u0939 \u092e\u0949\u0921\u0932 \u092e\u0947\u0930\u0947 \u0921\u0947\u091f\u093e \u0915\u094b \u0938\u0941\u0930\u0915\u094d\u0937\u093f\u0924 \u0930\u0916 \u0938\u0915\u0924\u093e \u0939\u0948?",
+      "credit": "",
+      "asset_rel": "run/scene_03.jpg"
+    },
+    {
+      "scene_index": 3,
+      "speaker": "explainer",
+      "narration": "\u0939\u093e\u0901, Gemini Titanium \u092e\u0949\u0921\u0932 \u0938\u093e\u0907\u092c\u0930 \u0939\u092e\u0932\u094b\u0902 \u0915\u094b \u0930\u094b\u0915\u0928\u0947 \u092e\u0947\u0902 \u092e\u0926\u0926 \u0915\u0930 \u0938\u0915\u0924\u093e \u0939\u0948",
+      "start_sec": 11.776,
+      "duration_sec": 4.911,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261217_google-gemini-titanium/media/scene_04.jpg",
+      "motion_effect": "pan_right",
+      "card_stat": "",
+      "card_label": "\u0939\u093e\u0901, Gemini Titanium \u092e\u0949\u0921\u0932 \u0938\u093e\u0907\u092c\u0930 \u0939\u092e\u0932\u094b\u0902 \u0915\u094b \u0930\u094b\u0915\u0928\u0947 \u092e\u0947\u0902 \u092e\u0926\u0926 \u0915\u0930 \u0938\u0915\u0924\u093e \u0939",
+      "credit": "",
+      "asset_rel": "run/scene_04.jpg"
+    },
+    {
+      "scene_index": 4,
+      "speaker": "curious",
+      "narration": "\u0915\u093f\u0924\u0928\u0940 \u0916\u093e\u092e\u093f\u092f\u093e\u0901 \u092e\u093f\u0932\u0940 \u0939\u0948\u0902?",
+      "start_sec": 16.687,
+      "duration_sec": 1.111,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261217_google-gemini-titanium/media/scene_05.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "",
+      "card_label": "\u0915\u093f\u0924\u0928\u0940 \u0916\u093e\u092e\u093f\u092f\u093e\u0901 \u092e\u093f\u0932\u0940 \u0939\u0948\u0902?",
+      "credit": "",
+      "asset_rel": "run/scene_05.jpg"
+    },
+    {
+      "scene_index": 5,
+      "speaker": "explainer",
+      "narration": "140 \u0928\u090f Chrome \u0916\u093e\u092e\u093f\u092f\u093e\u0901 \u092e\u093f\u0932\u0940 \u0939\u0948\u0902",
+      "start_sec": 17.798,
+      "duration_sec": 2.906,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261217_google-gemini-titanium/media/scene_06.jpg",
+      "motion_effect": "zoom_out",
+      "card_stat": "",
+      "card_label": "140 \u0928\u090f Chrome \u0916\u093e\u092e\u093f\u092f\u093e\u0901 \u092e\u093f\u0932\u0940 \u0939\u0948\u0902",
+      "credit": "",
+      "asset_rel": "run/scene_06.jpg"
+    },
+    {
+      "scene_index": 6,
+      "speaker": "curious",
+      "narration": "\u0915\u094d\u092f\u093e \u092e\u0941\u091d\u0947 \u0905\u092a\u0928\u093e \u092c\u094d\u0930\u093e\u0909\u091c\u093c\u0930 \u0905\u092a\u0921\u0947\u091f \u0915\u0930\u0928\u093e \u091a\u093e\u0939\u093f\u090f?",
+      "start_sec": 20.705,
+      "duration_sec": 1.871,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261217_google-gemini-titanium/media/scene_07.jpg",
+      "motion_effect": "pan_left",
+      "card_stat": "",
+      "card_label": "\u0915\u094d\u092f\u093e \u092e\u0941\u091d\u0947 \u0905\u092a\u0928\u093e \u092c\u094d\u0930\u093e\u0909\u091c\u093c\u0930 \u0905\u092a\u0921\u0947\u091f \u0915\u0930\u0928\u093e \u091a\u093e\u0939\u093f\u090f?",
+      "credit": "",
+      "asset_rel": "run/scene_07.jpg"
+    },
+    {
+      "scene_index": 7,
+      "speaker": "explainer",
+      "narration": "\u0939\u093e\u0901, \u0905\u092a\u0928\u093e \u092c\u094d\u0930\u093e\u0909\u091c\u093c\u0930 \u0905\u092a\u0921\u0947\u091f \u0915\u0930\u0928\u093e \u090f\u0915 \u0905\u091a\u094d\u091b\u093e \u0935\u093f\u091a\u093e\u0930 \u0939\u0948",
+      "start_sec": 22.575,
+      "duration_sec": 3.473,
+      "asset_kind": "image",
+      "asset_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261217_google-gemini-titanium/media/scene_08.jpg",
+      "motion_effect": "pan_right",
+      "card_stat": "",
+      "card_label": "\u0939\u093e\u0901, \u0905\u092a\u0928\u093e \u092c\u094d\u0930\u093e\u0909\u091c\u093c\u0930 \u0905\u092a\u0921\u0947\u091f \u0915\u0930\u0928\u093e \u090f\u0915 \u0905\u091a\u094d\u091b\u093e \u0935\u093f\u091a\u093e\u0930 \u0939\u0948",
+      "credit": "",
+      "asset_rel": "run/scene_08.jpg"
+    }
+  ]
+}

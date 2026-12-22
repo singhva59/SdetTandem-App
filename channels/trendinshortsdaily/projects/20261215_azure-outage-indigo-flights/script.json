@@ -1,0 +1,140 @@
+{
+  "hook_kicker": "",
+  "hook_line_1": "",
+  "hook_line_2": "",
+  "bottom_pill": "",
+  "thumbnail_headline": "287 Flights Cancelled!",
+  "category_id": "27",
+  "youtube_title": "Ek Cloud Glitch Aur 287 IndiGo Flights Cancel! | Azure Outage Explained",
+  "youtube_description": "IndiGo flights kyu cancel hui aur Azure cloud outage kaise hua — ek faulty Microsoft Azure update ne IndiGo ka check-in aur boarding pass system band kar diya, jisse 287 flights cancel aur 51,000+ passengers affect hue.\n\nHack nahi—Microsoft ke server update crash ke baad airport counters midnight mein offline ho gaye aur airlines ko manual paper check-in chalana pada.\n\n👇 Kya airlines ke paas offline check-in backup hona mandatory hona chahiye?\n\n#IndiGo #MicrosoftAzure #TechNews",
+  "tags": [
+    "IndiGo flight cancelled",
+    "IndiGo flight cancel kyu hui",
+    "Microsoft Azure outage India",
+    "IndiGo server down reason",
+    "cloud outage flight delay",
+    "IndiGo check in system down",
+    "Azure outage explained Hindi",
+    "airline cloud dependency India"
+  ],
+  "pinned_comment": "Agar ek cloud update 287 flights rok sakta hai, toh kya har airport counter par offline backup system mandatory hona chahiye? 👇",
+  "archetype": {
+    "id": "signal_vs_noise",
+    "accent_hex": "#12B5CB"
+  },
+  "story": {
+    "cluster_id": "20261215_azure-outage-indigo-flights",
+    "category": "tech",
+    "headline": "Microsoft Azure global outage grounds 287 IndiGo flights across India",
+    "sources": [
+      "Ministry of Civil Aviation",
+      "The Indian Express",
+      "The Times of India"
+    ]
+  },
+  "scenes": [
+    {
+      "speaker": "curious",
+      "narration": "Wait! 287 IndiGo flights एक साथ cancel—क्या cyberattack हुआ?",
+      "tts_narration": "Wait! दो सौ सतासी IndiGo flights एक साथ cancel—क्या cyberattack हुआ?",
+      "caption_en": "Wait! 287 IndiGo flights cancelled—was it a cyberattack?",
+      "visual_mode": "local_image",
+      "local_asset": "az_01.jpg",
+      "visual_query": "Metro Tech editorial 2D illustration cool blue teal Indian airport departure board red alert Rohan skeptical",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "नहीं, hack नहीं—एक Microsoft Azure cloud update crash हुआ",
+      "caption_en": "No hack—a Microsoft Azure cloud update crashed",
+      "visual_mode": "local_image",
+      "local_asset": "az_02.jpg",
+      "visual_query": "Metro Tech 2D editorial illustration Aanya teal blazer pointing at crashed cloud update server diagram",
+      "motion_effect": "zoom_out"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "और पूरा check-in system बैठ गया!",
+      "caption_en": "and brought down the entire check-in system!",
+      "visual_mode": "local_image",
+      "local_asset": "az_03.jpg",
+      "visual_query": "Metro Tech 2D editorial illustration airport kiosk terminals flashing offline red error icons cool blue teal",
+      "motion_effect": "pan_right"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "IndiGo का booking और boarding pass software इसी cloud पर चलता है—",
+      "caption_en": "IndiGo's booking and boarding pass software runs on this cloud—",
+      "visual_mode": "local_image",
+      "local_asset": "az_04.jpg",
+      "visual_query": "Metro Tech 2D editorial cutaway diagram linking phone ticket app and airport desk to glowing blue cloud servers",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "रात बारह बजे counters offline हो गए,",
+      "caption_en": "so at midnight every counter went offline,",
+      "visual_mode": "local_image",
+      "local_asset": "az_05.jpg",
+      "visual_query": "Metro Tech 2D editorial midnight airport check-in hall dark blue moody lighting broken network line",
+      "motion_effect": "pan_left"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "और 51 हज़ार से ज़्यादा passengers अटक गए!",
+      "tts_narration": "और इक्यावन हज़ार से ज़्यादा passengers अटक गए!",
+      "caption_en": "leaving over 51,000 passengers stranded!",
+      "visual_mode": "local_image",
+      "local_asset": "az_06.jpg",
+      "visual_query": "Metro Tech 2D editorial wide terminal queue travelers holding glowing phones cool teal lighting",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "curious",
+      "narration": "मतलब बिना cloud के plane उड़ ही नहीं सकता?",
+      "caption_en": "Wait—a plane can't even fly without the cloud?",
+      "visual_mode": "local_image",
+      "local_asset": "az_07.jpg",
+      "visual_query": "Metro Tech 2D illustration Rohan olive bomber jacket pointing skeptically at parked commercial jet",
+      "motion_effect": "zoom_out"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "Plane उड़ सकता है—पर बिना passenger list",
+      "caption_en": "Planes can fly—but without the passenger list",
+      "visual_mode": "local_image",
+      "local_asset": "az_08.jpg",
+      "visual_query": "Metro Tech 2D editorial illustration Aanya holding holographic tablet showing empty passenger manifest grid",
+      "motion_effect": "pan_right"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "और baggage weight data के safety clearance नहीं मिलती!",
+      "caption_en": "and baggage weight data, there's no safety clearance!",
+      "visual_mode": "local_image",
+      "local_asset": "az_09.jpg",
+      "visual_query": "Metro Tech 2D editorial cutaway aircraft cargo hold weight balance scale and blocked green takeoff signal",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "इसीलिए airport पर manual paper check-in चला—",
+      "caption_en": "So airports switched to manual paper check-in—",
+      "visual_mode": "local_image",
+      "local_asset": "az_10.jpg",
+      "visual_query": "Metro Tech 2D editorial close-up handwritten paper boarding slip stamped on airport counter desk",
+      "motion_effect": "pan_left"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "एक cloud glitch आपकी flight रोक सकता है!",
+      "caption_en": "one cloud glitch can ground your entire flight!",
+      "visual_mode": "local_image",
+      "local_asset": "az_11.jpg",
+      "visual_query": "Metro Tech 2D editorial split illustration glowing broken cloud icon above commercial airplane with multi-cloud shield",
+      "motion_effect": "zoom_out"
+    }
+  ],
+  "channel_id": "trendinshortsdaily",
+  "channel_handle": "@trendinshortsdaily"
+}

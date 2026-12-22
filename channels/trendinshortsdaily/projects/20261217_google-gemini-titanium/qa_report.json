@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "metrics": {
+    "channel_id": "trendinshortsdaily",
+    "project_id": "20261217_google-gemini-titanium",
+    "title_length": 33,
+    "category_id": "27",
+    "total_duration_sec": 26.049,
+    "caption_word_count": 50,
+    "scene_count": 8,
+    "thumbnail_size": [
+      1080,
+      1920
+    ],
+    "qa_frame_count": 6
+  }
+}

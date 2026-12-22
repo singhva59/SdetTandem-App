@@ -1,0 +1,120 @@
+{
+  "hook_kicker": "",
+  "hook_line_1": "",
+  "hook_line_2": "",
+  "bottom_pill": "",
+  "thumbnail_headline": "KASHMIR SNOW RESCUE",
+  "category_id": "27",
+  "youtube_title": "Sonamarg Snowstorm Rescue: Why Vehicles Need Snow Chains in Kashmir",
+  "youtube_description": "Heavy snowfall near Sonamarg left tourists stranded as vehicles without snow chains slipped at minus 8.3 degrees Celsius. Kulan locals opened their homes, offering warm shelter, meals, and traditional kangris.\n\nWould you carry snow chains before driving into high-altitude snowstorms?\n\n#Sonamarg #Kashmir #SnowChains",
+  "tags": [
+    "Sonamarg",
+    "Kashmir snowfall",
+    "Kulan",
+    "snow chains",
+    "Kashmir tourists",
+    "winter driving safety"
+  ],
+  "pinned_comment": "If you were traveling in freezing sub-zero weather, would you prepare snow chains for your vehicle in advance?",
+  "archetype": {
+    "id": "myth_vs_mechanism",
+    "accent_hex": "#FA903E"
+  },
+  "story": {
+    "cluster_id": "20261219_sonamarg-snowfall-rescue-chains",
+    "slug": "sonamarg-snowfall-rescue-chains",
+    "is_mock": false,
+    "language_mode": "hinglish",
+    "category": "india",
+    "headline": "Locals open doors to stranded tourists near Sonamarg",
+    "canonical_url": "https://www.newindianexpress.com/india/2026/Dec/18/locals-open-doors-to-stranded-tourists-near-sonamarg",
+    "source_summary": "",
+    "sources": [
+      "Google Trends IN"
+    ],
+    "keywords": [
+      "Sonamarg",
+      "Kashmir snowfall",
+      "Kulan",
+      "snow chains",
+      "Kashmir tourists"
+    ],
+    "source_evidence": "Locals open doors to stranded tourists near Sonamarg Subscribe E-PAPER INDIA WORLD STATES CITIES OPINION EXPLAINER BUSINESS SPORTS GOOD NEWS ENTERTAINMENT VIDEOS LIVE BLOG INDIA WORLD STATES CITIES OPINION EXPLAINER BUSINESS SPORTS GOOD NEWS ENTERTAINMENT VIDEOS LIVE BLOG India Locals open doors to stranded tourists near Sonamarg Sonamarg and its adjoining areas witnessed moderate to heavy snowfall on Wednesday afternoon, attracting tourists eager to experience the winter wonderland. As vehicular movement became increasingly difficult, several tourists, including women, children and elderly persons, were stranded in Kulan, around 10 kilometres from Sonamarg. Fayaz Wani Updated on : 18 Dec 2026, 2:19 am 1 min read Copied SRINAGAR: In a warm display of Kashmiriyat, local residents opened their homes and hearts to tourists stranded near Sonamarg in central Kashmir, offering shelter, food and warmth as heavy snowfall brought freezing conditions to the destination. Sonamarg and its adjoining areas witnessed moderate to heavy snowfall on Wednesday afternoon, attracting tourists eager to experience the winter wonderland. However, the accumulating snow soon made roads slippery, leaving vehicles without snow chains struggling to negotiate the snow-covered stretches. As vehicular movement became increasingly difficult, several tourists, including women, children and elderly persons, were stranded in Kulan, around 10 kilometres from Sonamarg. Responding with compassion, local residents stepped forward, inviting the visitors into their homes and ensuring they had a safe place to spend the night. “The locals opened their homes for the stranded tourists. They provided them shelter, food and warmth amid the intense cold,” Chief Executive Officer (CEO) Sonamarg Development Authority, Bilal Mukhtar Dar, said. With temperatures plunging to minus 8.3 degrees Celsius, the guests received meals, warm water, heating gadgets, blankets and traditional kangris to brave the freezing night. As road conditions improved the following morning, the tourists resumed their journeys, carrying memories of a display of kindness. The visitors recalled a reassuring incident. “We were stuck due to heavy snowfall. The road was slippery and our vehicle could not move ahead. A local resident approached us and told us not to worry and invited us into their home,” a group of tourists said. Follow The New Indian Express channel on WhatsApp Download the TNIE app to stay with us and follow the latest Sonamarg stranded tourists Related Stories Bengal CEO office gutted after a major fire broke out at SCI building in Kolkata, one dead Subhendu Maiti 17 Dec 2026 BJP deploys ‘pravasi netas’ for ground feedback ahead of Amit Shah&#x27;s visit Namita Bajpai 04 Dec 2026 Tourist Police Cells to be set up at 29 destinations in Odisha Asish Mehta 28 Nov 2026 How to Get Thicker Hair: Density, Volume and Thickening Routines Online Marketing Initiative 25 Nov 2026 Copyright - newindianexpress.com 2026. All rights reserved. Powered by Quintype"
+  },
+  "scenes": [
+    {
+      "speaker": "curious",
+      "narration": "Sonamarg snowfall में normal car tyres slip क्यों होते हैं?",
+      "caption_en": "Why do normal car tyres slip during Sonamarg snowfall?",
+      "visual_mode": "local_image",
+      "local_asset": "scene_01.jpg",
+      "visual_query": "Warm sunlit 2D Ghibli style, Kabir in casual mustard hoodie inspecting a car tyre on a snowy road near Sonamarg, warm amber and emerald palette",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "क्योंकि sub-zero conditions में बिना snow chains tyres grip नहीं बनाते।",
+      "caption_en": "Because in sub-zero conditions, tyres without snow chains cannot grip the snow.",
+      "visual_mode": "local_image",
+      "local_asset": "scene_02.jpg",
+      "visual_query": "Warm sunlit 2D Ghibli style, Meera in casual sage overshirt pointing at a vehicle tyre fitted with metal snow chains, amber and emerald palette",
+      "motion_effect": "pan_right"
+    },
+    {
+      "speaker": "curious",
+      "narration": "तो minus 8.3 degrees में stranded tourists का क्या हुआ?",
+      "caption_en": "So what happened to stranded tourists at minus 8.3 degrees?",
+      "visual_mode": "local_image",
+      "local_asset": "scene_03.jpg",
+      "visual_query": "Warm sunlit 2D Ghibli style, Kabir in casual mustard hoodie looking at stranded cars on a snow-covered mountain road in Kulan, amber and emerald palette",
+      "motion_effect": "zoom_out"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "Kulan locals ने stranded tourists को warmth और shelter दी।",
+      "caption_en": "Kulan locals offered warmth and shelter to the stranded tourists.",
+      "visual_mode": "local_image",
+      "local_asset": "scene_04.jpg",
+      "visual_query": "Warm sunlit 2D Ghibli style, Meera in casual sage overshirt standing near a welcoming Kashmiri home with open wooden doors, amber lighting",
+      "motion_effect": "pan_left"
+    },
+    {
+      "speaker": "curious",
+      "narration": "freezing night में shelter के अलावा tourists को क्या मिला?",
+      "caption_en": "What else did tourists receive besides shelter during the freezing night?",
+      "visual_mode": "local_image",
+      "local_asset": "scene_05.jpg",
+      "visual_query": "Warm sunlit 2D Ghibli style, Kabir in casual mustard hoodie sitting near a warm indoor hearth inside a cozy wooden house, warm amber palette",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "उन्हें hot meals, blankets, warm water और kangris मिले।",
+      "caption_en": "They received hot meals, blankets, warm water, and traditional kangris.",
+      "visual_mode": "local_image",
+      "local_asset": "scene_06.jpg",
+      "visual_query": "Warm sunlit 2D Ghibli style, close-up of a traditional Kashmiri fire-pot kangri with woven wicker held gently, glowing amber warmth",
+      "motion_effect": "pan_right"
+    },
+    {
+      "speaker": "curious",
+      "narration": "तो snow travel में vehicle safety का main rule क्या है?",
+      "caption_en": "So what is the main rule for vehicle safety during snow travel?",
+      "visual_mode": "local_image",
+      "local_asset": "scene_07.jpg",
+      "visual_query": "Warm sunlit 2D Ghibli style, Kabir in casual mustard hoodie looking thoughtful beside a car parked on snowy ground, amber and emerald palette",
+      "motion_effect": "zoom_out"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "Snowy roads पर tyres में snow chains always attach करें!",
+      "caption_en": "Always attach snow chains to your tyres on snowy roads!",
+      "visual_mode": "local_image",
+      "local_asset": "scene_08.jpg",
+      "visual_query": "Warm sunlit 2D Ghibli style, Meera in casual sage overshirt gesturing towards a vehicle equipped with heavy snow chains driving safely on snow, amber and emerald aesthetic",
+      "motion_effect": "zoom_in"
+    }
+  ],
+  "channel_id": "trendinshortsloop",
+  "channel_handle": "@trendinshortsloop"
+}

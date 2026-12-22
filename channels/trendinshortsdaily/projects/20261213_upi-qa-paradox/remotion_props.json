@@ -1,0 +1,851 @@
+{
+  "total_duration_sec": 31.208,
+  "audio_rel": "run/master_audio.m4a",
+  "captions": [
+    {
+      "text": "Wait",
+      "startMs": 0.0,
+      "endMs": 529.6,
+      "timestampMs": 264.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " a",
+      "startMs": 529.6,
+      "endMs": 794.4,
+      "timestampMs": 662.0,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " sec!",
+      "startMs": 794.4,
+      "endMs": 1456.5,
+      "timestampMs": 1125.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " UPI",
+      "startMs": 1456.5,
+      "endMs": 1853.7,
+      "timestampMs": 1655.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " is",
+      "startMs": 1853.7,
+      "endMs": 2118.5,
+      "timestampMs": 1986.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " FREE,",
+      "startMs": 2118.5,
+      "endMs": 2912.9,
+      "timestampMs": 2515.7,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " so",
+      "startMs": 2912.9,
+      "endMs": 3113.8,
+      "timestampMs": 3013.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " how",
+      "startMs": 3113.8,
+      "endMs": 3415.2,
+      "timestampMs": 3264.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " did",
+      "startMs": 3415.2,
+      "endMs": 3716.5,
+      "timestampMs": 3565.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " it",
+      "startMs": 3716.5,
+      "endMs": 3917.4,
+      "timestampMs": 3816.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " beat",
+      "startMs": 3917.4,
+      "endMs": 4319.2,
+      "timestampMs": 4118.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " the",
+      "startMs": 4319.2,
+      "endMs": 4620.5,
+      "timestampMs": 4469.9,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " whole",
+      "startMs": 4620.5,
+      "endMs": 5122.8,
+      "timestampMs": 4871.6,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " world?",
+      "startMs": 5122.8,
+      "endMs": 5825.9,
+      "timestampMs": 5474.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Because",
+      "startMs": 5860.9,
+      "endMs": 6474.1,
+      "timestampMs": 6167.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " UPI",
+      "startMs": 6474.1,
+      "endMs": 6736.9,
+      "timestampMs": 6605.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " cleared",
+      "startMs": 6736.9,
+      "endMs": 7350.1,
+      "timestampMs": 7043.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " over",
+      "startMs": 7350.1,
+      "endMs": 7700.5,
+      "timestampMs": 7525.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " 16",
+      "startMs": 7700.5,
+      "endMs": 7875.7,
+      "timestampMs": 7788.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " BILLION",
+      "startMs": 7875.7,
+      "endMs": 8489.0,
+      "timestampMs": 8182.4,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " transactions",
+      "startMs": 8489.0,
+      "endMs": 9593.9,
+      "timestampMs": 9041.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " in",
+      "startMs": 9593.9,
+      "endMs": 9778.1,
+      "timestampMs": 9686.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " one",
+      "startMs": 9778.1,
+      "endMs": 10054.4,
+      "timestampMs": 9916.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " month,",
+      "startMs": 10054.4,
+      "endMs": 10698.9,
+      "timestampMs": 10376.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " that's",
+      "startMs": 10698.9,
+      "endMs": 11039.1,
+      "timestampMs": 10869.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " 6,000+",
+      "startMs": 11039.1,
+      "endMs": 11311.2,
+      "timestampMs": 11175.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " payments",
+      "startMs": 11311.2,
+      "endMs": 11855.4,
+      "timestampMs": 11583.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " every",
+      "startMs": 11855.4,
+      "endMs": 12195.5,
+      "timestampMs": 12025.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " single",
+      "startMs": 12195.5,
+      "endMs": 12603.6,
+      "timestampMs": 12399.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " second!",
+      "startMs": 12603.6,
+      "endMs": 13147.8,
+      "timestampMs": 12875.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " 6,000",
+      "startMs": 13182.8,
+      "endMs": 13591.5,
+      "timestampMs": 13387.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " a",
+      "startMs": 13591.5,
+      "endMs": 13795.9,
+      "timestampMs": 13693.7,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " second?!",
+      "startMs": 13795.9,
+      "endMs": 14613.2,
+      "timestampMs": 14204.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Are",
+      "startMs": 14613.2,
+      "endMs": 14973.5,
+      "timestampMs": 14793.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " those",
+      "startMs": 14973.5,
+      "endMs": 15574.0,
+      "timestampMs": 15273.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " all",
+      "startMs": 15574.0,
+      "endMs": 15934.2,
+      "timestampMs": 15754.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " just",
+      "startMs": 15934.2,
+      "endMs": 16414.6,
+      "timestampMs": 16174.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " big",
+      "startMs": 16414.6,
+      "endMs": 16774.9,
+      "timestampMs": 16594.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " city",
+      "startMs": 16774.9,
+      "endMs": 17255.3,
+      "timestampMs": 17015.1,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " malls?",
+      "startMs": 17255.3,
+      "endMs": 18095.9,
+      "timestampMs": 17675.6,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " Not",
+      "startMs": 18130.9,
+      "endMs": 18420.5,
+      "timestampMs": 18275.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " at",
+      "startMs": 18420.5,
+      "endMs": 18613.5,
+      "timestampMs": 18517.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " all!",
+      "startMs": 18613.5,
+      "endMs": 19096.1,
+      "timestampMs": 18854.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Over",
+      "startMs": 19096.1,
+      "endMs": 19482.2,
+      "timestampMs": 19289.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " HALF",
+      "startMs": 19482.2,
+      "endMs": 19868.3,
+      "timestampMs": 19675.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " come",
+      "startMs": 19868.3,
+      "endMs": 20227.7,
+      "timestampMs": 20048.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " from",
+      "startMs": 20227.7,
+      "endMs": 20587.2,
+      "timestampMs": 20407.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " chai",
+      "startMs": 20587.2,
+      "endMs": 20946.6,
+      "timestampMs": 20766.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " &",
+      "startMs": 20946.6,
+      "endMs": 21126.4,
+      "timestampMs": 21036.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " street",
+      "startMs": 21126.4,
+      "endMs": 21665.6,
+      "timestampMs": 21396.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " vendors,",
+      "startMs": 21665.6,
+      "endMs": 22474.3,
+      "timestampMs": 22069.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " and",
+      "startMs": 22474.3,
+      "endMs": 22677.0,
+      "timestampMs": 22575.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " UPI",
+      "startMs": 22677.0,
+      "endMs": 22879.7,
+      "timestampMs": 22778.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Lite",
+      "startMs": 22879.7,
+      "endMs": 23150.0,
+      "timestampMs": 23014.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " makes",
+      "startMs": 23150.0,
+      "endMs": 23487.8,
+      "timestampMs": 23318.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " them",
+      "startMs": 23487.8,
+      "endMs": 23758.1,
+      "timestampMs": 23622.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " lightning",
+      "startMs": 23758.1,
+      "endMs": 24366.1,
+      "timestampMs": 24062.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " fast",
+      "startMs": 24366.1,
+      "endMs": 24636.4,
+      "timestampMs": 24501.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " even",
+      "startMs": 24636.4,
+      "endMs": 24906.6,
+      "timestampMs": 24771.5,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " offline!",
+      "startMs": 24906.6,
+      "endMs": 25514.7,
+      "timestampMs": 25210.7,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Now",
+      "startMs": 25514.7,
+      "endMs": 25755.5,
+      "timestampMs": 25635.1,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " 7",
+      "startMs": 25755.5,
+      "endMs": 25916.0,
+      "timestampMs": 25835.8,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " nations,",
+      "startMs": 25916.0,
+      "endMs": 26638.3,
+      "timestampMs": 26277.2,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " France,",
+      "startMs": 26638.3,
+      "endMs": 27280.4,
+      "timestampMs": 26959.3,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Singapore",
+      "startMs": 27280.4,
+      "endMs": 28002.7,
+      "timestampMs": 27641.6,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " &",
+      "startMs": 28002.7,
+      "endMs": 28163.3,
+      "timestampMs": 28083.0,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " UAE,",
+      "startMs": 28163.3,
+      "endMs": 28564.6,
+      "timestampMs": 28363.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " run",
+      "startMs": 28564.6,
+      "endMs": 28805.3,
+      "timestampMs": 28684.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " UPI!",
+      "startMs": 28805.3,
+      "endMs": 29206.6,
+      "timestampMs": 29005.9,
+      "confidence": 1.0,
+      "speaker": "explainer",
+      "speakerColor": "#12B5CB"
+    },
+    {
+      "text": " Wait,",
+      "startMs": 29241.6,
+      "endMs": 29741.5,
+      "timestampMs": 29491.5,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " so",
+      "startMs": 29741.5,
+      "endMs": 29908.1,
+      "timestampMs": 29824.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " is",
+      "startMs": 29908.1,
+      "endMs": 30074.7,
+      "timestampMs": 29991.4,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " cash",
+      "startMs": 30074.7,
+      "endMs": 30407.9,
+      "timestampMs": 30241.3,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    },
+    {
+      "text": " done?",
+      "startMs": 30407.9,
+      "endMs": 30907.7,
+      "timestampMs": 30657.8,
+      "confidence": 1.0,
+      "speaker": "curious",
+      "speakerColor": "#FFD400"
+    }
+  ],
+  "hook_kicker": "INDIA TECH",
+  "hook_line_1": "",
+  "hook_line_2": "",
+  "bottom_pill": "",
+  "headline": "India's UPI crosses 16 billion monthly transactions",
+  "source_label": "NPCI / PIB India",
+  "accent_hex": "#12B5CB",
+  "thumbnail_headline": "UPI Is Free, Yet Beats the World?",
+  "channel_handle": "@trendinshortsdaily",
+  "scenes": [
+    {
+      "scene_index": 0,
+      "speaker": "curious",
+      "narration": "\u0905\u0930\u0947 \u090f\u0915 second! UPI \u0939\u0930 payment FREE \u092e\u0947\u0902 \u0926\u0947\u0924\u093e \u0939\u0948\u2014",
+      "start_sec": 0.0,
+      "duration_sec": 2.913,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_upi-qa-paradox/media/qa_01.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "INDIA TECH",
+      "card_label": "\u0905\u0930\u0947 \u090f\u0915 second! UPI \u0939\u0930 payment FREE \u092e\u0947\u0902 \u0926\u0947\u0924\u093e \u0939\u0948\u2014",
+      "credit": "",
+      "asset_rel": "run/qa_01.jpg"
+    },
+    {
+      "scene_index": 1,
+      "speaker": "curious",
+      "narration": "\u092b\u093f\u0930 \u092d\u0940 \u0926\u0941\u0928\u093f\u092f\u093e \u0915\u093e number one system \u0915\u0948\u0938\u0947 \u092c\u0928 \u0917\u092f\u093e?",
+      "start_sec": 2.913,
+      "duration_sec": 2.948,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_upi-qa-paradox/media/qa_05.jpg",
+      "motion_effect": "zoom_out",
+      "card_stat": "INDIA TECH",
+      "card_label": "\u092b\u093f\u0930 \u092d\u0940 \u0926\u0941\u0928\u093f\u092f\u093e \u0915\u093e number one system \u0915\u0948\u0938\u0947 \u092c\u0928 \u0917\u092f\u093e?",
+      "credit": "",
+      "asset_rel": "run/qa_05.jpg"
+    },
+    {
+      "scene_index": 2,
+      "speaker": "explainer",
+      "narration": "\u0915\u094d\u092f\u094b\u0902\u0915\u093f \u0938\u093f\u0930\u094d\u092b \u090f\u0915 \u092e\u0939\u0940\u0928\u0947 \u092e\u0947\u0902 UPI \u0928\u0947 16 billion",
+      "start_sec": 5.861,
+      "duration_sec": 2.628,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_upi-qa-paradox/media/qa_02.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "INDIA TECH",
+      "card_label": "\u0915\u094d\u092f\u094b\u0902\u0915\u093f \u0938\u093f\u0930\u094d\u092b \u090f\u0915 \u092e\u0939\u0940\u0928\u0947 \u092e\u0947\u0902 UPI \u0928\u0947 16 billion",
+      "credit": "",
+      "asset_rel": "run/qa_02.jpg"
+    },
+    {
+      "scene_index": 3,
+      "speaker": "explainer",
+      "narration": "\u0938\u0947 \u091c\u093c\u094d\u092f\u093e\u0926\u093e transactions clear \u0915\u0930 \u0926\u093f\u090f\u2014",
+      "start_sec": 8.489,
+      "duration_sec": 2.21,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_upi-qa-paradox/media/qa_06.jpg",
+      "motion_effect": "pan_right",
+      "card_stat": "INDIA TECH",
+      "card_label": "\u0938\u0947 \u091c\u093c\u094d\u092f\u093e\u0926\u093e transactions clear \u0915\u0930 \u0926\u093f\u090f\u2014",
+      "credit": "",
+      "asset_rel": "run/qa_06.jpg"
+    },
+    {
+      "scene_index": 4,
+      "speaker": "explainer",
+      "narration": "\u092e\u0924\u0932\u092c \u0939\u0930 second 6,000 \u0938\u0947 \u091c\u093c\u094d\u092f\u093e\u0926\u093e payments!",
+      "start_sec": 10.699,
+      "duration_sec": 2.484,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_upi-qa-paradox/media/cartoon_05.jpg",
+      "motion_effect": "pan_left",
+      "card_stat": "INDIA TECH",
+      "card_label": "\u092e\u0924\u0932\u092c \u0939\u0930 second 6,000 \u0938\u0947 \u091c\u093c\u094d\u092f\u093e\u0926\u093e payments!",
+      "credit": "",
+      "asset_rel": "run/cartoon_05.jpg"
+    },
+    {
+      "scene_index": 5,
+      "speaker": "curious",
+      "narration": "\u0915\u094d\u092f\u093e, 6,000 \u0939\u0930 second?!",
+      "start_sec": 13.183,
+      "duration_sec": 1.43,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_upi-qa-paradox/media/qa_03.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "INDIA TECH",
+      "card_label": "\u0915\u094d\u092f\u093e, 6,000 \u0939\u0930 second?!",
+      "credit": "",
+      "asset_rel": "run/qa_03.jpg"
+    },
+    {
+      "scene_index": 6,
+      "speaker": "curious",
+      "narration": "\u0907\u0924\u0928\u0947 \u0938\u093e\u0930\u0947 payments \u0938\u093f\u0930\u094d\u092b big city malls \u0938\u0947 \u0906\u0924\u0947 \u0939\u0948\u0902 \u0915\u094d\u092f\u093e?",
+      "start_sec": 14.613,
+      "duration_sec": 3.518,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_upi-qa-paradox/media/qa_07.jpg",
+      "motion_effect": "pan_right",
+      "card_stat": "INDIA TECH",
+      "card_label": "\u0907\u0924\u0928\u0947 \u0938\u093e\u0930\u0947 payments \u0938\u093f\u0930\u094d\u092b big city malls \u0938\u0947 \u0906\u0924\u0947 \u0939\u0948\u0902 \u0915\u094d\u092f\u093e?",
+      "credit": "",
+      "asset_rel": "run/qa_07.jpg"
+    },
+    {
+      "scene_index": 7,
+      "speaker": "explainer",
+      "narration": "\u0905\u0930\u0947 \u092c\u093f\u0932\u094d\u0915\u0941\u0932 \u0928\u0939\u0940\u0902! \u0906\u0927\u0947 \u0938\u0947 \u091c\u093c\u094d\u092f\u093e\u0926\u093e",
+      "start_sec": 18.131,
+      "duration_sec": 1.737,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_upi-qa-paradox/media/qa_04.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "INDIA TECH",
+      "card_label": "\u0905\u0930\u0947 \u092c\u093f\u0932\u094d\u0915\u0941\u0932 \u0928\u0939\u0940\u0902! \u0906\u0927\u0947 \u0938\u0947 \u091c\u093c\u094d\u092f\u093e\u0926\u093e",
+      "credit": "",
+      "asset_rel": "run/qa_04.jpg"
+    },
+    {
+      "scene_index": 8,
+      "speaker": "explainer",
+      "narration": "payments \u091b\u094b\u091f\u0947 chai \u0914\u0930 street vendors \u0938\u0947 \u0906\u0924\u0947 \u0939\u0948\u0902\u2014",
+      "start_sec": 19.868,
+      "duration_sec": 2.606,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_upi-qa-paradox/media/qa_08.jpg",
+      "motion_effect": "pan_left",
+      "card_stat": "INDIA TECH",
+      "card_label": "payments \u091b\u094b\u091f\u0947 chai \u0914\u0930 street vendors \u0938\u0947 \u0906\u0924\u0947 \u0939\u0948\u0902\u2014",
+      "credit": "",
+      "asset_rel": "run/qa_08.jpg"
+    },
+    {
+      "scene_index": 9,
+      "speaker": "explainer",
+      "narration": "\u0914\u0930 UPI Lite \u0928\u0947 \u0924\u094b offline \u092d\u0940 \u0907\u0928\u094d\u0939\u0947\u0902 super fast \u092c\u0928\u093e \u0926\u093f\u092f\u093e!",
+      "start_sec": 22.474,
+      "duration_sec": 3.04,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_upi-qa-paradox/media/qa_09.jpg",
+      "motion_effect": "zoom_out",
+      "card_stat": "INDIA TECH",
+      "card_label": "\u0914\u0930 UPI Lite \u0928\u0947 \u0924\u094b offline \u092d\u0940 \u0907\u0928\u094d\u0939\u0947\u0902 super fast \u092c\u0928\u093e \u0926\u093f\u092f\u093e!",
+      "credit": "",
+      "asset_rel": "run/qa_09.jpg"
+    },
+    {
+      "scene_index": 10,
+      "speaker": "explainer",
+      "narration": "\u0907\u0938\u0940\u0932\u093f\u090f \u0905\u092c France, Singapore \u0914\u0930 UAE \u0938\u092e\u0947\u0924 7 countries UPI \u091a\u0932\u093e \u0930\u0939\u0940 \u0939\u0948\u0902!",
+      "start_sec": 25.515,
+      "duration_sec": 3.727,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_upi-qa-paradox/media/cartoon_04.jpg",
+      "motion_effect": "zoom_in",
+      "card_stat": "INDIA TECH",
+      "card_label": "\u0907\u0938\u0940\u0932\u093f\u090f \u0905\u092c France, Singapore \u0914\u0930 UAE \u0938\u092e\u0947\u0924 7 countries UPI \u091a\u0932\u093e \u0930\u0939\u0940 ",
+      "credit": "",
+      "asset_rel": "run/cartoon_04.jpg"
+    },
+    {
+      "scene_index": 11,
+      "speaker": "curious",
+      "narration": "\u092e\u0924\u0932\u092c \u0905\u092c cash \u0916\u0924\u094d\u092e \u0939\u094b\u0928\u0947 \u0935\u093e\u0932\u093e \u0939\u0948 \u0915\u094d\u092f\u093e?",
+      "start_sec": 29.242,
+      "duration_sec": 1.966,
+      "asset_kind": "image",
+      "asset_path": "/Users/home/Documents/vimal-workspace/shorts-pipeline/channels/trendinshortsdaily/projects/20261213_upi-qa-paradox/media/qa_10.jpg",
+      "motion_effect": "zoom_out",
+      "card_stat": "INDIA TECH",
+      "card_label": "\u092e\u0924\u0932\u092c \u0905\u092c cash \u0916\u0924\u094d\u092e \u0939\u094b\u0928\u0947 \u0935\u093e\u0932\u093e \u0939\u0948 \u0915\u094d\u092f\u093e?",
+      "credit": "",
+      "asset_rel": "run/qa_10.jpg"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "channel_id": "trendinshortsdaily",
+  "video_file": "Google Gemini 140 Chrome.mp4",
+  "thumbnail_file": "thumbnail.jpg",
+  "youtube_title": "Google Gemini: 140 Chrome खामियाँ",
+  "youtube_description": "Google का Gemini Titanium मॉडल ने 140 नए Chrome खामियाँ ढूंढे! क्या आपका डेटा सुरक्षित है? #GoogleGemini #ChromeFlaws #CyberSecurity",
+  "tags": [
+    "Google Gemini",
+    "Chrome Flaws",
+    "Cyber Security",
+    "Artificial Intelligence",
+    "Machine Learning"
+  ],
+  "category_id": "27",
+  "default_language": "hi",
+  "contains_synthetic_media": true,
+  "privacy_status": "public",
+  "source_label": "Google News India Tech",
+  "format": "2-character-qa-signal_vs_noise",
+  "voices": [
+    "sarvam:bulbul:v4-flash:shubh_enhi_ads+sanchita_enhi_companion"
+  ],
+  "pinned_comment": "क्या Gemini Titanium से आपका डेटा सुरक्षित है? 🤔",
+  "story": {
+    "cluster_id": "20261217_google-gemini-titanium",
+    "slug": "google-gemini-titanium",
+    "is_mock": false,
+    "category": "tech",
+    "headline": "Google Gemini Titanium Found 140 Hidden Flaws in Chromium",
+    "canonical_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTDJuUzhncl94ME9tZm16NGloWVhjdXVLd0ZWZXgwWW1JRE1BRl9UZ2dtbjRyQkRJX0Jzd1ZTbEJyb25ScExobmFmdkVFUENONWZaSTEzMnhjWUdreGlvU19fSUNJQ3dMS2NCZzFmVV9ucDYtUlVBN3hPTmZjM0NWY2NNZHNqY2ZVWXJyU0tRM2M3aUdUWnl3?oc=5",
+    "sources": [
+      "Google News India Tech"
+    ],
+    "keywords": [
+      "Google Gemini",
+      "Chrome Flaws",
+      "Cyber Security",
+      "Artificial Intelligence",
+      "Machine Learning"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "hook_kicker": "",
+  "hook_line_1": "",
+  "hook_line_2": "",
+  "bottom_pill": "",
+  "thumbnail_headline": "ZERO API MOCK MODE",
+  "category_id": "27",
+  "youtube_title": "Zero API Mock Mode Smoke Test For Daily Shorts Pipeline",
+  "youtube_description": "Deterministic smoke test verification for: Why does a ceiling fan keep moving after switch-off?. Validates Remotion rendering and programmatic QA with zero cloud quota usage. #Tech #Automation",
+  "tags": [
+    "Zero API Test",
+    "Shorts Automation",
+    "Remotion",
+    "India Tech",
+    "Smoke Test"
+  ],
+  "pinned_comment": "Mock mode smoke test verification comment.",
+  "archetype": {
+    "id": "everyday_paradox_banter",
+    "accent_hex": "#12B5CB"
+  },
+  "story": {
+    "cluster_id": "20261217_mock-smoke-test",
+    "slug": "mock-smoke-test",
+    "is_mock": true,
+    "category": "tech",
+    "headline": "Why does a ceiling fan keep moving after switch-off?",
+    "canonical_url": "",
+    "sources": [
+      "Manual Input"
+    ],
+    "keywords": [
+      "Zero API Test",
+      "Shorts Automation",
+      "Remotion",
+      "India Tech",
+      "Smoke Test"
+    ]
+  },
+  "scenes": [
+    {
+      "speaker": "curious",
+      "narration": "क्या आप जानते हैं यह पाइपलाइन बिना एपीआई खर्च के टेस्ट होती है?",
+      "caption_en": "Can this pipeline test with zero API cost?",
+      "visual_mode": "local_image",
+      "local_asset": "scene_01.jpg",
+      "visual_query": "Metro Tech 2D editorial illustration server dashboard teal blue lighting",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "बिल्कुल। अक्सर ड्राई रन सिर्फ फाइनल अपलोड रोकता है, बाकी एपीआई चलते हैं।",
+      "caption_en": "Usually dry run only skips the final upload.",
+      "visual_mode": "local_image",
+      "local_asset": "scene_02.jpg",
+      "visual_query": "Tech engineer pointing at holographic chart dark slate background",
+      "motion_effect": "zoom_out"
+    },
+    {
+      "speaker": "curious",
+      "narration": "यानी क्लाउड मॉडल और इमेज एपीआई बार बार कोटा खर्च करते रहते हैं?",
+      "caption_en": "So cloud LLMs and image APIs keep burning quota?",
+      "visual_mode": "local_image",
+      "local_asset": "scene_03.jpg",
+      "visual_query": "Glowing quota meter warning gauge 2D vector art",
+      "motion_effect": "pan_right"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "जी हाँ। इसलिए अब मॉक मोड लोकल फिक्स्चर और प्लेसहोल्डर फ्रेम्स बनाता है।",
+      "caption_en": "Yes. Mock mode uses local fixtures and placeholder frames.",
+      "visual_mode": "local_image",
+      "local_asset": "scene_04.jpg",
+      "visual_query": "Split diagram showing local laptop rendering instead of cloud nodes",
+      "motion_effect": "pan_left"
+    },
+    {
+      "speaker": "curious",
+      "narration": "तो क्या रिमोशन वीडियो रेंडरिंग और कैप्शन अभी भी सच में टेस्ट होते हैं?",
+      "caption_en": "Do Remotion rendering and captions still run real?",
+      "visual_mode": "local_image",
+      "local_asset": "scene_05.jpg",
+      "visual_query": "Video timeline track with crisp synced subtitle blocks 2D style",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "हाँ। एफएफएमपेग और रिमोशन से पूरा नौ-सोलह वीडियो सच में रेंडर होता है।",
+      "caption_en": "Yes, FFmpeg and Remotion render the real 9:16 video.",
+      "visual_mode": "local_image",
+      "local_asset": "scene_06.jpg",
+      "visual_query": "Vertical smartphone frame rendering 9:16 tech animation",
+      "motion_effect": "zoom_out"
+    },
+    {
+      "speaker": "curious",
+      "narration": "और गलती से भी यह मॉक वीडियो यूट्यूब पर अपलोड नहीं हो सकता?",
+      "caption_en": "Can this mock video ever upload to YouTube by mistake?",
+      "visual_mode": "local_image",
+      "local_asset": "scene_07.jpg",
+      "visual_query": "Shield lock icon blocking upload arrow 2D illustration",
+      "motion_effect": "pan_right"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "कभी नहीं। मॉक मोड सिर्फ ड्राई रन पर चलता है और अपलोड ब्लॉक करता है।",
+      "caption_en": "Never. Safety guards block any non dry run upload.",
+      "visual_mode": "local_image",
+      "local_asset": "scene_08.jpg",
+      "visual_query": "Green checkmark verification badge dark navy tech aesthetic",
+      "motion_effect": "zoom_in"
+    }
+  ],
+  "channel_id": "trendinshortsloop",
+  "channel_handle": "@trendinshortsloop"
+}

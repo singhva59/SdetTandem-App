@@ -1,0 +1,84 @@
+{
+  "passed": false,
+  "score": 20,
+  "errors": [
+    "Content review score 20 is below the required 80.",
+    "The opening hook is not specific enough.",
+    "The script does not explain a concrete viewer consequence.",
+    "The dialogue does not build through a clear story progression.",
+    "The ending does not deliver a concrete takeaway or payoff.",
+    "The script contains generic or repetitive dialogue.",
+    "Claim 'Sentry will redefine the endgame arc.': The source evidence does not mention an endgame arc. The supporting quotation is missing or does not match the provided source text.",
+    "Claim 'Sentry's role will completely transform the Secret Wars dynamic.': The source text contains only a headline stating Sentry is more important than expected, with no details about completely transforming the Secret Wars dynamic. The supporting quotation is missing or does not match the provided source text."
+  ],
+  "feedback": "The script is extremely repetitive, asking and answering the exact same question across all four scenes without offering any narrative progression, specific evidence, or concrete payoffs. Furthermore, the source text consists almost entirely of website boilerplate and a single headline, leaving no substantive facts to build a script upon.",
+  "claim_checks": [
+    {
+      "claim": "After Avengers Doomsday, theories suggest Sentry could play a much bigger role in Secret Wars than fans expect.",
+      "supported": true,
+      "evidence_quote": "After Avengers: Doomsday, my biggest Secret Wars theory is that Sentry is going to be more important than you think",
+      "reason": "Supported directly by the article headline."
+    },
+    {
+      "claim": "Sentry will redefine the endgame arc.",
+      "supported": false,
+      "evidence_quote": "",
+      "reason": "The source evidence does not mention an endgame arc."
+    },
+    {
+      "claim": "Sentry's role will completely transform the Secret Wars dynamic.",
+      "supported": false,
+      "evidence_quote": "",
+      "reason": "The source text contains only a headline stating Sentry is more important than expected, with no details about completely transforming the Secret Wars dynamic."
+    }
+  ],
+  "rubric": {
+    "all_claims_identified": true,
+    "hook_specific": false,
+    "viewer_consequence": false,
+    "narrative_progression": false,
+    "concrete_payoff": false,
+    "generic_or_repetitive": true
+  },
+  "provider": "gemini",
+  "attempt": 1,
+  "status": "best_effort",
+  "script_sha256": "853134600bf3811149a322a649a17bff6b83e379c2e145e56148a7479b1fa164",
+  "accepted_fallback": true,
+  "reviewed_at": "2026-12-18T19:12:46.622358+00:00",
+  "attempts": [
+    {
+      "attempt": 1,
+      "passed": false,
+      "score": 20,
+      "errors": [
+        "Content review score 20 is below the required 80.",
+        "The opening hook is not specific enough.",
+        "The script does not explain a concrete viewer consequence.",
+        "The dialogue does not build through a clear story progression.",
+        "The ending does not deliver a concrete takeaway or payoff.",
+        "The script contains generic or repetitive dialogue.",
+        "Claim 'Sentry will redefine the endgame arc.': The source evidence does not mention an endgame arc. The supporting quotation is missing or does not match the provided source text.",
+        "Claim 'Sentry's role will completely transform the Secret Wars dynamic.': The source text contains only a headline stating Sentry is more important than expected, with no details about completely transforming the Secret Wars dynamic. The supporting quotation is missing or does not match the provided source text."
+      ],
+      "feedback": "The script is extremely repetitive, asking and answering the exact same question across all four scenes without offering any narrative progression, specific evidence, or concrete payoffs. Furthermore, the source text consists almost entirely of website boilerplate and a single headline, leaving no substantive facts to build a script upon.",
+      "script_sha256": "57f4278b2e00edbfb8e5a2b64073f1a4a5457816d1e8e23519da9870957e6f36"
+    },
+    {
+      "attempt": 2,
+      "passed": false,
+      "score": 15,
+      "errors": [
+        "Content review score 15 is below the required 80.",
+        "The opening hook is not specific enough.",
+        "The script does not explain a concrete viewer consequence.",
+        "The dialogue does not build through a clear story progression.",
+        "The ending does not deliver a concrete takeaway or payoff.",
+        "The script contains generic or repetitive dialogue.",
+        "Claim 'The GamesRadar theory details how the Secret Wars storyline will depend on Sentry or make Sentry the main focus after Doomsday.': The provided source evidence contains only site navigation/boilerplate text and the article title; no article body or specific details explaining Sentry's role are present. The supporting quotation is missing or does not match the provided source text."
+      ],
+      "feedback": "The script is extremely repetitive, taking a single headline and repeating it across four dialogue turns without providing any details, evidence, or explanation. It lacks narrative progression, viewer consequence, and a concrete payoff.",
+      "script_sha256": "7b9da76eb1a44c8253800425f3e635b6c2a69a3c5ce7ad4beb59657dd7baaada"
+    }
+  ]
+}

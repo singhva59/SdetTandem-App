@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "metrics": {
+    "channel_id": "trendinshortsloop",
+    "project_id": "20261221_kirti-azad-whip-row-explained",
+    "title_length": 53,
+    "category_id": "27",
+    "total_duration_sec": 29.877,
+    "caption_word_count": 74,
+    "scene_count": 8,
+    "thumbnail_size": [
+      1080,
+      1920
+    ],
+    "qa_frame_count": 6
+  }
+}

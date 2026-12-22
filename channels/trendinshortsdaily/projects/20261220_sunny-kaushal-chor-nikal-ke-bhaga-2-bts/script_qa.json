@@ -1,0 +1,85 @@
+{
+  "passed": false,
+  "score": 55,
+  "errors": [
+    "Content review score 55 is below the required 80.",
+    "The script does not explain a concrete viewer consequence.",
+    "The dialogue does not build through a clear story progression.",
+    "The ending does not deliver a concrete takeaway or payoff.",
+    "The script contains generic or repetitive dialogue.",
+    "Claim 'Strong suspense and sequels decide OTT viewing choices.': The source contains no data or statements regarding broad audience trends, strong suspense, or general OTT viewing choices. The supporting quotation is missing or does not match the provided source text."
+  ],
+  "feedback": "The script accurately reflects basic facts about the release of Chor Nikal Ke Bhaga 2 and Sunny Kaushal's post. However, the final turn makes unsupported generic generalizations about audience preferences for suspense thrillers that are not found in the source text. The Q&A structure feels repetitive and lacks a real viewer consequence or concrete payoff.",
+  "claim_checks": [
+    {
+      "claim": "Sunny Kaushal shared unseen BTS photos for Chor Nikal Ke Bhaga 2.",
+      "supported": true,
+      "evidence_quote": "Sunny Kaushal thanks fans for loving Chor Nikal Ke Bhaga 2, shares unseen BTS pictures",
+      "reason": "Exact match in source headline and body text."
+    },
+    {
+      "claim": "Sunny Kaushal returns as Ankit in Chor Nikal Ke Bhaga 2, premiering on Netflix.",
+      "supported": true,
+      "evidence_quote": "The actor, who returns as Ankit in the much-awaited sequel, has been receiving appreciation for his performance in the cruise heist thriller.",
+      "reason": "Confirmed directly by the source text."
+    },
+    {
+      "claim": "Chor Nikal Ke Bhaga 2 is a cruise heist thriller that premiered on Netflix.",
+      "supported": true,
+      "evidence_quote": "latest release, Chor Nikal Ke Bhaga 2, which recently premiered on Netflix.",
+      "reason": "Directly supported by the text."
+    },
+    {
+      "claim": "Strong suspense and sequels decide OTT viewing choices.",
+      "supported": false,
+      "evidence_quote": "",
+      "reason": "The source contains no data or statements regarding broad audience trends, strong suspense, or general OTT viewing choices."
+    }
+  ],
+  "rubric": {
+    "all_claims_identified": true,
+    "hook_specific": true,
+    "viewer_consequence": false,
+    "narrative_progression": false,
+    "concrete_payoff": false,
+    "generic_or_repetitive": true
+  },
+  "provider": "gemini",
+  "attempt": 2,
+  "status": "best_effort",
+  "script_sha256": "7ea9e62b3fb33a04510ea95846bd3cefa56c0296743ec5878804ce2abb35ee66",
+  "accepted_fallback": true,
+  "reviewed_at": "2026-12-19T18:41:53.516869+00:00",
+  "attempts": [
+    {
+      "attempt": 1,
+      "passed": false,
+      "score": 45,
+      "errors": [
+        "Content review score 45 is below the required 80.",
+        "The script does not explain a concrete viewer consequence.",
+        "The dialogue does not build through a clear story progression.",
+        "The ending does not deliver a concrete takeaway or payoff.",
+        "The script contains generic or repetitive dialogue.",
+        "Claim 'Chor Nikal Ke Bhaga 2 is a superhit on Netflix.': The source mentions the movie premiered on Netflix and is receiving appreciation, but does not state it is a 'superhit'. The supporting quotation is missing or does not match the provided source text."
+      ],
+      "feedback": "The script contains an unsupported exaggeration in the hook ('superhit') that is not present in the source text. Furthermore, the dialogue structure is highly repetitive, asking redundant questions about whether audiences liked the movie and repeating the same core point multiple times without providing narrative progression or a meaningful payoff for the viewer.",
+      "script_sha256": "83681d9968d9e603d65b6ea1ffd6012b917e284814639e232e532a91abee1396"
+    },
+    {
+      "attempt": 2,
+      "passed": false,
+      "score": 55,
+      "errors": [
+        "Content review score 55 is below the required 80.",
+        "The script does not explain a concrete viewer consequence.",
+        "The dialogue does not build through a clear story progression.",
+        "The ending does not deliver a concrete takeaway or payoff.",
+        "The script contains generic or repetitive dialogue.",
+        "Claim 'Strong suspense and sequels decide OTT viewing choices.': The source contains no data or statements regarding broad audience trends, strong suspense, or general OTT viewing choices. The supporting quotation is missing or does not match the provided source text."
+      ],
+      "feedback": "The script accurately reflects basic facts about the release of Chor Nikal Ke Bhaga 2 and Sunny Kaushal's post. However, the final turn makes unsupported generic generalizations about audience preferences for suspense thrillers that are not found in the source text. The Q&A structure feels repetitive and lacks a real viewer consequence or concrete payoff.",
+      "script_sha256": "054b7162888b34ed45a8e4806c8247016f73fa3a10b290d59a5bebb5862e3631"
+    }
+  ]
+}

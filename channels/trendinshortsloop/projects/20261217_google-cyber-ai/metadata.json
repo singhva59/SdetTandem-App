@@ -1,0 +1,43 @@
+{
+  "channel_id": "trendinshortsloop",
+  "video_file": "Google Cyber AI Launch.mp4",
+  "thumbnail_file": "thumbnail.jpg",
+  "youtube_title": "Google Cyber AI Launch",
+  "youtube_description": "Google ने अपना सबसे शक्तिशाली साइबर एआई मॉडल लॉन्च किया है। क्या यह हैकर्स के लिए खतरा? #cybersecurity #AI",
+  "tags": [
+    "Google",
+    "Cyber AI",
+    "Hacking",
+    "Security",
+    "Tech"
+  ],
+  "category_id": "27",
+  "default_language": "hi",
+  "contains_synthetic_media": true,
+  "privacy_status": "public",
+  "source_label": "Google News Tech & AI / Google News Business & Money",
+  "format": "2-character-qa-everyday_paradox_banter",
+  "voices": [
+    "sarvam:bulbul:v4-flash:shubh_enhi_ads+sanchita_enhi_companion"
+  ],
+  "pinned_comment": "क्या साइबर एआई हमारी सुरक्षा के लिए खतरा है?",
+  "story": {
+    "cluster_id": "20261217_google-cyber-ai",
+    "slug": "google-cyber-ai",
+    "is_mock": false,
+    "category": "tech",
+    "headline": "Google Cyber AI Launch",
+    "canonical_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5",
+    "sources": [
+      "Google News Tech & AI",
+      "Google News Business & Money"
+    ],
+    "keywords": [
+      "Google",
+      "Cyber AI",
+      "Hacking",
+      "Security",
+      "Tech"
+    ]
+  }
+}

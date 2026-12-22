@@ -1,0 +1,67 @@
+{
+  "passed": true,
+  "score": 95,
+  "errors": [],
+  "feedback": "The script is accurate, strictly grounded in the provided source text, and well-structured. The narrative flows logically from the cause of the problem (slippery roads/lack of snow chains) to the human story (locals helping stranded tourists in sub-zero weather) and concludes with actionable practical advice for viewers.",
+  "claim_checks": [
+    {
+      "claim": "Heavy snowfall near Sonamarg made roads slippery and left vehicles without snow chains struggling/stranded.",
+      "supported": true,
+      "evidence_quote": "However, the accumulating snow soon made roads slippery, leaving vehicles without snow chains struggling to negotiate the snow-covered stretches.",
+      "reason": "Directly supported by the source text describing how snow made roads slippery for vehicles without snow chains."
+    },
+    {
+      "claim": "Tourists were stranded near Sonamarg in Kulan.",
+      "supported": true,
+      "evidence_quote": "As vehicular movement became increasingly difficult, several tourists, including women, children and elderly persons, were stranded in Kulan, around 10 kilometres from Sonamarg.",
+      "reason": "Directly verified by the source text."
+    },
+    {
+      "claim": "Temperatures plunged to minus 8.3 degrees Celsius.",
+      "supported": true,
+      "evidence_quote": "With temperatures plunging to minus 8.3 degrees Celsius",
+      "reason": "Exact temperature figure matches the source text."
+    },
+    {
+      "claim": "Kulan locals opened their homes, offering shelter, meals, warm water, blankets, and traditional kangris.",
+      "supported": true,
+      "evidence_quote": "the guests received meals, warm water, heating gadgets, blankets and traditional kangris to brave the freezing night.",
+      "reason": "Supported by quotes describing local hospitality and specific items provided."
+    }
+  ],
+  "rubric": {
+    "all_claims_identified": true,
+    "hook_specific": true,
+    "viewer_consequence": true,
+    "narrative_progression": true,
+    "concrete_payoff": true,
+    "generic_or_repetitive": false
+  },
+  "provider": "gemini",
+  "attempt": 2,
+  "status": "passed",
+  "script_sha256": "aa73ebb377376befe9195b4c7d0bece2344eb730d23e5a5484e97990cbb1fc5f",
+  "reviewed_at": "2026-12-18T19:20:22.449008+00:00",
+  "attempts": [
+    {
+      "attempt": 1,
+      "passed": false,
+      "score": 75,
+      "errors": [
+        "Content review score 75 is below the required 80.",
+        "The script does not explain a concrete viewer consequence.",
+        "Claim 'Local residents opened their homes and provided shelter, food, warm water, blankets, and traditional kangris.': The supporting quotation is missing or does not match the provided source text."
+      ],
+      "feedback": "The script is factually accurate and faithful to the source material, correctly attributing details such as sub-zero temperatures, the location Kulan, and the items provided by locals. The hook is specific to the situational conflict. However, the script lacks clear viewer consequence, as it does not convey actionable advice or takeaways for travelers visiting snowy high-altitude regions (such as the necessity of snow chains).",
+      "script_sha256": "f9bc52c9886c598e23499f4238991e7d8220ac9873f2d016f35c797f7f1ac652"
+    },
+    {
+      "attempt": 2,
+      "passed": true,
+      "score": 95,
+      "errors": [],
+      "feedback": "The script is accurate, strictly grounded in the provided source text, and well-structured. The narrative flows logically from the cause of the problem (slippery roads/lack of snow chains) to the human story (locals helping stranded tourists in sub-zero weather) and concludes with actionable practical advice for viewers.",
+      "script_sha256": "7e3c2309f8ed6eaf13889e3594820097b82b6d51da7ae93d891ae2110963f9d4"
+    }
+  ]
+}

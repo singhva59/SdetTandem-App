@@ -1,0 +1,758 @@
+[
+  {
+    "text": "Wait!",
+    "startMs": 0.0,
+    "endMs": 610.0,
+    "timestampMs": 305.0,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " How",
+    "startMs": 610.0,
+    "endMs": 915.0,
+    "timestampMs": 762.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " do",
+    "startMs": 915.0,
+    "endMs": 1118.3,
+    "timestampMs": 1016.6,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " they",
+    "startMs": 1118.3,
+    "endMs": 1524.9,
+    "timestampMs": 1321.6,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " dig",
+    "startMs": 1524.9,
+    "endMs": 1829.9,
+    "timestampMs": 1677.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " a",
+    "startMs": 1829.9,
+    "endMs": 2033.2,
+    "timestampMs": 1931.6,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Metro",
+    "startMs": 2033.2,
+    "endMs": 2541.6,
+    "timestampMs": 2287.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " tunnel",
+    "startMs": 2541.6,
+    "endMs": 3151.5,
+    "timestampMs": 2846.6,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " under",
+    "startMs": 3151.5,
+    "endMs": 3659.8,
+    "timestampMs": 3405.7,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " a",
+    "startMs": 3659.8,
+    "endMs": 3863.2,
+    "timestampMs": 3761.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " river?",
+    "startMs": 3863.2,
+    "endMs": 4574.8,
+    "timestampMs": 4219.0,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Won't",
+    "startMs": 4574.8,
+    "endMs": 4823.8,
+    "timestampMs": 4699.3,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " the",
+    "startMs": 4823.8,
+    "endMs": 5010.5,
+    "timestampMs": 4917.1,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " flowing",
+    "startMs": 5010.5,
+    "endMs": 5446.2,
+    "timestampMs": 5228.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " river",
+    "startMs": 5446.2,
+    "endMs": 5757.4,
+    "timestampMs": 5601.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " flood",
+    "startMs": 5757.4,
+    "endMs": 6068.6,
+    "timestampMs": 5913.0,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " everything",
+    "startMs": 6068.6,
+    "endMs": 6691.0,
+    "timestampMs": 6379.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " inside?",
+    "startMs": 6691.0,
+    "endMs": 7189.0,
+    "timestampMs": 6940.0,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Here's",
+    "startMs": 7279.0,
+    "endMs": 7798.0,
+    "timestampMs": 7538.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " the",
+    "startMs": 7798.0,
+    "endMs": 8109.4,
+    "timestampMs": 7953.7,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " genius",
+    "startMs": 8109.4,
+    "endMs": 8732.2,
+    "timestampMs": 8420.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " twist",
+    "startMs": 8732.2,
+    "endMs": 9251.2,
+    "timestampMs": 8991.7,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " 13m",
+    "startMs": 9251.2,
+    "endMs": 9562.6,
+    "timestampMs": 9406.9,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " below",
+    "startMs": 9562.6,
+    "endMs": 10081.6,
+    "timestampMs": 9822.1,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " the",
+    "startMs": 10081.6,
+    "endMs": 10393.0,
+    "timestampMs": 10237.3,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Hooghly",
+    "startMs": 10393.0,
+    "endMs": 11119.7,
+    "timestampMs": 10756.4,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " river!",
+    "startMs": 11119.7,
+    "endMs": 11846.3,
+    "timestampMs": 11483.0,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Normal",
+    "startMs": 11846.3,
+    "endMs": 12356.9,
+    "timestampMs": 12101.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " digging",
+    "startMs": 12356.9,
+    "endMs": 12952.6,
+    "timestampMs": 12654.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " would",
+    "startMs": 12952.6,
+    "endMs": 13378.2,
+    "timestampMs": 13165.4,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " collapse",
+    "startMs": 13378.2,
+    "endMs": 14059.0,
+    "timestampMs": 13718.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " under",
+    "startMs": 14059.0,
+    "endMs": 14484.5,
+    "timestampMs": 14271.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " water",
+    "startMs": 14484.5,
+    "endMs": 14910.0,
+    "timestampMs": 14697.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " pressure,",
+    "startMs": 14910.0,
+    "endMs": 15761.1,
+    "timestampMs": 15335.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " so",
+    "startMs": 15761.1,
+    "endMs": 15932.8,
+    "timestampMs": 15847.0,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " engineers",
+    "startMs": 15932.8,
+    "endMs": 16705.5,
+    "timestampMs": 16319.1,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " sent",
+    "startMs": 16705.5,
+    "endMs": 17048.9,
+    "timestampMs": 16877.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " in",
+    "startMs": 17048.9,
+    "endMs": 17220.6,
+    "timestampMs": 17134.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " two",
+    "startMs": 17220.6,
+    "endMs": 17478.1,
+    "timestampMs": 17349.3,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " giant",
+    "startMs": 17478.1,
+    "endMs": 17907.4,
+    "timestampMs": 17692.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " TBM",
+    "startMs": 17907.4,
+    "endMs": 18164.9,
+    "timestampMs": 18036.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " machines!",
+    "startMs": 18164.9,
+    "endMs": 19023.4,
+    "timestampMs": 18594.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Wait,",
+    "startMs": 19113.4,
+    "endMs": 19551.9,
+    "timestampMs": 19332.7,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " how",
+    "startMs": 19551.9,
+    "endMs": 19771.1,
+    "timestampMs": 19661.5,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " did",
+    "startMs": 19771.1,
+    "endMs": 19990.4,
+    "timestampMs": 19880.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " they",
+    "startMs": 19990.4,
+    "endMs": 20282.7,
+    "timestampMs": 20136.6,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " block",
+    "startMs": 20282.7,
+    "endMs": 20648.1,
+    "timestampMs": 20465.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " water",
+    "startMs": 20648.1,
+    "endMs": 21013.5,
+    "timestampMs": 20830.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " while",
+    "startMs": 21013.5,
+    "endMs": 21378.9,
+    "timestampMs": 21196.2,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " digging?",
+    "startMs": 21378.9,
+    "endMs": 22036.6,
+    "timestampMs": 21707.8,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " Its",
+    "startMs": 22126.6,
+    "endMs": 22513.8,
+    "timestampMs": 22320.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " shield",
+    "startMs": 22513.8,
+    "endMs": 23288.2,
+    "timestampMs": 22901.0,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " balances",
+    "startMs": 23288.2,
+    "endMs": 24320.7,
+    "timestampMs": 23804.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " earth",
+    "startMs": 24320.7,
+    "endMs": 24966.1,
+    "timestampMs": 24643.4,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " pressure",
+    "startMs": 24966.1,
+    "endMs": 25998.6,
+    "timestampMs": 25482.3,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " to",
+    "startMs": 25998.6,
+    "endMs": 26256.7,
+    "timestampMs": 26127.7,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " hold",
+    "startMs": 26256.7,
+    "endMs": 26773.0,
+    "timestampMs": 26514.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " the",
+    "startMs": 26773.0,
+    "endMs": 27160.2,
+    "timestampMs": 26966.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " river",
+    "startMs": 27160.2,
+    "endMs": 27805.6,
+    "timestampMs": 27482.9,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " back!",
+    "startMs": 27805.6,
+    "endMs": 28580.0,
+    "timestampMs": 28192.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Concrete",
+    "startMs": 28580.0,
+    "endMs": 29830.5,
+    "timestampMs": 29205.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " rings",
+    "startMs": 29830.5,
+    "endMs": 30612.0,
+    "timestampMs": 30221.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " lock",
+    "startMs": 30612.0,
+    "endMs": 31237.3,
+    "timestampMs": 30924.7,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " in,",
+    "startMs": 31237.3,
+    "endMs": 31862.5,
+    "timestampMs": 31549.9,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " and",
+    "startMs": 31862.5,
+    "endMs": 32331.4,
+    "timestampMs": 32097.0,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " gaskets",
+    "startMs": 32331.4,
+    "endMs": 33425.6,
+    "timestampMs": 32878.5,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " swell",
+    "startMs": 33425.6,
+    "endMs": 34207.2,
+    "timestampMs": 33816.4,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " shut",
+    "startMs": 34207.2,
+    "endMs": 34832.4,
+    "timestampMs": 34519.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " on",
+    "startMs": 34832.4,
+    "endMs": 35145.0,
+    "timestampMs": 34988.7,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " contact!",
+    "startMs": 35145.0,
+    "endMs": 36551.8,
+    "timestampMs": 35848.4,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " Built",
+    "startMs": 36551.8,
+    "endMs": 37358.5,
+    "timestampMs": 36955.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " in",
+    "startMs": 37358.5,
+    "endMs": 37681.2,
+    "timestampMs": 37519.8,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " 66",
+    "startMs": 37681.2,
+    "endMs": 38003.9,
+    "timestampMs": 37842.6,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " days,",
+    "startMs": 38003.9,
+    "endMs": 38971.9,
+    "timestampMs": 38487.9,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " you",
+    "startMs": 38971.9,
+    "endMs": 39455.9,
+    "timestampMs": 39213.9,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " cross",
+    "startMs": 39455.9,
+    "endMs": 40262.5,
+    "timestampMs": 39859.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " 520m",
+    "startMs": 40262.5,
+    "endMs": 40907.9,
+    "timestampMs": 40585.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " in",
+    "startMs": 40907.9,
+    "endMs": 41230.6,
+    "timestampMs": 41069.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " 45",
+    "startMs": 41230.6,
+    "endMs": 41553.2,
+    "timestampMs": 41391.9,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " seconds,",
+    "startMs": 41553.2,
+    "endMs": 43005.2,
+    "timestampMs": 42279.2,
+    "confidence": 1.0,
+    "speaker": "explainer",
+    "speakerColor": "#12B5CB"
+  },
+  {
+    "text": " yet",
+    "startMs": 43095.3,
+    "endMs": 43341.6,
+    "timestampMs": 43218.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " people",
+    "startMs": 43341.6,
+    "endMs": 43834.2,
+    "timestampMs": 43587.9,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " still",
+    "startMs": 43834.2,
+    "endMs": 44244.7,
+    "timestampMs": 44039.4,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  },
+  {
+    "text": " wonder...",
+    "startMs": 44244.7,
+    "endMs": 44901.5,
+    "timestampMs": 44573.1,
+    "confidence": 1.0,
+    "speaker": "curious",
+    "speakerColor": "#FFD400"
+  }
+]

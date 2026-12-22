@@ -1,0 +1,91 @@
+{
+  "passed": false,
+  "score": 80,
+  "errors": [
+    "The script does not explain a concrete viewer consequence.",
+    "The script contains generic or repetitive dialogue.",
+    "Claim 'Roblox players searched 'shawarma' 56 million times in 2026.': The supporting quotation is missing or does not match the provided source text."
+  ],
+  "feedback": "The script is factually precise and 100% supported by the source text. The initial hook creates a strong curiosity gap around the 56M shawarma searches. However, the dialogue relies on a repetitive alternating question-and-answer format for every turn, and it lacks explicit viewer consequences explaining why these trends matter to everyday players or creators.",
+  "claim_checks": [
+    {
+      "claim": "Roblox players searched 'shawarma' 56 million times in 2026.",
+      "supported": false,
+      "evidence_quote": "Roblox players looked up “shawarma” 56 million times this year",
+      "reason": "Exact match in source text."
+    },
+    {
+      "claim": "85 percent of players who searched 'shawarma' went on to play Scary Shawarma Kiosk: The ANOMALY.",
+      "supported": true,
+      "evidence_quote": "Roblox said 85 percent of the players who searched for the term went on to play Scary Shawarma Kiosk: The ANOMALY, a horror game.",
+      "reason": "Exact match in source text."
+    },
+    {
+      "claim": "Brookhaven RP was the most-played game of 2026 by total hours.",
+      "supported": true,
+      "evidence_quote": "Brookhaven RP was the most-played game of 2026 by total hours, according to the Replay.",
+      "reason": "Exact match in source text."
+    },
+    {
+      "claim": "Players updated their avatars roughly 476 million times a day.",
+      "supported": true,
+      "evidence_quote": "and they updated their avatars roughly 476 million times a day.",
+      "reason": "Exact match in source text."
+    },
+    {
+      "claim": "Bruno Mars set a record with over 12.8 million concurrent users during his performance.",
+      "supported": true,
+      "evidence_quote": "Bruno Mars made his own mark in January, when his performance in Steal a Brainrot set a Guinness World Record with more than 12.8 million concurrent users.",
+      "reason": "Exact match in source text."
+    },
+    {
+      "claim": "More than 80 percent of top 100 games used AI tools to speed up creation.",
+      "supported": true,
+      "evidence_quote": "More than 80 percent of the top 100 games by hours engaged used AI tools to speed up creation in October 2026, Roblox said.",
+      "reason": "Exact match in source text."
+    }
+  ],
+  "rubric": {
+    "all_claims_identified": true,
+    "hook_specific": true,
+    "viewer_consequence": false,
+    "narrative_progression": true,
+    "concrete_payoff": true,
+    "generic_or_repetitive": true
+  },
+  "provider": "gemini",
+  "attempt": 1,
+  "status": "best_effort",
+  "script_sha256": "2f859d7da7d89357f70d061080b1d6aa9ab44ffb955da9ea2f0a3a48a2f7c467",
+  "accepted_fallback": true,
+  "reviewed_at": "2026-12-18T15:55:18.336070+00:00",
+  "attempts": [
+    {
+      "attempt": 1,
+      "passed": false,
+      "score": 80,
+      "errors": [
+        "The script does not explain a concrete viewer consequence.",
+        "The script contains generic or repetitive dialogue.",
+        "Claim 'Roblox players searched 'shawarma' 56 million times in 2026.': The supporting quotation is missing or does not match the provided source text."
+      ],
+      "feedback": "The script is factually precise and 100% supported by the source text. The initial hook creates a strong curiosity gap around the 56M shawarma searches. However, the dialogue relies on a repetitive alternating question-and-answer format for every turn, and it lacks explicit viewer consequences explaining why these trends matter to everyday players or creators.",
+      "script_sha256": "713d73b6d54dbf1e041faf276cf7875a0e4d9ff231eaea80c4d9a4ebd8e06451"
+    },
+    {
+      "attempt": 2,
+      "passed": false,
+      "score": 72,
+      "errors": [
+        "Content review score 72 is below the required 80.",
+        "The script does not explain a concrete viewer consequence.",
+        "The ending does not deliver a concrete takeaway or payoff.",
+        "The script contains generic or repetitive dialogue.",
+        "Claim 'Shawarma was searched 56 million times on Roblox in 2026.': The supporting quotation is missing or does not match the provided source text.",
+        "Claim 'Players update their avatars 476 million times a day.': The supporting quotation is missing or does not match the provided source text."
+      ],
+      "feedback": "All factual claims made in the script are accurate and verified by quotes from the source text. The script starts strong with a specific curiosity gap hook about the shawarma search trend and progresses logically. However, it lacks a strong viewer consequence and concludes with generic advice/filler rather than a concrete payoff.",
+      "script_sha256": "701fba7a9fec9065ab71aeebb182a7d6d61563eba0827d1baca4a3e8de19e3b0"
+    }
+  ]
+}

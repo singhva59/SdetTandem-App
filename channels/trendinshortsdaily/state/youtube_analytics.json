@@ -1,0 +1,591 @@
+{
+  "snapshot_at_ist": "2026-12-15T00:15:00+05:30",
+  "analytics_date_range": {
+    "start_date": "2025-01-01",
+    "end_date": "2026-12-15",
+    "reporting_lag_note": "YouTube Analytics API v2 lags ~24-48h behind Data API v3; 2026-12-13 uploads show null analytics until finalized. traffic_sources_total (48,178) retains 1,130 views from deleted videos missing from live video rows (47,048)."
+  },
+  "channel": {
+    "id": "trendinshortsdaily",
+    "handle": "@trendinshortsdaily",
+    "view_count": 47134,
+    "subscriber_count": 53,
+    "video_count": 29
+  },
+  "traffic_sources_total": [
+    {"source": "SHORTS", "views": 28000, "engaged_views": 8905, "engaged_rate_pct": 31.8, "estimated_minutes_watched": 3555},
+    {"source": "YT_SEARCH", "views": 19243, "engaged_views": 8898, "engaged_rate_pct": 46.24, "estimated_minutes_watched": 2311},
+    {"source": "YT_CHANNEL", "views": 333, "engaged_views": 151, "engaged_rate_pct": 45.35, "estimated_minutes_watched": 134},
+    {"source": "YT_OTHER_PAGE", "views": 306, "engaged_views": 126, "engaged_rate_pct": 41.18, "estimated_minutes_watched": 38},
+    {"source": "SUBSCRIBER", "views": 106, "engaged_views": 61, "engaged_rate_pct": 57.55, "estimated_minutes_watched": 15},
+    {"source": "EXT_URL", "views": 98, "engaged_views": 68, "engaged_rate_pct": 69.39, "estimated_minutes_watched": 24},
+    {"source": "HASHTAGS", "views": 71, "engaged_views": 31, "engaged_rate_pct": 43.66, "estimated_minutes_watched": 8},
+    {"source": "NO_LINK_OTHER", "views": 14, "engaged_views": 11, "engaged_rate_pct": 78.57, "estimated_minutes_watched": 2},
+    {"source": "SHORTS_CONTENT_LINKS", "views": 3, "engaged_views": 0, "engaged_rate_pct": 0.0, "estimated_minutes_watched": 0},
+    {"source": "PLAYLIST", "views": 2, "engaged_views": 2, "engaged_rate_pct": 100.0, "estimated_minutes_watched": 0},
+    {"source": "NOTIFICATION", "views": 1, "engaged_views": 1, "engaged_rate_pct": 100.0, "estimated_minutes_watched": 0},
+    {"source": "SOUND_PAGE", "views": 1, "engaged_views": 1, "engaged_rate_pct": 100.0, "estimated_minutes_watched": 0}
+  ],
+  "videos": [
+    {
+      "video_id": "Y4t7ZYfIDwE",
+      "published_at": "2026-12-13T17:46:29Z",
+      "duration": "PT33S",
+      "category_id": "28",
+      "default_language": "hi",
+      "default_audio_language": "hi",
+      "tag_count": 19,
+      "title": "No SIM, No WhatsApp Jan 1? DoT Rule Twist 🤯",
+      "data_api": {"views": 13, "likes": 1, "comments": 1},
+      "analytics": null,
+      "analytics_status": "pending_24_48h_lag",
+      "traffic_sources": {}
+    },
+    {
+      "video_id": "BZEkxu69W_A",
+      "published_at": "2026-12-13T16:06:14Z",
+      "duration": "PT32S",
+      "category_id": "25",
+      "default_language": "hi",
+      "default_audio_language": "hi",
+      "tag_count": 22,
+      "title": "How FREE UPI Beat the World?! 16 Billion/Month 🤯",
+      "data_api": {"views": 67, "likes": 4, "comments": 0},
+      "analytics": null,
+      "analytics_status": "pending_24_48h_lag",
+      "traffic_sources": {}
+    },
+    {
+      "video_id": "zu0ZDsxkY6E",
+      "published_at": "2026-11-01T18:55:59Z",
+      "duration": "PT31S",
+      "category_id": "28",
+      "default_language": "en",
+      "default_audio_language": null,
+      "tag_count": 12,
+      "title": "Vande Bharat Sleeper: Varanasi to Delhi Overnight | Timings, Route, 55 Min Faster",
+      "data_api": {"views": 438, "likes": 6, "comments": 0},
+      "analytics": {"views": 437, "engaged_views": 150, "engaged_rate_pct": 34.32, "estimated_minutes_watched": 57, "avg_view_duration_sec": 20, "avg_view_percentage": 66.24, "likes": 6, "comments": 0, "shares": 0, "subscribers_gained": 0},
+      "traffic_sources": {
+        "SHORTS": {"views": 366, "engaged_views": 131, "avg_dur_sec": 20, "apv_pct": 66.0},
+        "YT_SEARCH": {"views": 69, "engaged_views": 18, "avg_dur_sec": 21, "apv_pct": 67.82},
+        "YT_OTHER_PAGE": {"views": 1, "engaged_views": 0, "avg_dur_sec": 0, "apv_pct": 0.0},
+        "NOTIFICATION": {"views": 1, "engaged_views": 1, "avg_dur_sec": 21, "apv_pct": 69.68}
+      }
+    },
+    {
+      "video_id": "BKY6b60v5sI",
+      "published_at": "2026-04-11T09:03:00Z",
+      "duration": "PT24S",
+      "category_id": "24",
+      "default_language": "en",
+      "default_audio_language": null,
+      "tag_count": 23,
+      "title": "Deepika Paid 7x Less Than Allu Arjun?! This Is Wild 😳",
+      "data_api": {"views": 572, "likes": 4, "comments": 1},
+      "analytics": {"views": 572, "engaged_views": 66, "engaged_rate_pct": 11.54, "estimated_minutes_watched": 26, "avg_view_duration_sec": 14, "avg_view_percentage": 61.48, "likes": 4, "comments": 1, "shares": 0, "subscribers_gained": 0},
+      "traffic_sources": {
+        "SHORTS": {"views": 561, "engaged_views": 63, "avg_dur_sec": 14, "apv_pct": 61.07},
+        "YT_SEARCH": {"views": 7, "engaged_views": 1, "avg_dur_sec": 8, "apv_pct": 33.8},
+        "YT_CHANNEL": {"views": 3, "engaged_views": 1, "avg_dur_sec": 33, "apv_pct": 137.5},
+        "YT_OTHER_PAGE": {"views": 1, "engaged_views": 1, "avg_dur_sec": 9, "apv_pct": 38.65}
+      }
+    },
+    {
+      "video_id": "zVd1YlqQ8Lk",
+      "published_at": "2026-04-10T06:44:20Z",
+      "duration": "PT33S",
+      "category_id": "25",
+      "default_language": "en",
+      "default_audio_language": null,
+      "tag_count": 22,
+      "title": "She Dropped Out at 15… Now She’s YC Partner at 24",
+      "data_api": {"views": 271, "likes": 4, "comments": 0},
+      "analytics": {"views": 270, "engaged_views": 75, "engaged_rate_pct": 27.78, "estimated_minutes_watched": 26, "avg_view_duration_sec": 18, "avg_view_percentage": 54.9, "likes": 4, "comments": 0, "shares": 0, "subscribers_gained": 1},
+      "traffic_sources": {
+        "YT_SEARCH": {"views": 168, "engaged_views": 50, "avg_dur_sec": 19, "apv_pct": 59.03},
+        "SHORTS": {"views": 85, "engaged_views": 9, "avg_dur_sec": 14, "apv_pct": 42.51},
+        "EXT_URL": {"views": 13, "engaged_views": 13, "avg_dur_sec": 16, "apv_pct": 51.44},
+        "YT_CHANNEL": {"views": 2, "engaged_views": 1, "avg_dur_sec": 32, "apv_pct": 97.58},
+        "NO_LINK_OTHER": {"views": 1, "engaged_views": 1, "avg_dur_sec": 1, "apv_pct": 4.16},
+        "YT_OTHER_PAGE": {"views": 1, "engaged_views": 1, "avg_dur_sec": 4, "apv_pct": 13.38}
+      }
+    },
+    {
+      "video_id": "v0OnIvQaswg",
+      "published_at": "2025-11-03T16:48:16Z",
+      "duration": "PT17S",
+      "category_id": "17",
+      "default_language": "en",
+      "default_audio_language": null,
+      "tag_count": 19,
+      "title": "🇮🇳 Women’s World Cup 2025 Champions 🏆",
+      "data_api": {"views": 2326, "likes": 35, "comments": 0},
+      "analytics": {"views": 2325, "engaged_views": 535, "engaged_rate_pct": 23.01, "estimated_minutes_watched": 148, "avg_view_duration_sec": 11, "avg_view_percentage": 49.79, "likes": 35, "comments": 0, "shares": 2, "subscribers_gained": 1},
+      "traffic_sources": {
+        "SHORTS": {"views": 2245, "engaged_views": 506, "avg_dur_sec": 11, "apv_pct": 49.13},
+        "YT_SEARCH": {"views": 43, "engaged_views": 11, "avg_dur_sec": 12, "apv_pct": 53.39},
+        "EXT_URL": {"views": 16, "engaged_views": 8, "avg_dur_sec": 17, "apv_pct": 76.57},
+        "YT_CHANNEL": {"views": 9, "engaged_views": 5, "avg_dur_sec": 10, "apv_pct": 57.32},
+        "YT_OTHER_PAGE": {"views": 7, "engaged_views": 2, "avg_dur_sec": 11, "apv_pct": 54.22},
+        "SUBSCRIBER": {"views": 4, "engaged_views": 2, "avg_dur_sec": 25, "apv_pct": 105.42},
+        "NO_LINK_OTHER": {"views": 1, "engaged_views": 1, "avg_dur_sec": 0, "apv_pct": 0.61}
+      }
+    },
+    {
+      "video_id": "44OLMeeFAsc",
+      "published_at": "2025-07-25T13:34:37Z",
+      "duration": "PT9S",
+      "category_id": "25",
+      "default_language": "en",
+      "default_audio_language": null,
+      "tag_count": 18,
+      "title": "25 OTT Apps Banned | Ullu & ALTT!",
+      "data_api": {"views": 3564, "likes": 15, "comments": 0},
+      "analytics": {"views": 3555, "engaged_views": 1248, "engaged_rate_pct": 35.11, "estimated_minutes_watched": 275, "avg_view_duration_sec": 11, "avg_view_percentage": 111.48, "likes": 15, "comments": 0, "shares": 2, "subscribers_gained": 2},
+      "traffic_sources": {
+        "YT_SEARCH": {"views": 2354, "engaged_views": 865, "avg_dur_sec": 12, "apv_pct": 132.87},
+        "SHORTS": {"views": 1129, "engaged_views": 346, "avg_dur_sec": 10, "apv_pct": 75.81},
+        "YT_OTHER_PAGE": {"views": 47, "engaged_views": 24, "avg_dur_sec": 13, "apv_pct": 119.86},
+        "YT_CHANNEL": {"views": 12, "engaged_views": 6, "avg_dur_sec": 12, "apv_pct": 97.67},
+        "SUBSCRIBER": {"views": 6, "engaged_views": 2, "avg_dur_sec": 11, "apv_pct": 130.06},
+        "EXT_URL": {"views": 3, "engaged_views": 2, "avg_dur_sec": 11, "apv_pct": 69.06},
+        "HASHTAGS": {"views": 3, "engaged_views": 2, "avg_dur_sec": 8, "apv_pct": 93.33},
+        "NO_LINK_OTHER": {"views": 1, "engaged_views": 1, "avg_dur_sec": 8, "apv_pct": 95.34}
+      }
+    },
+    {
+      "video_id": "g3_FJ9PgUuc",
+      "published_at": "2025-07-24T14:13:18Z",
+      "duration": "PT14S",
+      "category_id": "17",
+      "default_language": "en",
+      "default_audio_language": null,
+      "tag_count": 13,
+      "title": "Rishabh Pant Injured by Chris Woakes!",
+      "data_api": {"views": 2776, "likes": 19, "comments": 0},
+      "analytics": {"views": 2776, "engaged_views": 1067, "engaged_rate_pct": 38.44, "estimated_minutes_watched": 246, "avg_view_duration_sec": 12, "avg_view_percentage": 85.99, "likes": 19, "comments": 0, "shares": 4, "subscribers_gained": 1},
+      "traffic_sources": {
+        "SHORTS": {"views": 1626, "engaged_views": 594, "avg_dur_sec": 11, "apv_pct": 82.51},
+        "YT_SEARCH": {"views": 1113, "engaged_views": 455, "avg_dur_sec": 12, "apv_pct": 89.74},
+        "YT_CHANNEL": {"views": 16, "engaged_views": 7, "avg_dur_sec": 20, "apv_pct": 144.59},
+        "YT_OTHER_PAGE": {"views": 12, "engaged_views": 5, "avg_dur_sec": 10, "apv_pct": 77.4},
+        "SUBSCRIBER": {"views": 7, "engaged_views": 5, "avg_dur_sec": 11, "apv_pct": 80.43},
+        "HASHTAGS": {"views": 2, "engaged_views": 1, "avg_dur_sec": 15, "apv_pct": 107.14}
+      }
+    },
+    {
+      "video_id": "skqEWJzbrUg",
+      "published_at": "2025-07-23T16:35:50Z",
+      "duration": "PT11S",
+      "category_id": "25",
+      "default_language": "en",
+      "default_audio_language": null,
+      "tag_count": 19,
+      "title": "RIP Atheist Krishna | Radhakrishna Panga",
+      "data_api": {"views": 10789, "likes": 145, "comments": 9},
+      "analytics": {"views": 10786, "engaged_views": 5563, "engaged_rate_pct": 51.58, "estimated_minutes_watched": 1288, "avg_view_duration_sec": 13, "avg_view_percentage": 98.76, "likes": 145, "comments": 13, "shares": 1, "subscribers_gained": 3},
+      "traffic_sources": {
+        "YT_SEARCH": {"views": 9461, "engaged_views": 5136, "avg_dur_sec": 13, "apv_pct": 99.74},
+        "SHORTS": {"views": 1216, "engaged_views": 375, "avg_dur_sec": 12, "apv_pct": 83.25},
+        "SUBSCRIBER": {"views": 62, "engaged_views": 31, "avg_dur_sec": 16, "apv_pct": 146.68},
+        "YT_CHANNEL": {"views": 23, "engaged_views": 13, "avg_dur_sec": 13, "apv_pct": 123.23},
+        "YT_OTHER_PAGE": {"views": 21, "engaged_views": 5, "avg_dur_sec": 13, "apv_pct": 104.36},
+        "EXT_URL": {"views": 2, "engaged_views": 2, "avg_dur_sec": 13, "apv_pct": 88.87},
+        "PLAYLIST": {"views": 1, "engaged_views": 1, "avg_dur_sec": 1, "apv_pct": 15.45}
+      }
+    },
+    {
+      "video_id": "PX2D0unEdq4",
+      "published_at": "2025-07-09T01:30:20Z",
+      "duration": "PT35S",
+      "category_id": "25",
+      "default_language": "hi",
+      "default_audio_language": null,
+      "tag_count": 20,
+      "title": "72 DEAD in Himachal Pradesh | Cloudburst Disaster!",
+      "data_api": {"views": 664, "likes": 14, "comments": 0},
+      "analytics": {"views": 664, "engaged_views": 326, "engaged_rate_pct": 49.1, "estimated_minutes_watched": 97, "avg_view_duration_sec": 16, "avg_view_percentage": 47.2, "likes": 14, "comments": 0, "shares": 2, "subscribers_gained": 0},
+      "traffic_sources": {
+        "SHORTS": {"views": 631, "engaged_views": 310, "avg_dur_sec": 15, "apv_pct": 44.73},
+        "YT_SEARCH": {"views": 12, "engaged_views": 7, "avg_dur_sec": 33, "apv_pct": 96.86},
+        "YT_CHANNEL": {"views": 6, "engaged_views": 2, "avg_dur_sec": 22, "apv_pct": 62.86},
+        "EXT_URL": {"views": 5, "engaged_views": 1, "avg_dur_sec": 105, "apv_pct": 300.29},
+        "HASHTAGS": {"views": 5, "engaged_views": 3, "avg_dur_sec": 18, "apv_pct": 54.1},
+        "NO_LINK_OTHER": {"views": 4, "engaged_views": 2, "avg_dur_sec": 27, "apv_pct": 77.29},
+        "SUBSCRIBER": {"views": 1, "engaged_views": 1, "avg_dur_sec": 35, "apv_pct": 100.0}
+      }
+    },
+    {
+      "video_id": "BYxH-w2d1kw",
+      "published_at": "2025-07-08T01:00:11Z",
+      "duration": "PT17S",
+      "category_id": "25",
+      "default_language": "en",
+      "default_audio_language": null,
+      "tag_count": 27,
+      "title": "Trump Threatens 10% Tariff On BRICS!",
+      "data_api": {"views": 819, "likes": 10, "comments": 2},
+      "analytics": {"views": 819, "engaged_views": 319, "engaged_rate_pct": 38.95, "estimated_minutes_watched": 111, "avg_view_duration_sec": 19, "avg_view_percentage": 114.46, "likes": 10, "comments": 2, "shares": 0, "subscribers_gained": 1},
+      "traffic_sources": {
+        "SHORTS": {"views": 789, "engaged_views": 306, "avg_dur_sec": 19, "apv_pct": 114.18},
+        "YT_SEARCH": {"views": 12, "engaged_views": 5, "avg_dur_sec": 13, "apv_pct": 82.32},
+        "HASHTAGS": {"views": 7, "engaged_views": 3, "avg_dur_sec": 30, "apv_pct": 179.18},
+        "YT_CHANNEL": {"views": 6, "engaged_views": 2, "avg_dur_sec": 22, "apv_pct": 132.94},
+        "NO_LINK_OTHER": {"views": 3, "engaged_views": 2, "avg_dur_sec": 22, "apv_pct": 129.43},
+        "SUBSCRIBER": {"views": 1, "engaged_views": 1, "avg_dur_sec": 16, "apv_pct": 97.65},
+        "YT_OTHER_PAGE": {"views": 1, "engaged_views": 0, "avg_dur_sec": 0, "apv_pct": 0.0}
+      }
+    },
+    {
+      "video_id": "3m2JaUpoqTA",
+      "published_at": "2025-07-06T07:52:52Z",
+      "duration": "PT23S",
+      "category_id": "17",
+      "default_language": "en",
+      "default_audio_language": null,
+      "tag_count": 17,
+      "title": "Shubman Gill | 2nd Highest in Test History | India vs England 2025",
+      "data_api": {"views": 1201, "likes": 9, "comments": 0},
+      "analytics": {"views": 1201, "engaged_views": 324, "engaged_rate_pct": 26.98, "estimated_minutes_watched": 87, "avg_view_duration_sec": 12, "avg_view_percentage": 55.67, "likes": 9, "comments": 1, "shares": 0, "subscribers_gained": 1},
+      "traffic_sources": {
+        "SHORTS": {"views": 1126, "engaged_views": 296, "avg_dur_sec": 12, "apv_pct": 55.28},
+        "YT_SEARCH": {"views": 55, "engaged_views": 19, "avg_dur_sec": 10, "apv_pct": 45.24},
+        "YT_CHANNEL": {"views": 10, "engaged_views": 4, "avg_dur_sec": 23, "apv_pct": 101.3},
+        "EXT_URL": {"views": 4, "engaged_views": 3, "avg_dur_sec": 22, "apv_pct": 96.52},
+        "SUBSCRIBER": {"views": 3, "engaged_views": 2, "avg_dur_sec": 13, "apv_pct": 58.91},
+        "YT_OTHER_PAGE": {"views": 3, "engaged_views": 0, "avg_dur_sec": 0, "apv_pct": 0.0}
+      }
+    },
+    {
+      "video_id": "EYEE1_vwrXU",
+      "published_at": "2025-07-05T15:31:59Z",
+      "duration": "PT14S",
+      "category_id": "17",
+      "default_language": "en",
+      "default_audio_language": null,
+      "tag_count": 15,
+      "title": "RIP Tyler Wall | MrBeast Challenge",
+      "data_api": {"views": 951, "likes": 13, "comments": 0},
+      "analytics": {"views": 951, "engaged_views": 366, "engaged_rate_pct": 38.49, "estimated_minutes_watched": 135, "avg_view_duration_sec": 19, "avg_view_percentage": 68.88, "likes": 13, "comments": 0, "shares": 0, "subscribers_gained": 0},
+      "traffic_sources": {
+        "SHORTS": {"views": 831, "engaged_views": 313, "avg_dur_sec": 20, "apv_pct": 68.76},
+        "YT_SEARCH": {"views": 75, "engaged_views": 31, "avg_dur_sec": 18, "apv_pct": 72.73},
+        "HASHTAGS": {"views": 24, "engaged_views": 11, "avg_dur_sec": 9, "apv_pct": 66.27},
+        "YT_CHANNEL": {"views": 12, "engaged_views": 7, "avg_dur_sec": 17, "apv_pct": 74.57},
+        "YT_OTHER_PAGE": {"views": 9, "engaged_views": 4, "avg_dur_sec": 11, "apv_pct": 45.56}
+      }
+    },
+    {
+      "video_id": "AvbZVA1jxEw",
+      "published_at": "2025-07-05T07:39:49Z",
+      "duration": "PT15S",
+      "category_id": "25",
+      "default_language": "en",
+      "default_audio_language": null,
+      "tag_count": 16,
+      "title": "Soham Parekh | \"Not Greed, Just Survival\" | Indian Techie",
+      "data_api": {"views": 2003, "likes": 19, "comments": 1},
+      "analytics": {"views": 2003, "engaged_views": 643, "engaged_rate_pct": 32.1, "estimated_minutes_watched": 193, "avg_view_duration_sec": 14, "avg_view_percentage": 49.33, "likes": 19, "comments": 2, "shares": 0, "subscribers_gained": 0},
+      "traffic_sources": {
+        "SHORTS": {"views": 1766, "engaged_views": 562, "avg_dur_sec": 14, "apv_pct": 45.85},
+        "YT_SEARCH": {"views": 169, "engaged_views": 51, "avg_dur_sec": 15, "apv_pct": 78.94},
+        "YT_OTHER_PAGE": {"views": 26, "engaged_views": 11, "avg_dur_sec": 23, "apv_pct": 75.03},
+        "HASHTAGS": {"views": 18, "engaged_views": 6, "avg_dur_sec": 15, "apv_pct": 102.22},
+        "SUBSCRIBER": {"views": 8, "engaged_views": 5, "avg_dur_sec": 19, "apv_pct": 106.6},
+        "YT_CHANNEL": {"views": 8, "engaged_views": 3, "avg_dur_sec": 18, "apv_pct": 92.81},
+        "EXT_URL": {"views": 8, "engaged_views": 5, "avg_dur_sec": 33, "apv_pct": 108.4}
+      }
+    },
+    {
+      "video_id": "OOMfaEsgVas",
+      "published_at": "2025-07-04T15:32:30Z",
+      "duration": "PT22S",
+      "category_id": "17",
+      "default_language": "en",
+      "default_audio_language": null,
+      "tag_count": 16,
+      "title": "RIP Diogo Jota | Ronaldo's Reaction",
+      "data_api": {"views": 4764, "likes": 64, "comments": 0},
+      "analytics": {"views": 4764, "engaged_views": 1691, "engaged_rate_pct": 35.5, "estimated_minutes_watched": 577, "avg_view_duration_sec": 18, "avg_view_percentage": 80.31, "likes": 64, "comments": 1, "shares": 1, "subscribers_gained": 11},
+      "traffic_sources": {
+        "YT_SEARCH": {"views": 3751, "engaged_views": 1413, "avg_dur_sec": 18, "apv_pct": 82.75},
+        "SHORTS": {"views": 985, "engaged_views": 267, "avg_dur_sec": 18, "apv_pct": 69.43},
+        "YT_CHANNEL": {"views": 8, "engaged_views": 1, "avg_dur_sec": 44, "apv_pct": 200.91},
+        "EXT_URL": {"views": 7, "engaged_views": 4, "avg_dur_sec": 24, "apv_pct": 99.04},
+        "YT_OTHER_PAGE": {"views": 5, "engaged_views": 2, "avg_dur_sec": 15, "apv_pct": 60.72},
+        "HASHTAGS": {"views": 5, "engaged_views": 1, "avg_dur_sec": 7, "apv_pct": 32.59},
+        "NO_LINK_OTHER": {"views": 2, "engaged_views": 2, "avg_dur_sec": 18, "apv_pct": 82.14},
+        "SUBSCRIBER": {"views": 1, "engaged_views": 1, "avg_dur_sec": 0, "apv_pct": 4.09}
+      }
+    },
+    {
+      "video_id": "H5luBGEnd7E",
+      "published_at": "2025-07-04T11:01:31Z",
+      "duration": "PT16S",
+      "category_id": "25",
+      "default_language": "en",
+      "default_audio_language": null,
+      "tag_count": 16,
+      "title": "Baba Charges 50 Lakh? Ramdev - Bageshwar - Akhilesh",
+      "data_api": {"views": 909, "likes": 8, "comments": 1},
+      "analytics": {"views": 906, "engaged_views": 361, "engaged_rate_pct": 39.85, "estimated_minutes_watched": 132, "avg_view_duration_sec": 20, "avg_view_percentage": 95.87, "likes": 8, "comments": 1, "shares": 0, "subscribers_gained": 1},
+      "traffic_sources": {
+        "SHORTS": {"views": 805, "engaged_views": 320, "avg_dur_sec": 21, "apv_pct": 96.02},
+        "YT_SEARCH": {"views": 80, "engaged_views": 29, "avg_dur_sec": 15, "apv_pct": 89.38},
+        "YT_CHANNEL": {"views": 10, "engaged_views": 5, "avg_dur_sec": 18, "apv_pct": 103.15},
+        "HASHTAGS": {"views": 7, "engaged_views": 4, "avg_dur_sec": 18, "apv_pct": 113.97},
+        "YT_OTHER_PAGE": {"views": 2, "engaged_views": 1, "avg_dur_sec": 17, "apv_pct": 108.76},
+        "EXT_URL": {"views": 2, "engaged_views": 2, "avg_dur_sec": 22, "apv_pct": 100.1}
+      }
+    },
+    {
+      "video_id": "MSN_mgG8kcs",
+      "published_at": "2025-07-04T08:46:47Z",
+      "duration": "PT30S",
+      "category_id": "17",
+      "default_language": "hi",
+      "default_audio_language": null,
+      "tag_count": 10,
+      "title": "ODI में One Ball Rule! SL vs BAN 2025",
+      "data_api": {"views": 852, "likes": 14, "comments": 0},
+      "analytics": {"views": 852, "engaged_views": 459, "engaged_rate_pct": 53.87, "estimated_minutes_watched": 144, "avg_view_duration_sec": 17, "avg_view_percentage": 59.01, "likes": 14, "comments": 0, "shares": 0, "subscribers_gained": 0},
+      "traffic_sources": {
+        "SHORTS": {"views": 822, "engaged_views": 438, "avg_dur_sec": 17, "apv_pct": 59.15},
+        "YT_SEARCH": {"views": 25, "engaged_views": 19, "avg_dur_sec": 14, "apv_pct": 48.82},
+        "YT_CHANNEL": {"views": 4, "engaged_views": 1, "avg_dur_sec": 47, "apv_pct": 159.67},
+        "YT_OTHER_PAGE": {"views": 1, "engaged_views": 1, "avg_dur_sec": 27, "apv_pct": 90.31}
+      }
+    },
+    {
+      "video_id": "I2CObD_qokw",
+      "published_at": "2025-07-02T14:26:01Z",
+      "duration": "PT24S",
+      "category_id": "25",
+      "default_language": "hi",
+      "default_audio_language": null,
+      "tag_count": 11,
+      "title": "21 Deaths From Heart Attack! Karnataka Hassan",
+      "data_api": {"views": 1033, "likes": 7, "comments": 0},
+      "analytics": {"views": 1033, "engaged_views": 299, "engaged_rate_pct": 28.94, "estimated_minutes_watched": 88, "avg_view_duration_sec": 15, "avg_view_percentage": 62.94, "likes": 7, "comments": 0, "shares": 0, "subscribers_gained": 0},
+      "traffic_sources": {
+        "SHORTS": {"views": 1017, "engaged_views": 292, "avg_dur_sec": 14, "apv_pct": 62.45},
+        "YT_CHANNEL": {"views": 6, "engaged_views": 2, "avg_dur_sec": 21, "apv_pct": 90.83},
+        "YT_OTHER_PAGE": {"views": 5, "engaged_views": 3, "avg_dur_sec": 21, "apv_pct": 90.74},
+        "YT_SEARCH": {"views": 3, "engaged_views": 1, "avg_dur_sec": 6, "apv_pct": 28.33},
+        "EXT_URL": {"views": 2, "engaged_views": 1, "avg_dur_sec": 25, "apv_pct": 104.17}
+      }
+    },
+    {
+      "video_id": "2yKrf-hESeA",
+      "published_at": "2025-07-02T06:49:49Z",
+      "duration": "PT34S",
+      "category_id": "25",
+      "default_language": "en",
+      "default_audio_language": null,
+      "tag_count": 15,
+      "title": "Air India Flight Falls 900 Feet!",
+      "data_api": {"views": 996, "likes": 11, "comments": 0},
+      "analytics": {"views": 996, "engaged_views": 533, "engaged_rate_pct": 53.51, "estimated_minutes_watched": 219, "avg_view_duration_sec": 23, "avg_view_percentage": 68.65, "likes": 11, "comments": 1, "shares": 2, "subscribers_gained": 3},
+      "traffic_sources": {
+        "SHORTS": {"views": 590, "engaged_views": 287, "avg_dur_sec": 20, "apv_pct": 58.99},
+        "YT_SEARCH": {"views": 353, "engaged_views": 208, "avg_dur_sec": 28, "apv_pct": 83.11},
+        "EXT_URL": {"views": 24, "engaged_views": 18, "avg_dur_sec": 23, "apv_pct": 67.95},
+        "YT_OTHER_PAGE": {"views": 20, "engaged_views": 13, "avg_dur_sec": 21, "apv_pct": 62.42},
+        "YT_CHANNEL": {"views": 6, "engaged_views": 4, "avg_dur_sec": 19, "apv_pct": 57.54},
+        "SUBSCRIBER": {"views": 3, "engaged_views": 3, "avg_dur_sec": 16, "apv_pct": 48.89}
+      }
+    },
+    {
+      "video_id": "sJBwleJYeL0",
+      "published_at": "2025-07-01T07:28:10Z",
+      "duration": "PT9S",
+      "category_id": "25",
+      "default_language": "hi",
+      "default_audio_language": null,
+      "tag_count": 10,
+      "title": "50 Lakh का सच! Dhirendra Shastri - Akhilesh",
+      "data_api": {"views": 955, "likes": 7, "comments": 0},
+      "analytics": {"views": 955, "engaged_views": 336, "engaged_rate_pct": 35.18, "estimated_minutes_watched": 89, "avg_view_duration_sec": 13, "avg_view_percentage": 90.63, "likes": 7, "comments": 0, "shares": 0, "subscribers_gained": 0},
+      "traffic_sources": {
+        "SHORTS": {"views": 914, "engaged_views": 321, "avg_dur_sec": 13, "apv_pct": 90.31},
+        "YT_CHANNEL": {"views": 15, "engaged_views": 5, "avg_dur_sec": 17, "apv_pct": 123.77},
+        "YT_SEARCH": {"views": 11, "engaged_views": 2, "avg_dur_sec": 11, "apv_pct": 92.5},
+        "EXT_URL": {"views": 7, "engaged_views": 5, "avg_dur_sec": 12, "apv_pct": 81.16},
+        "YT_OTHER_PAGE": {"views": 5, "engaged_views": 3, "avg_dur_sec": 13, "apv_pct": 87.89},
+        "SHORTS_CONTENT_LINKS": {"views": 3, "engaged_views": 0, "avg_dur_sec": 0, "apv_pct": 0.0}
+      }
+    },
+    {
+      "video_id": "JeK-VAA5xVQ",
+      "published_at": "2025-06-30T16:14:40Z",
+      "duration": "PT17S",
+      "category_id": "25",
+      "default_language": "en",
+      "default_audio_language": null,
+      "tag_count": 13,
+      "title": "Ukraine पर Russia का अब तक का सबसे बड़ा हमला?",
+      "data_api": {"views": 443, "likes": 6, "comments": 0},
+      "analytics": {"views": 443, "engaged_views": 39, "engaged_rate_pct": 8.8, "estimated_minutes_watched": 20, "avg_view_duration_sec": 19, "avg_view_percentage": 113.63, "likes": 6, "comments": 0, "shares": 0, "subscribers_gained": 0},
+      "traffic_sources": {
+        "SHORTS": {"views": 429, "engaged_views": 35, "avg_dur_sec": 19, "apv_pct": 115.6},
+        "YT_CHANNEL": {"views": 6, "engaged_views": 1, "avg_dur_sec": 37, "apv_pct": 222.35},
+        "YT_SEARCH": {"views": 6, "engaged_views": 1, "avg_dur_sec": 11, "apv_pct": 70.0},
+        "YT_OTHER_PAGE": {"views": 2, "engaged_views": 2, "avg_dur_sec": 7, "apv_pct": 46.57}
+      }
+    },
+    {
+      "video_id": "9-zddmZi6yI",
+      "published_at": "2025-06-29T11:15:12Z",
+      "duration": "PT14S",
+      "category_id": "25",
+      "default_language": "en",
+      "default_audio_language": null,
+      "tag_count": 12,
+      "title": "3 मौतें, 50 घायल | Jagannath Yatra 2025",
+      "data_api": {"views": 1882, "likes": 135, "comments": 1},
+      "analytics": {"views": 1882, "engaged_views": 504, "engaged_rate_pct": 26.78, "estimated_minutes_watched": 248, "avg_view_duration_sec": 26, "avg_view_percentage": 142.16, "likes": 135, "comments": 1, "shares": 0, "subscribers_gained": 4},
+      "traffic_sources": {
+        "SHORTS": {"views": 1746, "engaged_views": 457, "avg_dur_sec": 24, "apv_pct": 130.87},
+        "YT_SEARCH": {"views": 86, "engaged_views": 27, "avg_dur_sec": 14, "apv_pct": 73.96},
+        "YT_CHANNEL": {"views": 27, "engaged_views": 8, "avg_dur_sec": 203, "apv_pct": 1144.5},
+        "YT_OTHER_PAGE": {"views": 20, "engaged_views": 9, "avg_dur_sec": 22, "apv_pct": 118.22},
+        "EXT_URL": {"views": 2, "engaged_views": 2, "avg_dur_sec": 11, "apv_pct": 60.53},
+        "SOUND_PAGE": {"views": 1, "engaged_views": 1, "avg_dur_sec": 4, "apv_pct": 21.05}
+      }
+    },
+    {
+      "video_id": "sMnxTm1ZbD4",
+      "published_at": "2025-06-28T19:09:11Z",
+      "duration": "PT20S",
+      "category_id": "25",
+      "default_language": "en",
+      "default_audio_language": null,
+      "tag_count": 16,
+      "title": "Piyush Goyal's Meet with Exporters | Global Update",
+      "data_api": {"views": 778, "likes": 7, "comments": 0},
+      "analytics": {"views": 778, "engaged_views": 172, "engaged_rate_pct": 22.11, "estimated_minutes_watched": 73, "avg_view_duration_sec": 19, "avg_view_percentage": 96.37, "likes": 7, "comments": 0, "shares": 1, "subscribers_gained": 1},
+      "traffic_sources": {
+        "SHORTS": {"views": 736, "engaged_views": 158, "avg_dur_sec": 19, "apv_pct": 98.34},
+        "YT_SEARCH": {"views": 26, "engaged_views": 7, "avg_dur_sec": 10, "apv_pct": 50.82},
+        "YT_CHANNEL": {"views": 11, "engaged_views": 3, "avg_dur_sec": 29, "apv_pct": 149.5},
+        "YT_OTHER_PAGE": {"views": 5, "engaged_views": 4, "avg_dur_sec": 11, "apv_pct": 58.17}
+      }
+    },
+    {
+      "video_id": "jOlSsNwWPZ8",
+      "published_at": "2025-06-27T15:56:05Z",
+      "duration": "PT15S",
+      "category_id": "25",
+      "default_language": "en",
+      "default_audio_language": null,
+      "tag_count": 8,
+      "title": "Vijay Mallya Back in Podcasts? | Daily Buzz",
+      "data_api": {"views": 2093, "likes": 16, "comments": 0},
+      "analytics": {"views": 2093, "engaged_views": 519, "engaged_rate_pct": 24.8, "estimated_minutes_watched": 152, "avg_view_duration_sec": 12, "avg_view_percentage": 86.04, "likes": 16, "comments": 0, "shares": 0, "subscribers_gained": 1},
+      "traffic_sources": {
+        "SHORTS": {"views": 1973, "engaged_views": 474, "avg_dur_sec": 12, "apv_pct": 84.68},
+        "YT_SEARCH": {"views": 74, "engaged_views": 26, "avg_dur_sec": 12, "apv_pct": 83.8},
+        "YT_OTHER_PAGE": {"views": 28, "engaged_views": 12, "avg_dur_sec": 17, "apv_pct": 117.57},
+        "YT_CHANNEL": {"views": 17, "engaged_views": 6, "avg_dur_sec": 22, "apv_pct": 152.0},
+        "SUBSCRIBER": {"views": 1, "engaged_views": 1, "avg_dur_sec": 1, "apv_pct": 12.0}
+      }
+    },
+    {
+      "video_id": "NFRudsLAius",
+      "published_at": "2025-06-27T07:35:33Z",
+      "duration": "PT40S",
+      "category_id": "22",
+      "default_language": "en",
+      "default_audio_language": null,
+      "tag_count": 15,
+      "title": "Rashmika + Dhanush = ब्लॉकबस्टर? Kubera First Look!",
+      "data_api": {"views": 362, "likes": 11, "comments": 0},
+      "analytics": {"views": 362, "engaged_views": 70, "engaged_rate_pct": 19.34, "estimated_minutes_watched": 124, "avg_view_duration_sec": 102, "avg_view_percentage": 256.31, "likes": 11, "comments": 0, "shares": 0, "subscribers_gained": 0},
+      "traffic_sources": {
+        "SHORTS": {"views": 327, "engaged_views": 60, "avg_dur_sec": 83, "apv_pct": 208.88},
+        "YT_SEARCH": {"views": 20, "engaged_views": 2, "avg_dur_sec": 27, "apv_pct": 68.0},
+        "YT_CHANNEL": {"views": 13, "engaged_views": 6, "avg_dur_sec": 345, "apv_pct": 863.01},
+        "SUBSCRIBER": {"views": 1, "engaged_views": 1, "avg_dur_sec": 33, "apv_pct": 82.5},
+        "YT_OTHER_PAGE": {"views": 1, "engaged_views": 1, "avg_dur_sec": 4, "apv_pct": 11.89}
+      }
+    },
+    {
+      "video_id": "3fj0HR6G2P8",
+      "published_at": "2025-06-26T08:11:45Z",
+      "duration": "PT48S",
+      "category_id": "25",
+      "default_language": "en",
+      "default_audio_language": null,
+      "tag_count": 13,
+      "title": "Delhi's AI Roads | Rath Yatra 2025 | ISS space | oil spike | Amazon’s investment | Yashasvi cricket",
+      "data_api": {"views": 316, "likes": 8, "comments": 0},
+      "analytics": {"views": 316, "engaged_views": 136, "engaged_rate_pct": 43.04, "estimated_minutes_watched": 131, "avg_view_duration_sec": 55, "avg_view_percentage": 116.42, "likes": 8, "comments": 0, "shares": 0, "subscribers_gained": 0},
+      "traffic_sources": {
+        "SHORTS": {"views": 287, "engaged_views": 122, "avg_dur_sec": 45, "apv_pct": 95.27},
+        "YT_CHANNEL": {"views": 14, "engaged_views": 5, "avg_dur_sec": 365, "apv_pct": 761.01},
+        "YT_SEARCH": {"views": 7, "engaged_views": 3, "avg_dur_sec": 27, "apv_pct": 58.13},
+        "YT_OTHER_PAGE": {"views": 5, "engaged_views": 3, "avg_dur_sec": 28, "apv_pct": 58.61},
+        "SUBSCRIBER": {"views": 2, "engaged_views": 2, "avg_dur_sec": 11, "apv_pct": 23.54},
+        "PLAYLIST": {"views": 1, "engaged_views": 1, "avg_dur_sec": 4, "apv_pct": 8.33}
+      }
+    },
+    {
+      "video_id": "DLXo_IC-SsM",
+      "published_at": "2025-06-24T14:17:03Z",
+      "duration": "PT38S",
+      "category_id": "22",
+      "default_language": "hi",
+      "default_audio_language": null,
+      "tag_count": 23,
+      "title": "US ने ईरान के Nuclear Sites पर हमला किया | Operation Midnight Hammer",
+      "data_api": {"views": 1470, "likes": 19, "comments": 0},
+      "analytics": {"views": 1470, "engaged_views": 503, "engaged_rate_pct": 34.22, "estimated_minutes_watched": 325, "avg_view_duration_sec": 36, "avg_view_percentage": 94.98, "likes": 19, "comments": 0, "shares": 0, "subscribers_gained": 0},
+      "traffic_sources": {
+        "SHORTS": {"views": 1421, "engaged_views": 482, "avg_dur_sec": 36, "apv_pct": 96.77},
+        "YT_SEARCH": {"views": 21, "engaged_views": 8, "avg_dur_sec": 24, "apv_pct": 64.9},
+        "YT_CHANNEL": {"views": 18, "engaged_views": 11, "avg_dur_sec": 17, "apv_pct": 44.82},
+        "YT_OTHER_PAGE": {"views": 10, "engaged_views": 2, "avg_dur_sec": 23, "apv_pct": 61.15}
+      }
+    },
+    {
+      "video_id": "6rirIndexYc",
+      "published_at": "2025-06-24T13:26:58Z",
+      "duration": "PT42S",
+      "category_id": "25",
+      "default_language": "hi",
+      "default_audio_language": null,
+      "tag_count": 11,
+      "title": "ईरान–इज़राइल युद्ध 2025 | 60 सेकंड में जानिए अब क्या हो रहा है|",
+      "data_api": {"views": 1171, "likes": 15, "comments": 0},
+      "analytics": {"views": 1171, "engaged_views": 534, "engaged_rate_pct": 45.6, "estimated_minutes_watched": 342, "avg_view_duration_sec": 37, "avg_view_percentage": 88.4, "likes": 15, "comments": 0, "shares": 0, "subscribers_gained": 1},
+      "traffic_sources": {
+        "SHORTS": {"views": 1118, "engaged_views": 515, "avg_dur_sec": 38, "apv_pct": 90.93},
+        "YT_OTHER_PAGE": {"views": 23, "engaged_views": 2, "avg_dur_sec": 6, "apv_pct": 15.36},
+        "YT_CHANNEL": {"views": 17, "engaged_views": 11, "avg_dur_sec": 9, "apv_pct": 22.53},
+        "YT_SEARCH": {"views": 11, "engaged_views": 5, "avg_dur_sec": 8, "apv_pct": 19.58},
+        "SUBSCRIBER": {"views": 1, "engaged_views": 1, "avg_dur_sec": 1, "apv_pct": 2.38},
+        "EXT_URL": {"views": 1, "engaged_views": 0, "avg_dur_sec": 0, "apv_pct": 0.0}
+      }
+    },
+    {
+      "video_id": "4bDS_3UbcuU",
+      "published_at": "2025-06-23T18:15:01Z",
+      "duration": "PT26S",
+      "category_id": "25",
+      "default_language": "hi",
+      "default_audio_language": "hi",
+      "tag_count": 23,
+      "title": "Ahmedabad Plane Crash | 280 जानें एक मिनट में चली गईं | Flight AI 171 की त्रासदी",
+      "data_api": {"views": 2668, "likes": 21, "comments": 0},
+      "analytics": {"views": 2668, "engaged_views": 1002, "engaged_rate_pct": 37.56, "estimated_minutes_watched": 381, "avg_view_duration_sec": 21, "avg_view_percentage": 80.02, "likes": 21, "comments": 1, "shares": 0, "subscribers_gained": 2},
+      "traffic_sources": {
+        "SHORTS": {"views": 1431, "engaged_views": 500, "avg_dur_sec": 25, "apv_pct": 94.76},
+        "YT_SEARCH": {"views": 1156, "engaged_views": 467, "avg_dur_sec": 16, "apv_pct": 64.7},
+        "YT_CHANNEL": {"views": 45, "engaged_views": 23, "avg_dur_sec": 22, "apv_pct": 85.43},
+        "YT_OTHER_PAGE": {"views": 34, "engaged_views": 10, "avg_dur_sec": 12, "apv_pct": 46.99},
+        "SUBSCRIBER": {"views": 2, "engaged_views": 2, "avg_dur_sec": 0, "apv_pct": 3.46}
+      }
+    }
+  ]
+}

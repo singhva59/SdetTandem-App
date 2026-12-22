@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "metrics": {
+    "channel_id": "trendinshortsdaily",
+    "project_id": "20261220_sunny-kaushal-chor-nikal-ke-bhaga-2-bts",
+    "title_length": 57,
+    "category_id": "27",
+    "total_duration_sec": 34.43,
+    "caption_word_count": 79,
+    "scene_count": 8,
+    "thumbnail_size": [
+      1080,
+      1920
+    ],
+    "qa_frame_count": 6
+  }
+}

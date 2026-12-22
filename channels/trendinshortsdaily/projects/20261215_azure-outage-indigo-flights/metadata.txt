@@ -1,0 +1,22 @@
+TITLE:
+Ek Cloud Glitch Aur 287 IndiGo Flights Cancel! | Azure Outage Explained
+
+DESCRIPTION:
+IndiGo flights kyu cancel hui aur Azure cloud outage kaise hua — ek faulty Microsoft Azure update ne IndiGo ka check-in aur boarding pass system band kar diya, jisse 287 flights cancel aur 51,000+ passengers affect hue.
+
+Hack nahi—Microsoft ke server update crash ke baad airport counters midnight mein offline ho gaye aur airlines ko manual paper check-in chalana pada.
+
+👇 Kya airlines ke paas offline check-in backup hona mandatory hona chahiye?
+
+#IndiGo #MicrosoftAzure #TechNews
+
+TAGS:
+IndiGo flight cancelled, IndiGo flight cancel kyu hui, Microsoft Azure outage India, IndiGo server down reason, cloud outage flight delay, IndiGo check in system down, Azure outage explained Hindi, airline cloud dependency India
+
+PINNED COMMENT:
+Agar ek cloud update 287 flights rok sakta hai, toh kya har airport counter par offline backup system mandatory hona chahiye? 👇
+
+PRIVACY: scheduled
+CONTAINS_SYNTHETIC_MEDIA: true
+CATEGORY_ID: 27
+LANGUAGE: hi

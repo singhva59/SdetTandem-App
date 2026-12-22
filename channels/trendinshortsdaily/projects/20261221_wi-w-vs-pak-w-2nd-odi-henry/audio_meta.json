@@ -1,0 +1,57 @@
+{
+  "engine_used": "bulbul:v4-flash",
+  "voice": "shubh_enhi_companion+sanchita_enhi_companion",
+  "total_duration_sec": 31.168,
+  "master_audio_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261221_wi-w-vs-pak-w-2nd-odi-henry/audio/master_audio.m4a",
+  "captions_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261221_wi-w-vs-pak-w-2nd-odi-henry/captions.json",
+  "scene_timings": [
+    {
+      "scene_index": 0,
+      "start_sec": 0.0,
+      "duration_sec": 3.507,
+      "speech_duration_sec": 3.417
+    },
+    {
+      "scene_index": 1,
+      "start_sec": 3.507,
+      "duration_sec": 4.655,
+      "speech_duration_sec": 4.565
+    },
+    {
+      "scene_index": 2,
+      "start_sec": 8.163,
+      "duration_sec": 3.763,
+      "speech_duration_sec": 3.673
+    },
+    {
+      "scene_index": 3,
+      "start_sec": 11.926,
+      "duration_sec": 3.688,
+      "speech_duration_sec": 3.598
+    },
+    {
+      "scene_index": 4,
+      "start_sec": 15.614,
+      "duration_sec": 2.727,
+      "speech_duration_sec": 2.637
+    },
+    {
+      "scene_index": 5,
+      "start_sec": 18.341,
+      "duration_sec": 3.704,
+      "speech_duration_sec": 3.614
+    },
+    {
+      "scene_index": 6,
+      "start_sec": 22.045,
+      "duration_sec": 4.211,
+      "speech_duration_sec": 4.121
+    },
+    {
+      "scene_index": 7,
+      "start_sec": 26.256,
+      "duration_sec": 4.912,
+      "speech_duration_sec": 4.912
+    }
+  ]
+}

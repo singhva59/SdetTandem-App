@@ -1,0 +1,57 @@
+{
+  "engine_used": "bulbul:v4-flash",
+  "voice": "shubh_enhi_ads+sanchita_enhi_companion",
+  "total_duration_sec": 30.218,
+  "master_audio_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsloop/projects/20261219_sonamarg-snowfall-rescue-chains/audio/master_audio.m4a",
+  "captions_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsloop/projects/20261219_sonamarg-snowfall-rescue-chains/captions.json",
+  "scene_timings": [
+    {
+      "scene_index": 0,
+      "start_sec": 0.0,
+      "duration_sec": 3.32,
+      "speech_duration_sec": 3.23
+    },
+    {
+      "scene_index": 1,
+      "start_sec": 3.32,
+      "duration_sec": 4.737,
+      "speech_duration_sec": 4.647
+    },
+    {
+      "scene_index": 2,
+      "start_sec": 8.057,
+      "duration_sec": 3.373,
+      "speech_duration_sec": 3.283
+    },
+    {
+      "scene_index": 3,
+      "start_sec": 11.43,
+      "duration_sec": 3.943,
+      "speech_duration_sec": 3.853
+    },
+    {
+      "scene_index": 4,
+      "start_sec": 15.373,
+      "duration_sec": 2.523,
+      "speech_duration_sec": 2.433
+    },
+    {
+      "scene_index": 5,
+      "start_sec": 17.896,
+      "duration_sec": 4.214,
+      "speech_duration_sec": 4.124
+    },
+    {
+      "scene_index": 6,
+      "start_sec": 22.11,
+      "duration_sec": 2.594,
+      "speech_duration_sec": 2.504
+    },
+    {
+      "scene_index": 7,
+      "start_sec": 24.704,
+      "duration_sec": 5.515,
+      "speech_duration_sec": 5.515
+    }
+  ]
+}

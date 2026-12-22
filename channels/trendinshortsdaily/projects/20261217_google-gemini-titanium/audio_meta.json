@@ -1,0 +1,57 @@
+{
+  "engine_used": "bulbul:v4-flash",
+  "voice": "shubh_enhi_ads+sanchita_enhi_companion",
+  "total_duration_sec": 26.049,
+  "master_audio_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261217_google-gemini-titanium/audio/master_audio.m4a",
+  "captions_path": "/home/runner/work/shorts-pipeline/shorts-pipeline/channels/trendinshortsdaily/projects/20261217_google-gemini-titanium/captions.json",
+  "scene_timings": [
+    {
+      "scene_index": 0,
+      "start_sec": 0.0,
+      "duration_sec": 3.982,
+      "speech_duration_sec": 3.892
+    },
+    {
+      "scene_index": 1,
+      "start_sec": 3.982,
+      "duration_sec": 5.668,
+      "speech_duration_sec": 5.578
+    },
+    {
+      "scene_index": 2,
+      "start_sec": 9.65,
+      "duration_sec": 2.126,
+      "speech_duration_sec": 2.036
+    },
+    {
+      "scene_index": 3,
+      "start_sec": 11.776,
+      "duration_sec": 4.911,
+      "speech_duration_sec": 4.821
+    },
+    {
+      "scene_index": 4,
+      "start_sec": 16.687,
+      "duration_sec": 1.111,
+      "speech_duration_sec": 1.021
+    },
+    {
+      "scene_index": 5,
+      "start_sec": 17.798,
+      "duration_sec": 2.906,
+      "speech_duration_sec": 2.817
+    },
+    {
+      "scene_index": 6,
+      "start_sec": 20.705,
+      "duration_sec": 1.871,
+      "speech_duration_sec": 1.78
+    },
+    {
+      "scene_index": 7,
+      "start_sec": 22.575,
+      "duration_sec": 3.473,
+      "speech_duration_sec": 3.473
+    }
+  ]
+}

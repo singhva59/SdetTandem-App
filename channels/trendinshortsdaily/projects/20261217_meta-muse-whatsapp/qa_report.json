@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "metrics": {
+    "channel_id": "trendinshortsdaily",
+    "project_id": "20261217_meta-muse-whatsapp",
+    "title_length": 21,
+    "category_id": "27",
+    "total_duration_sec": 25.599,
+    "caption_word_count": 53,
+    "scene_count": 8,
+    "thumbnail_size": [
+      1080,
+      1920
+    ],
+    "qa_frame_count": 6
+  }
+}

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shorts-pipeline"
+version = "0.1.0"
+requires-python = ">=3.9"
+dependencies = [
+    "edge-tts>=7.4.2",
+    "httpx",
+    "Pillow",
+    "PyYAML",
+]
+
+[project.optional-dependencies]
+full = [
+    "google-genai",
+    "pydantic>=2",
+    "feedparser",
+    "googlenewsdecoder>=0.1.7",
+    "selectolax<1.0",
+    "google-api-python-client",
+    "google-auth",
+    "google-auth-oauthlib",
+]
+dev = [
+    "pytest>=7.4",
+]
+
+[tool.setuptools.packages.find]
+include = ["src*"]

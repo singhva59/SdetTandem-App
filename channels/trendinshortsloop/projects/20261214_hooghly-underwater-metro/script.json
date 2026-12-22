@@ -1,0 +1,132 @@
+{
+  "hook_kicker": "TRENDING TWIST",
+  "hook_line_1": "",
+  "hook_line_2": "",
+  "bottom_pill": "",
+  "thumbnail_headline": "Metro Tunnel Under a Flowing River?!",
+  "youtube_title": "How India Built Metro Tunnel UNDER a Flowing River?! 🤯",
+  "youtube_description": "A Metro train crosses 520 meters UNDER the flowing Hooghly river in 45 seconds—13 meters below the riverbed! 🚇🌊\n\nSee the hidden Earth Pressure Balance (EPB) TBM engineering and water-swelling hydrophilic gaskets that keep every drop of river water out.\n\n👇 Would you ride through an underwater river tunnel?\n\n#KolkataMetro #HooghlyTunnel #Engineering #IndiaTech #Shorts #YouTubeShorts",
+  "tags": [
+    "Kolkata underwater metro",
+    "Hooghly river tunnel",
+    "how underwater metro tunnel is built",
+    "TBM tunnel boring machine",
+    "India mega engineering",
+    "how trains cross under river",
+    "hydrophilic gasket tunnel",
+    "India engineering marvel",
+    "Hindi engineering shorts",
+    "Hinglish shorts",
+    "TrendingShortsLoop",
+    "YouTube Shorts India"
+  ],
+  "pinned_comment": "Wait—would you trust a 275mm concrete ring 13m below a flowing river or feel nervous on the 45-second crossing? 👇",
+  "archetype": {
+    "id": "curiosity_loop",
+    "accent_hex": "#12B5CB"
+  },
+  "story": {
+    "cluster_id": "20261214_hooghly_underwater_metro",
+    "category": "science",
+    "headline": "How Kolkata Metro twin tunnels were bored 13m under the Hooghly River",
+    "sources": [
+      "PIB India",
+      "Kolkata Metro Rail",
+      "Afcons / Railway Technology"
+    ]
+  },
+  "scenes": [
+    {
+      "speaker": "curious",
+      "narration": "Wait! बहती नदी के नीचे metro की सुरंग बिना पानी भरे कैसे खोदते हैं?",
+      "caption_en": "Wait! How do they dig a Metro tunnel under a river?",
+      "visual_mode": "local_image",
+      "local_asset": "tun_01.jpg",
+      "visual_query": "Rohan amazed on river ferry pointing at flowing Hooghly river water",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "curious",
+      "narration": "नदी सुखाए बिना सारा पानी अंदर नहीं आएगा?",
+      "caption_en": "Won't the flowing river flood everything inside?",
+      "visual_mode": "local_image",
+      "local_asset": "tun_02.jpg",
+      "visual_query": "Cutaway diagram of deep river water pressing down on riverbed soil",
+      "motion_effect": "zoom_out"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "यही तो Kolkata की Hooghly नदी के 13 meter नीचे का genius twist है!",
+      "caption_en": "Here's the genius twist 13m below the Hooghly river!",
+      "visual_mode": "local_image",
+      "local_asset": "tun_03.jpg",
+      "visual_query": "Aanya confident cutaway glowing Metro tunnel 13m below flowing river",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "Normal खुदाई करते तो पानी की pressure से पूरी tunnel बह जाती,",
+      "caption_en": "Normal digging would collapse under water pressure,",
+      "visual_mode": "local_image",
+      "local_asset": "tun_04.jpg",
+      "visual_query": "Dramatic underground cutaway showing cracks and rushing water force",
+      "motion_effect": "pan_right"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "इसलिए engineers ने दो giant TBM machines भेजीं!",
+      "caption_en": "so engineers sent in two giant TBM machines!",
+      "visual_mode": "local_image",
+      "local_asset": "tun_05.jpg",
+      "visual_query": "Massive cylindrical Tunnel Boring Machine cutterhead glowing deep underground",
+      "motion_effect": "pan_left"
+    },
+    {
+      "speaker": "curious",
+      "narration": "पर मिट्टी खोदते वक्त ऊपर से पानी कैसे रुका?",
+      "caption_en": "Wait, how did they block water while digging?",
+      "visual_mode": "local_image",
+      "local_asset": "tun_06.jpg",
+      "visual_query": "Rohan curious leaning forward inspecting mini cutaway model of shield",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "Machine आगे खुदाई करती है और मिट्टी के pressure से ही नदी को ऊपर थामे रखती है!",
+      "caption_en": "Its shield balances earth pressure to hold the river back!",
+      "visual_mode": "local_image",
+      "local_asset": "tun_07.jpg",
+      "visual_query": "Cutaway shield head balancing upward earth force against river weight",
+      "motion_effect": "zoom_out"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "पीछे 275 mm की concrete rings लगती हैं और special gaskets पानी छूते ही फूलकर हर crack सील कर देते हैं!",
+      "caption_en": "Concrete rings lock in, and gaskets swell shut on contact!",
+      "visual_mode": "local_image",
+      "local_asset": "tun_08.jpg",
+      "visual_query": "Close up interlocking tunnel concrete segments and glowing waterproof gasket seal",
+      "motion_effect": "pan_right"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "सिर्फ 66 दिनों में तैयार ये 520 meter tunnel आप 45 seconds में पार कर लेते हैं—",
+      "caption_en": "Built in 66 days, you cross 520m in 45 seconds—",
+      "visual_mode": "local_image",
+      "local_asset": "tun_09.jpg",
+      "visual_query": "Sleek glowing green Metro train speeding inside blue underwater tunnel",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "curious",
+      "narration": "और फिर भी लोग सोचते हैं कि...",
+      "caption_en": "yet people still wonder...",
+      "visual_mode": "local_image",
+      "local_asset": "tun_10.jpg",
+      "visual_query": "Rohan smiling inside fast underwater Metro window looking at glowing water",
+      "motion_effect": "zoom_out"
+    }
+  ],
+  "channel_id": "trendinshortsloop",
+  "channel_handle": "@trendinshortsloop"
+}

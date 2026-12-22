@@ -1,0 +1,19 @@
+trends:
+  india_daily: "https://trends.google.com/trending/rss?geo=IN&hours=24"
+
+feeds:
+  - name: "Google News India Top"
+    url: "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en"
+    category: "india"
+    authority: 4
+    is_google_news: true
+  - name: "Google News India Entertainment"
+    url: "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=en-IN&gl=IN&ceid=IN:en"
+    category: "entertainment"
+    authority: 5
+    is_google_news: true
+  - name: "Google News India Business"
+    url: "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-IN&gl=IN&ceid=IN:en"
+    category: "economy"
+    authority: 5
+    is_google_news: true

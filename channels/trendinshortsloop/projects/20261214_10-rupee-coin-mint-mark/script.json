@@ -1,0 +1,132 @@
+{
+  "hook_kicker": "TRENDING TWIST",
+  "hook_line_1": "",
+  "hook_line_2": "",
+  "bottom_pill": "",
+  "thumbnail_headline": "Apne ₹10 Coin Ka Secret Mark Dekho!",
+  "category_id": "27",
+  "youtube_title": "Apne ₹10 Coin Ke Neeche Ye Secret Mark Dekho! 🪙😱 #shorts #shortsfeed",
+  "youtube_description": "Apne ₹10 Coin Ke Neeche Ye Secret Mark Dekho! 🪙😱 #shorts #shortsfeed\n\nक्या आपने कभी सोचा है कि ₹1, ₹2, ₹5 या ₹10 के सिक्के पर साल के ठीक नीचे छोटा सा diamond, star, dot या खाली जगह क्यों होती है? ये कोई defect नहीं बल्कि भारत की चार सरकारी mints का पहचान code है!\n\n♦ Diamond = Mumbai Mint (1829)\n★ Star = Hyderabad Mint (1903)\n• Dot = Noida Mint (1988, सबसे नई)\n⬜ Blank = Kolkata Mint (1757, सबसे पुरानी)\n\n👇 अपनी जेब से अभी एक coin निकालकर check करो और comment में अपना city लिखो!\n\n#indiancoin #10rupeecoin #mintmark #indiafacts #shorts #shortsfeed",
+  "tags": [
+    "10 rupee coin mint mark",
+    "indian coin mint mark meaning hindi",
+    "sikke par nishan ka matlab",
+    "diamond star dot on indian coins",
+    "mumbai hyderabad noida kolkata mint",
+    "10 rs coin mint mark identification in hindi",
+    "सिक्के पर साल के नीचे निशान",
+    "sikko ke mint mark diamond star dot",
+    "10 rupee coin value mint mark",
+    "how to identify real indian coin",
+    "spmcil india government mint",
+    "coin mint mark kaise pehchane"
+  ],
+  "pinned_comment": "Abhi jeb se ek coin nikalo aur check karo ♦ Diamond (Mumbai), ★ Star (Hyderabad), • Dot (Noida) ya Blank (Kolkata)? Apna city comment mein likho! 🪙👇",
+  "archetype": {
+    "id": "everyday_paradox_banter",
+    "accent_hex": "#12B5CB"
+  },
+  "story": {
+    "cluster_id": "20261214_10_rupee_coin_mint_mark",
+    "category": "india",
+    "headline": "What the tiny diamond, star, dot, or blank space below the year on Indian coins means",
+    "sources": [
+      "SPMCIL India Government Mints",
+      "RBI Coinage Guide"
+    ]
+  },
+  "scenes": [
+    {
+      "speaker": "explainer",
+      "narration": "अपनी जेब से 10 रुपये का सिक्का निकालो—साल के नीचे ये छोटा सा dot या star नकली नहीं, एक secret code है!",
+      "caption_en": "Grab a ₹10 coin—that tiny mark is a secret code!",
+      "visual_mode": "local_image",
+      "local_asset": "coin_01.jpg",
+      "visual_query": "Sunlit Indian chai tapri Aanya holding glowing bi-metallic coin up",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "curious",
+      "narration": "Wait! मतलब बिना mark वाला coin असली नहीं होता?",
+      "caption_en": "Wait, is a coin without any mark fake?!",
+      "visual_mode": "local_image",
+      "local_asset": "coin_02.jpg",
+      "visual_query": "Rohan shocked squinting through magnifying glass at blank coin",
+      "motion_effect": "zoom_out"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "नहीं, यही तो 99 percent लोग गलत समझते हैं!",
+      "caption_en": "No! That's the exact myth 99% people believe!",
+      "visual_mode": "local_image",
+      "local_asset": "coin_03.jpg",
+      "visual_query": "Aanya smiling confident at sunlit wooden chai table",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "ये निशान बताता है कि आपका सिक्का भारत की कौन-सी चार सरकारी mints में बना है!",
+      "caption_en": "That tiny symbol reveals which of India's 4 mints made it!",
+      "visual_mode": "local_image",
+      "local_asset": "coin_04.jpg",
+      "visual_query": "Stylized golden India map with four glowing factory light beacons",
+      "motion_effect": "pan_right"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "अगर साल के नीचे solid diamond है, तो वो Mumbai में ढला है;",
+      "caption_en": "Solid diamond under the year? Minted in Mumbai;",
+      "visual_mode": "local_image",
+      "local_asset": "coin_05.jpg",
+      "visual_query": "Macro illustration coin rim with glowing diamond symbol coastal Mumbai skyline",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "Five-pointed star दिखे, तो वो Hyderabad mint से आया है;",
+      "caption_en": "Five-pointed star? It came straight from Hyderabad!",
+      "visual_mode": "local_image",
+      "local_asset": "coin_06.jpg",
+      "visual_query": "Macro illustration coin rim with glowing five-pointed star symbol Charminar backdrop",
+      "motion_effect": "pan_left"
+    },
+    {
+      "speaker": "curious",
+      "narration": "अच्छा! और मेरे वाले पर तो सिर्फ एक round dot बना है?",
+      "caption_en": "Wait, mine just has a single round dot?",
+      "visual_mode": "local_image",
+      "local_asset": "coin_07.jpg",
+      "visual_query": "Rohan curious holding coin showing round dot beneath date",
+      "motion_effect": "zoom_in"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "वो Noida mint है—भारत की सबसे नई, उन्नीस सौ अट्ठासी वाली mint!",
+      "caption_en": "That's Noida—India's newest mint from 1988!",
+      "visual_mode": "local_image",
+      "local_asset": "coin_08.jpg",
+      "visual_query": "Modern sparkling automated coin press with glowing round dot emblem",
+      "motion_effect": "zoom_out"
+    },
+    {
+      "speaker": "explainer",
+      "narration": "और अगर जगह बिल्कुल खाली हो, तो वो 1757 की सबसे पुरानी Kolkata mint है!",
+      "caption_en": "And totally blank? That's Kolkata, India's oldest 1757 mint!",
+      "visual_mode": "local_image",
+      "local_asset": "coin_09.jpg",
+      "visual_query": "Heritage 1757 Kolkata riverfront mint glowing blank space below year",
+      "motion_effect": "pan_right"
+    },
+    {
+      "speaker": "curious",
+      "narration": "अभी check करके comment में अपना city लिखो, और दोस्त से भी बोलो—",
+      "caption_en": "Check your coin & comment your city right now!",
+      "visual_mode": "local_image",
+      "local_asset": "coin_10.jpg",
+      "visual_query": "Rohan grinning holding shiny coins toward camera sunlit chai tapri",
+      "motion_effect": "zoom_in"
+    }
+  ],
+  "channel_id": "trendinshortsloop",
+  "channel_handle": "@trendinshortsloop"
+}

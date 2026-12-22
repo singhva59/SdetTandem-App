@@ -1,0 +1,51 @@
+{
+  "channel_id": "trendinshortsdaily",
+  "video_file": "UPI Is Free Yet Beats the World - 16 Billion Secret.mp4",
+  "thumbnail_file": "thumbnail.jpg",
+  "youtube_title": "How FREE UPI Beat the World?! 16 Billion/Month 🤯",
+  "youtube_description": "Zero fee, 16 BILLION+ transactions/month & 6,000+ payments every second! ⚡\n\nFrom chai & street vendors to UPI Lite offline taps—see why 7 countries (France, Singapore, UAE, Sri Lanka, Mauritius, Nepal & Bhutan) now run India's UPI.\n\n👇 Will cash go 100% digital soon?\n\n#UPI #DigitalIndia #FintechIndia #IndiaTech #Shorts #YouTubeShorts",
+  "tags": [
+    "UPI",
+    "UPI India",
+    "UPI 16 billion transactions",
+    "why UPI is free",
+    "how UPI works",
+    "UPI business model",
+    "NPCI",
+    "UPI Lite",
+    "UPI Lite offline",
+    "UPI international",
+    "UPI in France",
+    "UPI in UAE",
+    "UPI in Singapore",
+    "UPI global countries",
+    "Digital India",
+    "Fintech India",
+    "India tech news",
+    "Hindi tech shorts",
+    "Hinglish shorts",
+    "cash vs UPI",
+    "YouTube Shorts India",
+    "trending tech India"
+  ],
+  "category_id": "25",
+  "default_language": "hi",
+  "contains_synthetic_media": true,
+  "privacy_status": "public",
+  "source_label": "NPCI / PIB India",
+  "format": "2-character-qa-paradox",
+  "voices": [
+    "sarvam:bulbul:v3:rohan",
+    "sarvam:bulbul:v3:simran"
+  ],
+  "story": {
+    "cluster_id": "sample_upi_qa_paradox",
+    "category": "tech",
+    "headline": "India's UPI crosses 16 billion monthly transactions",
+    "canonical_url": "",
+    "sources": [
+      "NPCI",
+      "PIB India"
+    ]
+  }
+}
