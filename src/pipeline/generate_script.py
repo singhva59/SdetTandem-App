@@ -528,6 +528,7 @@ def _hint_suffix(
     words_max: int,
     target_scenes: int,
     language_mode: str = "hinglish",
+    narration_mode: str = "dialogue",
 ) -> str:
     if not errors:
         return ""
@@ -546,11 +547,16 @@ def _hint_suffix(
             "Hindi words in Devanagari, English nouns in Latin; youtube_title and pinned_comment purely "
             "English/Roman (NO Devanagari); caption_en English only; no markdown **, URLs, placeholders, or repeated/near-duplicate lines."
         )
+    speaker_hint = (
+        "every scene MUST use speaker='explainer' (solo narration)"
+        if narration_mode == "solo"
+        else "speakers must strictly alternate starting with curious"
+    )
     return (
         f"\n\nPREVIOUS ATTEMPTS FAILED VALIDATION:\n{bullets}\n"
         f"Fix ALL of these failures: write {words_min}-{words_max} total narration words (aim ~{words_mid}) "
         f"across exactly {target_scenes} scenes at {per_scene_lo}-{per_scene_hi} words per scene, "
-        f"count scene by scene before returning; speakers must strictly alternate starting with curious; "
+        f"count scene by scene before returning; {speaker_hint}; "
         f"{language_tail}"
     )
 
@@ -564,6 +570,7 @@ def _generate_json_with_hints(
     target_scenes: int = 8,
     max_attempts: int = 3,
     language_mode: str = "hinglish",
+    narration_mode: str = "dialogue",
 ) -> GeneratedScript:
     """Call `call_fn(full_prompt) -> payload` with cumulative validation hints (Shortube-style)."""
     errors: list[str] = []
@@ -574,7 +581,12 @@ def _generate_json_with_hints(
                 call_fn(
                     prompt
                     + _hint_suffix(
-                        errors, words_min, words_max, target_scenes, language_mode=language_mode
+                        errors,
+                        words_min,
+                        words_max,
+                        target_scenes,
+                        language_mode=language_mode,
+                        narration_mode=narration_mode,
                     )
                 )
             )
@@ -654,11 +666,19 @@ def generate_script_with_groq(
     words_max: int = 78,
     target_scenes: int = 8,
     language_mode: str = "hinglish",
+    narration_mode: str = "dialogue",
 ) -> GeneratedScript:
     """OpenAI-compatible Groq chat call (Shortube-style provider adapter)."""
     model = resolve_model("script", "groq", ch_cfg=ch_cfg, override=model)
     system = (
-        "Output strictly valid JSON only, matching the required schema. "
+        "Output strictly valid JSON only matching this exact top-level object structure (ALL keys required):\n"
+        '{"slug": "lowercase-hyphen-slug", "thumbnail_headline": "2-4 WORDS", '
+        '"youtube_title": "<=95 chars English/Roman", "youtube_description": "20-1200 chars", '
+        '"tags": ["tag1", "tag2", "tag3", "tag4", "tag5"], "pinned_comment": "English question", '
+        '"archetype_id": "signal_vs_noise", "category_id": "27", "story_category": "ai", '
+        '"story_headline": "source headline", "scenes": [{"speaker": "explainer", '
+        '"narration": "spoken line", "caption_en": "English subtitle", '
+        '"visual_query": "9:16 illustration prompt", "motion_effect": "zoom_in"}]}\n'
         f"Count narration words scene by scene before returning: exactly {target_scenes} scenes, "
         f"total {words_min}-{words_max} words. "
         "Use only facts present in the user-provided source text; never invent numbers, names, dates, or rules."
@@ -677,8 +697,8 @@ def generate_script_with_groq(
                     {"role": "system", "content": system},
                     {"role": "user", "content": full_prompt},
                 ],
-                "temperature": 0.4,
-                "max_tokens": 4096,
+                "temperature": 0.3,
+                "max_tokens": 2048,
                 "response_format": {"type": "json_object"},
             },
             timeout=60.0,
@@ -695,6 +715,7 @@ def generate_script_with_groq(
         words_max=words_max,
         target_scenes=target_scenes,
         language_mode=language_mode,
+        narration_mode=narration_mode,
     )
 
 
@@ -902,6 +923,7 @@ def generate_script_for_topic(
                         words_max=int(ch_cfg.get("channel", {}).get("target_words_max", 78)),
                         target_scenes=int(ch_cfg.get("channel", {}).get("target_scenes", 8)),
                         language_mode=eff_language_mode,
+                        narration_mode=eff_narration_mode,
                     )
                 except Exception as exc:
                     groq_err = exc
