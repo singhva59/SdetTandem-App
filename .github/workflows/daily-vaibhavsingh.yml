@@ -151,7 +151,7 @@ jobs:
             --channel vaibhavsingh \
             --stage script \
             --privacy "${{ steps.cfg.outputs.privacy }}" \
-            --max-topic-attempts 8 \
+            --max-topic-attempts 12 \
             --llm-provider "${{ steps.cfg.outputs.llm_provider }}" \
             ${{ steps.cfg.outputs.extra_flags }}
 

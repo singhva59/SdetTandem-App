@@ -10,7 +10,7 @@ channel:
   narration_mode: "solo"
   use_hook_banner: true
   target_words_min: 55
-  target_words_max: 82
+  target_words_max: 92
   target_scenes: 8
   max_tags: 15
   default_tags:
@@ -41,7 +41,7 @@ channel:
     right_px: 150
   rubric:
     target_duration_min: 22
-    target_duration_max: 35
+    target_duration_max: 38
     script_arc: "0-2s: a surprising AI shift or concrete consequence; next: how the model, tool, or feature actually works with verified facts; final: why it matters to a builder or everyday user in India."
     visual_beat_sec: 1.8
     max_title_chars: 95
