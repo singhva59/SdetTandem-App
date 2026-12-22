@@ -143,5 +143,5 @@ archetypes:
 
 models:
   groq:
-    script: "llama-3.3-70b-versatile"
-    review: "llama-3.3-70b-versatile"
+    script: "openai/gpt-oss-20b"
+    review: "openai/gpt-oss-20b"
