@@ -122,7 +122,7 @@ export const CaptionOverlay: React.FC<CaptionOverlayProps> = ({ captions, accent
         position: 'absolute',
         left: 60,
         right: 150,
-        top: 1110,
+        top: 1235,
         height: 200,
         display: 'flex',
         alignItems: 'center',

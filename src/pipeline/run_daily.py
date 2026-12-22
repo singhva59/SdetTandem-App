@@ -642,6 +642,41 @@ def run_daily_stage(
                 mock_ai=mock_ai,
             )
         candidates = payload.get("candidates") or []
+        evergreen_path = base_ctx.channel_dir / "evergreen_topics.yaml"
+        if evergreen_path.exists() and not topic_override.strip():
+            try:
+                eg_data = yaml.safe_load(evergreen_path.read_text(encoding="utf-8")) or {}
+                used_headlines: set[str] = set()
+                if base_ctx.history_path.exists():
+                    for item in json.loads(base_ctx.history_path.read_text(encoding="utf-8")) or []:
+                        if isinstance(item, dict) and item.get("headline"):
+                            used_headlines.add(str(item["headline"]).strip().casefold())
+                for eg in eg_data.get("topics") or []:
+                    hl = str((eg or {}).get("headline") or "").strip()
+                    sm = str((eg or {}).get("summary") or "").strip()
+                    if not hl or not sm or hl.casefold() in used_headlines:
+                        continue
+                    candidates.append(
+                        {
+                            "cluster_id": f"evergreen-{len(candidates)}",
+                            "headline": hl,
+                            "summary": sm,
+                            "category": str(eg.get("category") or "ai"),
+                            "sources": ["Evergreen AI Guide"],
+                            "url": "",
+                            "canonical_url": "",
+                            "url_hash": "",
+                            "is_google_news": False,
+                            "base_score": 10.0,
+                            "final_score": 10.0,
+                            "evergreen": True,
+                        }
+                    )
+                payload["candidates"] = candidates
+                payload["candidate_count"] = len(candidates)
+                cand_out.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
+            except Exception as exc:
+                print(f"[WARN] Could not append evergreen topics: {exc}")
         if not candidates:
             raise RuntimeError("No eligible trending candidates found for today.")
         _save_daily_state(

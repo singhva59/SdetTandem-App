@@ -304,14 +304,33 @@ def fetch_article_context(url: str, *, timeout: float = 8.0, max_chars: int = 60
         if resp.status_code >= 400 or "html" not in resp.headers.get("content-type", "").lower():
             return ""
         raw = re.sub(r"<!--.*?-->", " ", resp.text, flags=re.DOTALL)
-        raw = re.sub(
-            r"<(script|style|noscript|nav|header|footer|aside|form|button|svg|menu)[^>]*>.*?</\1>",
-            " ",
-            raw,
-            flags=re.IGNORECASE | re.DOTALL,
-        )
-        text = html.unescape(re.sub(r"<[^>]+>", " ", raw))
-        text = re.sub(r"\s+", " ", text).strip()
+        # Prefer semantic <article> or <main> body to cut nav/header/sidebar boilerplate.
+        scoped = ""
+        for tag in ("article", "main"):
+            blocks = re.findall(rf"<{tag}[^>]*>(.*?)</{tag}>", raw, flags=re.IGNORECASE | re.DOTALL)
+            if blocks:
+                candidate = max(blocks, key=len)
+                cleaned_cand = re.sub(
+                    r"<(script|style|noscript|nav|header|footer|aside|form|button|svg|menu)[^>]*>.*?</\1>",
+                    " ",
+                    candidate,
+                    flags=re.IGNORECASE | re.DOTALL,
+                )
+                plain_cand = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", cleaned_cand))).strip()
+                if len(plain_cand) >= 400:
+                    scoped = plain_cand
+                    break
+        if scoped:
+            text = scoped
+        else:
+            raw = re.sub(
+                r"<(script|style|noscript|nav|header|footer|aside|form|button|svg|menu)[^>]*>.*?</\1>",
+                " ",
+                raw,
+                flags=re.IGNORECASE | re.DOTALL,
+            )
+            text = html.unescape(re.sub(r"<[^>]+>", " ", raw))
+            text = re.sub(r"\s+", " ", text).strip()
         if len(text) < 250 and _BOT_CHALLENGE_RE.search(text):
             return ""
         text = _BOILERPLATE_PHRASE_RE.sub(" ", text)
@@ -614,9 +633,13 @@ def _generate_json_with_hints(
             raise
         except Exception as exc:
             last_exc = exc
-            errors.append(str(exc))
-            print(f"[SCRIPT] Attempt {_attempt + 1}/{max_attempts} failed validation: {str(exc)[:220]}")
-            if "429" in str(exc) and _attempt < max_attempts - 1:
+            err_txt = str(exc)
+            errors.append(err_txt)
+            print(f"[SCRIPT] Attempt {_attempt + 1}/{max_attempts} failed validation: {err_txt[:220]}")
+            # Daily quota exhaustion will not recover on retry—fail over immediately.
+            if any(tok in err_txt for tok in ("GenerateRequestsPerDay", "per day limit exceeded", "exceeded your current quota")):
+                raise
+            if "429" in err_txt and _attempt < max_attempts - 1:
                 # Groq free tier is 8000 TPM/model: wait out a full per-minute window.
                 time.sleep(65)
     assert last_exc is not None
@@ -1033,10 +1056,23 @@ def generate_script_for_topic(
         if missing_ht:
             desc_out = f"{desc_out}\n{' '.join(missing_ht)}".strip()
 
+    hook_kicker = ""
+    hook_line_1 = ""
+    hook_line_2 = ""
+    if bool(channel_sec.get("use_hook_banner", False)):
+        hook_kicker = str(channel_sec.get("tagline") or "").strip().upper()
+        words = [w for w in parsed.thumbnail_headline.strip().split() if w]
+        if len(words) >= 2:
+            mid = max(1, (len(words) + 1) // 2)
+            hook_line_1 = " ".join(words[:mid]).upper()
+            hook_line_2 = " ".join(words[mid:]).upper()
+        elif words:
+            hook_line_1 = words[0].upper()
+
     return {
-        "hook_kicker": "",
-        "hook_line_1": "",
-        "hook_line_2": "",
+        "hook_kicker": hook_kicker,
+        "hook_line_1": hook_line_1,
+        "hook_line_2": hook_line_2,
         "bottom_pill": "",
         "thumbnail_headline": parsed.thumbnail_headline.strip(),
         "category_id": "27" if parsed.category_id not in ("24", "1", "25", "27") else parsed.category_id,

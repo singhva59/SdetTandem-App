@@ -8,6 +8,7 @@ channel:
   language_mode: "hinglish"
   description_language: "english"
   narration_mode: "solo"
+  use_hook_banner: true
   target_words_min: 55
   target_words_max: 82
   target_scenes: 8
