@@ -140,3 +140,8 @@ archetypes:
   - id: "how_ai_works"
     description: "Explain one surprising AI mechanism or concept using a crisp everyday analogy."
     accent_hex: "#A78BFA"
+
+models:
+  groq:
+    script: "llama-3.3-70b-versatile"
+    review: "llama-3.3-70b-versatile"

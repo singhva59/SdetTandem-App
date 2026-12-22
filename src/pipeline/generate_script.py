@@ -66,10 +66,13 @@ class GeneratedScript(BaseModel):
         "everyday_paradox_banter",
         "curiosity_loop",
         "myth_vs_mechanism",
+        "ai_tool_breakdown",
+        "benchmark_reality_check",
+        "how_ai_works",
     ] = "signal_vs_noise"
     category_id: str = "27"
     story_category: Literal[
-        "tech", "economy", "policy", "india", "science", "money", "viral", "world"
+        "ai", "tech", "economy", "policy", "india", "science", "money", "viral", "world"
     ] = "tech"
     story_headline: str = Field(min_length=8, max_length=180)
     scenes: list[GeneratedScene] = Field(min_length=7, max_length=11)
