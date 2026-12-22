@@ -222,8 +222,10 @@ def run_channel_auth(
         )
 
     selected_profile = choose_chrome_profile(profiles, chrome_profile)
-    browser_name = "chrome-custom"
-    webbrowser.register(browser_name, None, instance=ChromeProfileBrowser(selected_profile), preferred=True)
+    browser_name: str | None = None
+    if _chrome_binary_available() or shutil.which("open"):
+        browser_name = "chrome-custom"
+        webbrowser.register(browser_name, None, instance=ChromeProfileBrowser(selected_profile), preferred=True)
 
     flow = InstalledAppFlow.from_client_secrets_file(str(client_path), scopes=target_scopes)
     # Google's oauthlib raises if granted scope order/subset varies unless relaxed.
