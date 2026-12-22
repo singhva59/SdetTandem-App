@@ -14,5 +14,5 @@
 - **Art Direction:** Topic-adaptive `9:16` (`1080×1920`) sleek 2D editorial illustrations and clean conceptual diagrams. Vary color palettes, lighting, and framing per story.
 - **Zero Text in Art:** Never ask image models to render text, numbers, logos, or UI labels.
 - **QA Gates (Hard-Enforced):** Source-grounded `script_qa.json` must pass (`score >= 80`, exact source quotes, matching `script_sha256`) **and** programmatic QA must pass before any live upload.
-- **Packaging:** Dual-intent Roman Hinglish + English AI entity title (`<=95` chars, no `#shorts` clutter in title), `category_id: "27"` (Education), answer-first 2-line description + `2–3` hashtags, `5–8` search tags, bold `9:16` thumbnail.
+- **Packaging:** Dual-intent Roman Hinglish + English AI entity title (`<=95` chars, no `#shorts` clutter in title), `category_id: "27"` (Education), **English-only** answer-first 2-line description + debate question + 5–8 relevant hashtags (NO Devanagari), `12–15` related search tags, bold `9:16` thumbnail.
 - **Automation:** GitHub Actions (`.github/workflows/daily-vaibhavsingh.yml`), scheduled daily (`16:30 IST` build → `20:00 IST` release).

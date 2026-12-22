@@ -6,10 +6,27 @@ channel:
   category_id: "27"
   default_language: "hi"
   language_mode: "hinglish"
+  description_language: "english"
   narration_mode: "solo"
   target_words_min: 55
   target_words_max: 82
   target_scenes: 8
+  max_tags: 15
+  default_tags:
+    - "AI"
+    - "Artificial Intelligence"
+    - "AI News"
+    - "Tech News"
+    - "AI Agents"
+    - "India Tech"
+    - "Future Tech"
+    - "Shorts"
+  default_hashtags:
+    - "#AI"
+    - "#ArtificialIntelligence"
+    - "#AINews"
+    - "#TechNews"
+    - "#Shorts"
   video:
     width: 1080
     height: 1920

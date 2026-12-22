@@ -56,7 +56,7 @@ class GeneratedScript(BaseModel):
     thumbnail_headline: str = Field(min_length=3, max_length=36)
     youtube_title: str = Field(min_length=10, max_length=95)
     youtube_description: str = Field(min_length=20, max_length=1200)
-    tags: list[str] = Field(min_length=5, max_length=8)
+    tags: list[str] = Field(min_length=5, max_length=18)
     pinned_comment: str = Field(min_length=10, max_length=280)
     archetype_id: Literal[
         "impact_explainer",
@@ -243,6 +243,10 @@ def validate_script_for_channel(
                 issues.append(f"Scene {idx} narration contains Devanagari in English mode.")
             if re.search(r"[\u0900-\u097F]", scene.caption_en):
                 issues.append(f"Scene {idx} caption_en contains Devanagari in English mode.")
+
+    if str(channel_cfg.get("description_language") or "").strip().lower() == "english":
+        if re.search(r"[\u0900-\u097F]", parsed.youtube_description):
+            issues.append("youtube_description must be English only (NO Devanagari).")
 
     # Pre-TTS duration estimate (~156 wpm) so over-length scripts fail before TTS quota is spent.
     rubric = channel_cfg.get("rubric") or {}
@@ -439,14 +443,26 @@ def build_script_prompt(
         title_rule = (
             "5. `youtube_title`: dual-intent Roman Hinglish + English entity title <= 90 chars using ONLY Latin/ASCII characters (NO Devanagari in `youtube_title`, NO `#shorts`, NO markdown `*`/`**`).\n"
         )
-        description_rule = (
-            "7. `youtube_description`: answer-first 2-line Hinglish explanation + 1 debate question + 2-3 relevant hashtags.\n"
-        )
+    if mode == "hinglish":
+        desc_lang = str(channel_sec.get("description_language") or "").strip().lower()
+        if desc_lang == "english":
+            description_rule = (
+                "7. `youtube_description`: answer-first 2-line ENGLISH-ONLY explanation (NO Devanagari/Hindi script!) "
+                "+ 1 short English debate question + 5-8 relevant hashtags (e.g. #AI #TechNews #Shorts).\n"
+            )
+            verify_language_line = (
+                "- `caption_en` is English only; Hindi narration words are in Devanagari; `youtube_title`, "
+                "`youtube_description`, and `pinned_comment` contain NO Devanagari; no markdown `*`/`**` anywhere.\n"
+            )
+        else:
+            description_rule = (
+                "7. `youtube_description`: answer-first 2-line Hinglish explanation + 1 debate question + 2-3 relevant hashtags.\n"
+            )
+            verify_language_line = (
+                "- `caption_en` is English only; Hindi narration words are in Devanagari; `youtube_title` and "
+                "`pinned_comment` contain NO Devanagari; no markdown `*`/`**` anywhere.\n"
+            )
         pinned_rule = "1 short English-only debate question (NO Hindi/Devanagari)."
-        verify_language_line = (
-            "- `caption_en` is English only; Hindi narration words are in Devanagari; `youtube_title` and "
-            "`pinned_comment` contain NO Devanagari; no markdown `*`/`**` anywhere.\n"
-        )
 
     connectors_hint = (
         "('but', 'then', 'so', 'that's why', 'and here's the twist')"
@@ -508,7 +524,7 @@ def build_script_prompt(
         f"{title_rule}"
         "6. `thumbnail_headline`: 2-4 bold plain words ONLY (NO markdown `*` or `**`!).\n"
         f"{description_rule}"
-        f"8. `category_id`: '27'. `archetype_id` MUST be one of {archetype_ids or ['signal_vs_noise']}. `story_category` MUST be one of {voice_cats or ['tech', 'india']}. `tags`: 5-8 search tags. `pinned_comment`: {pinned_rule}\n"
+        f"8. `category_id`: '27'. `archetype_id` MUST be one of {archetype_ids or ['signal_vs_noise']}. `story_category` MUST be one of {voice_cats or ['tech', 'india']}. `tags`: {'12-15 highly relevant search tags (mix of exact story entities + broad AI/tech keywords)' if int(channel_sec.get('max_tags', 8)) > 8 else '5-8 search tags'}. `pinned_comment`: {pinned_rule}\n"
         f"{feedback_block}{verify_block}"
     )
 
@@ -997,6 +1013,26 @@ def generate_script_for_topic(
     ]
     audited_scenes = audit_acronyms_for_tts(raw_scenes, pmap)
 
+    channel_sec = ch_cfg.get("channel") or {}
+    max_tags = int(channel_sec.get("max_tags", 8))
+    default_tags = [str(t).strip() for t in (channel_sec.get("default_tags") or []) if str(t).strip()]
+    merged_tags: list[str] = []
+    seen_tags: set[str] = set()
+    for t in [*(t.strip() for t in parsed.tags if t.strip()), *default_tags]:
+        key = t.casefold()
+        if key not in seen_tags:
+            seen_tags.add(key)
+            merged_tags.append(t)
+        if len(merged_tags) >= max_tags:
+            break
+
+    desc_out = parsed.youtube_description.strip()
+    default_hashtags = [str(h).strip() for h in (channel_sec.get("default_hashtags") or []) if str(h).strip()]
+    if default_hashtags:
+        missing_ht = [h for h in default_hashtags if h.casefold() not in desc_out.casefold()]
+        if missing_ht:
+            desc_out = f"{desc_out}\n{' '.join(missing_ht)}".strip()
+
     return {
         "hook_kicker": "",
         "hook_line_1": "",
@@ -1005,8 +1041,8 @@ def generate_script_for_topic(
         "thumbnail_headline": parsed.thumbnail_headline.strip(),
         "category_id": "27" if parsed.category_id not in ("24", "1", "25", "27") else parsed.category_id,
         "youtube_title": parsed.youtube_title,
-        "youtube_description": parsed.youtube_description.strip(),
-        "tags": [t.strip() for t in parsed.tags if t.strip()][:8],
+        "youtube_description": desc_out,
+        "tags": merged_tags,
         "pinned_comment": parsed.pinned_comment.strip(),
         "archetype": {
             "id": eff_archetype,
