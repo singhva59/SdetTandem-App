@@ -670,6 +670,11 @@ def run_daily_stage(
                 if language_mode.strip() and not mock_ai:
                     gen_kwargs["language_mode"] = language_mode.strip()
                 script, script_qa = _generate_reviewed_script(base_ctx, topic, **gen_kwargs)
+                if not mock_ai and privacy != "dry_run" and script_qa.get("passed") is not True:
+                    raise RuntimeError(
+                        f"Source-grounded script content QA did not pass "
+                        f"(score={script_qa.get('score')}): {script_qa.get('errors', [])[:2]}"
+                    )
                 proj_id = project.strip() or f"{date_prefix}_{script['story']['slug']}"
                 proj_ctx = ChannelContext.from_id(channel_id, project=proj_id)
                 if proj_ctx.work_dir.exists() and not force and not project:

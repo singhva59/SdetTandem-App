@@ -137,6 +137,7 @@ jobs:
           PYTHONPATH=. python -m src.pipeline.run_daily \
             --channel trendinshortsloop \
             --stage script \
+            --privacy "${{ steps.cfg.outputs.privacy }}" \
             --llm-provider "${{ steps.cfg.outputs.llm_provider }}" \
             ${{ steps.cfg.outputs.extra_flags }}
 
