@@ -61,7 +61,7 @@ on:
         type: boolean
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: daily-vaibhavsingh
@@ -200,6 +200,17 @@ jobs:
             channels/vaibhavsingh/projects/*/vision_qa.json
             channels/vaibhavsingh/projects/*/metadata.json
             channels/vaibhavsingh/projects/*/publish_result.json
+
+      - name: Persist deduplication history (single-author)
+        if: success() && (github.event_name == 'schedule' || inputs.publish_mode != 'dry_run')
+        run: |
+          git config user.name "Vaibhav Singh"
+          git config user.email "vaibhav59official@gmail.com"
+          git add channels/vaibhavsingh/state/published_history.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(vaibhavsingh): record published topic [skip ci]"
+            git push
+          fi
 
       - name: Notify
         if: always()
