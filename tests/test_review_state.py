@@ -9,6 +9,7 @@ from src.pipeline.context import ChannelContext
 from src.pipeline.publish_youtube import upload_short
 from src.pipeline.review_state import REVIEW_STAGES, record_review_decision, verify_publish_approvals
 from src.pipeline.run_project import prepare_gate5, run_gate5
+from src.pipeline.script_quality import script_fingerprint
 
 
 def _reviewable_project(root: Path) -> ChannelContext:
@@ -58,6 +59,17 @@ def _reviewable_project(root: Path) -> ChannelContext:
     for path, content in files.items():
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding="utf-8")
+    script_data = json.loads(ctx.script_path.read_text(encoding="utf-8"))
+    ctx.script_qa_path.write_text(
+        json.dumps(
+            {
+                "passed": True,
+                "score": 90,
+                "script_sha256": script_fingerprint(script_data),
+            }
+        ),
+        encoding="utf-8",
+    )
     channel_dir.mkdir(parents=True, exist_ok=True)
     ctx.channel_cfg_path.write_text(
         "channel:\n  id: trendinshortsloop\n  handle: '@trendinshortsloop'\n  category_id: '27'\n  default_language: hi\n",
