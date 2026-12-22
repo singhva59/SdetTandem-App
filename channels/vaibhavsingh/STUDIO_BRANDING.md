@@ -12,7 +12,7 @@ Welcome to Vaibhav Singh — AI Explained in 30 Seconds!
 
 Daily Hinglish Shorts breaking down the biggest AI launches, agents, LLMs, coding tools, chips, and how AI actually works — zero hype, verified sources, English captions.
 
-New Short every evening at 8:00 PM IST.
+New Short every evening at 5:00 PM IST.
 Subscribe to stay ahead of the AI wave!
 ```
 

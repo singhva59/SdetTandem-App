@@ -2,8 +2,8 @@ name: Daily Short — @VaibhavSingh-i9n
 
 on:
   schedule:
-    # 16:30 IST (11:00 UTC): build AI Hinglish Short and publish scheduled for 20:00 IST release
-    - cron: "0 11 * * *"
+    # 13:30 IST (08:00 UTC): build AI Hinglish Short and publish scheduled for 17:00 IST (5 PM) release
+    - cron: "0 8 * * *"
   workflow_dispatch:
     inputs:
       publish_mode:
@@ -178,13 +178,13 @@ jobs:
       - name: Stage 6 — Run Programmatic & Vision QA
         run: PYTHONPATH=. python -m src.pipeline.run_daily --channel vaibhavsingh --stage qa ${{ steps.cfg.outputs.extra_flags }}
 
-      - name: Stage 7 — Publish / schedule (20:00 IST) & notify
+      - name: Stage 7 — Publish / schedule (17:00 IST) & notify
         run: |
           PYTHONPATH=. python -m src.pipeline.run_daily \
             --channel vaibhavsingh \
             --stage publish \
             --privacy "${{ steps.cfg.outputs.privacy }}" \
-            --publish-at-ist 20:00 \
+            --publish-at-ist 17:00 \
             ${{ steps.cfg.outputs.extra_flags }}
 
       - name: Upload QA frames and metadata artifacts
