@@ -29,21 +29,21 @@ on:
       llm_provider:
         description: "Script LLM provider"
         required: true
-        default: "gemini"
+        default: "auto"
         type: choice
         options:
-          - gemini
           - auto
+          - gemini
           - cloudflare
           - groq
       image_provider:
         description: "Scene illustration provider"
         required: true
-        default: "gemini"
+        default: "auto"
         type: choice
         options:
-          - gemini
           - auto
+          - gemini
           - cloudflare
       tts_provider:
         description: "TTS voice provider (sarvam auto-falls back to edge-tts if key missing/quota hit)"
@@ -102,8 +102,8 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "schedule" ]; then
             echo "privacy=scheduled" >> "$GITHUB_OUTPUT"
-            echo "llm_provider=gemini" >> "$GITHUB_OUTPUT"
-            echo "image_provider=gemini" >> "$GITHUB_OUTPUT"
+            echo "llm_provider=auto" >> "$GITHUB_OUTPUT"
+            echo "image_provider=auto" >> "$GITHUB_OUTPUT"
             echo "tts_provider=sarvam" >> "$GITHUB_OUTPUT"
             echo "extra_flags=--auto-scheduled --allow-next-day" >> "$GITHUB_OUTPUT"
           else
