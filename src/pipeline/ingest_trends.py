@@ -73,6 +73,19 @@ CHANNEL_TREND_PROFILES: dict[str, dict[str, Any]] = {
         "keywords": LOOP_BOOST_KEYWORDS,
         "base_categories": {"science", "viral", "india", "world", "money", "tech"},
     },
+    "vaibhavsingh": {
+        "keywords": {
+            "ai", "llm", "gpt", "openai", "gemini", "claude", "anthropic", "meta",
+            "llama", "deepseek", "mistral", "groq", "nvidia", "gpu", "npu", "tpu",
+            "chip", "agent", "agents", "agentic", "model", "models", "reasoning",
+            "benchmark", "open", "weights", "multimodal", "voice", "video", "sora",
+            "veo", "copilot", "cursor", "coding", "robot", "robotics", "automation",
+            "artificial", "intelligence", "neural", "transformer", "rag", "mcp",
+            "api", "startup", "google", "microsoft", "apple", "tesla", "india",
+            "cyber", "privacy", "data", "cloud", "quantum", "tech", "software",
+        },
+        "base_categories": {"ai", "tech", "science", "economy"},
+    },
 }
 
 

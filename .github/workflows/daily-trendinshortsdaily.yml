@@ -133,7 +133,12 @@ jobs:
             ${{ steps.cfg.outputs.extra_flags }}
 
       - name: Stage 3 — Synthesize Sarvam TTS audio
-        run: PYTHONPATH=. python -m src.pipeline.run_daily --channel trendinshortsdaily --stage tts ${{ steps.cfg.outputs.extra_flags }}
+        run: |
+          PYTHONPATH=. python -m src.pipeline.run_daily \
+            --channel trendinshortsdaily \
+            --stage tts \
+            --privacy "${{ steps.cfg.outputs.privacy }}" \
+            ${{ steps.cfg.outputs.extra_flags }}
 
       - name: Stage 4 — Generate 2D Metro Tech visuals
         run: |

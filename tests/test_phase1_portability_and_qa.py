@@ -199,3 +199,47 @@ def test_gate5_auto_scheduled_refuses_when_qa_fails(tmp_path: Path, monkeypatch)
         raise AssertionError("Expected SystemExit when QA fails under --auto-scheduled")
     except SystemExit as exc:
         assert "Refusing auto-scheduled upload" in str(exc)
+
+
+def test_gate5_refuses_when_script_qa_missing_failed_or_stale(tmp_path: Path) -> None:
+    import pytest
+
+    from src.pipeline.run_project import run_gate5
+    from src.pipeline.script_quality import script_fingerprint
+
+    ctx = _write_valid_project(tmp_path)
+    (ctx.work_dir / "renders" / "short_remotion_test.mp4").write_bytes(b"mp4")
+    Image.new("RGB", (1080, 1920), (1, 2, 3)).save(ctx.qa_frames_dir / "f1.jpg", "JPEG")
+    Image.new("RGB", (1080, 1920), (4, 5, 6)).save(ctx.qa_frames_dir / "f2.jpg", "JPEG")
+
+    with pytest.raises(RuntimeError, match="missing source-grounded script_qa.json"):
+        run_gate5(ctx, privacy="scheduled")
+
+    script = json.loads(ctx.script_path.read_text(encoding="utf-8"))
+    ctx.script_qa_path.write_text(
+        json.dumps(
+            {
+                "passed": False,
+                "score": 20,
+                "accepted_fallback": True,
+                "errors": ["Below 80"],
+                "script_sha256": script_fingerprint(script),
+            }
+        ),
+        encoding="utf-8",
+    )
+    with pytest.raises(RuntimeError, match="script content QA did not pass"):
+        run_gate5(ctx, privacy="scheduled")
+
+    ctx.script_qa_path.write_text(
+        json.dumps(
+            {
+                "passed": True,
+                "score": 90,
+                "script_sha256": "stale-hash",
+            }
+        ),
+        encoding="utf-8",
+    )
+    with pytest.raises(RuntimeError, match="script changed after source-grounded content QA"):
+        run_gate5(ctx, privacy="scheduled")

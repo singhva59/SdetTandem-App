@@ -1,0 +1,18 @@
+# Channel Guide — `vaibhavsingh` (`@VaibhavSingh-i9n`)
+
+> Extends [AGENTS.md](../../AGENTS.md) and [SHORTS_PLAYBOOK.md](../../SHORTS_PLAYBOOK.md) with `vaibhavsingh`-specific settings.
+
+## 1. Channel Identity & Niche ("AI Explained in Hinglish")
+- **Handle:** `@VaibhavSingh-i9n` (`UCXhvJYLoXNOz3BmyNc-sg2A`)
+- **Promise:** Turn daily AI releases, agents, model breakthroughs, chips, and practical tools into crisp `22–35s` Hinglish explainers grounded in verified sources.
+- **Safety Exclusions:** Acute tragedies/obituaries, unverified rumors/leaks with no hard facts, miracle cures, live scorecards, and pure celebrity gossip.
+- **Narration Mode:** **`solo`** (single continuous story narrated by **Vaibhav**, `explainer`, `#38BDF8`) — no filler Q&A banter, natural spoken connectors, strong concrete payoff.
+- **Language Mode:** **`hinglish`** (Hindi in Devanagari + natural English AI/tech terms; clean English titles/comments/captions).
+- **Voice:** **Sarvam AI `bulbul:v4-flash` (`48000 Hz`, `shubh_enhi_companion`)** with automatic `edge-tts` fallback (`hi-IN-MadhurNeural`), mastered at `-14 LUFS / -1.0 dBTP` with ducked BGM.
+
+## 2. Visual World & Packaging
+- **Art Direction:** Topic-adaptive `9:16` (`1080×1920`) sleek 2D editorial illustrations and clean conceptual diagrams. Vary color palettes, lighting, and framing per story.
+- **Zero Text in Art:** Never ask image models to render text, numbers, logos, or UI labels.
+- **QA Gates (Hard-Enforced):** Source-grounded `script_qa.json` must pass (`score >= 80`, exact source quotes, matching `script_sha256`) **and** programmatic QA must pass before any live upload.
+- **Packaging:** Dual-intent Roman Hinglish + English AI entity title (`<=95` chars, no `#shorts` clutter in title), `category_id: "27"` (Education), answer-first 2-line description + `2–3` hashtags, `5–8` search tags, bold `9:16` thumbnail.
+- **Automation:** GitHub Actions (`.github/workflows/daily-vaibhavsingh.yml`), scheduled daily (`16:30 IST` build → `20:00 IST` release).

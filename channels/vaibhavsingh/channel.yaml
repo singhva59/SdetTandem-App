@@ -1,0 +1,142 @@
+channel:
+  id: "vaibhavsingh"
+  handle: "@VaibhavSingh-i9n"
+  youtube_channel_id: "UCXhvJYLoXNOz3BmyNc-sg2A"
+  tagline: "AI SIMPLIFIED"
+  category_id: "27"
+  default_language: "hi"
+  language_mode: "hinglish"
+  narration_mode: "solo"
+  target_words_min: 62
+  target_words_max: 82
+  target_scenes: 8
+  video:
+    width: 1080
+    height: 1920
+    fps: 30
+    max_video_bitrate_kbps: 3500
+    audio_bitrate_kbps: 192
+  safe_zone:
+    top_px: 210
+    bottom_px: 580
+    left_px: 60
+    right_px: 150
+  rubric:
+    target_duration_min: 22
+    target_duration_max: 35
+    script_arc: "0-2s: a surprising AI shift or concrete consequence; next: how the model, tool, or feature actually works with verified facts; final: why it matters to a builder or everyday user in India."
+    visual_beat_sec: 1.8
+    max_title_chars: 95
+    loop_ending: false
+    lead_character_style: "topic-adaptive sleek 2D editorial illustration or clean futuristic visual diagram matching the AI story's real concept, workflow, and mood; vary color palette, lighting, framing, and characters naturally per topic (no fixed studio desk or mandatory hosts)"
+
+voices:
+  ai:
+    voice: "hi-IN-MadhurNeural"
+    rate: "+8%"
+    pitch: "+0Hz"
+  tech:
+    voice: "hi-IN-MadhurNeural"
+    rate: "+8%"
+    pitch: "+0Hz"
+  science:
+    voice: "hi-IN-SwaraNeural"
+    rate: "+6%"
+    pitch: "+0Hz"
+  economy:
+    voice: "en-IN-PrabhatNeural"
+    rate: "+9%"
+    pitch: "+0Hz"
+  india:
+    voice: "en-IN-NeerjaExpressiveNeural"
+    rate: "+10%"
+    pitch: "+0Hz"
+
+speakers:
+  curious:
+    name: "Rohan"
+    gemini_voice: "Puck"
+    sarvam_speaker: "shubh_enhi_companion"
+    sarvam_speaker_en: "dev_en_conversational"
+    sarvam_pace: 1.0
+    style: "curious Indian developer/user asking the real practical question fast in casual Hinglish"
+    voice: "hi-IN-MadhurNeural"
+    voice_en: "en-US-AndrewMultilingualNeural"
+    rate: "+18%"
+    pitch: "+2Hz"
+    accent_hex: "#FFD400"
+  explainer:
+    name: "Vaibhav"
+    gemini_voice: "Charon"
+    sarvam_speaker: "shubh_enhi_companion"
+    sarvam_speaker_en: "dev_en_conversational"
+    sarvam_pace: 1.0
+    style: "clear, energetic AI explainer breaking down new models, tools, benchmarks, and real-world impact in crisp Hinglish"
+    voice: "hi-IN-MadhurNeural"
+    voice_en: "en-US-AndrewMultilingualNeural"
+    rate: "+12%"
+    pitch: "+0Hz"
+    accent_hex: "#38BDF8"
+
+tts:
+  provider: "sarvam"
+  sarvam_model: "bulbul:v4-flash"
+  sarvam_language: "hi-IN"
+  sarvam_language_en: "en-IN"
+  sarvam_sample_rate: 48000
+  sarvam_pace: 1.0
+  sarvam_temperature: 0.25
+  sarvam_pitch: 0.0
+  sarvam_loudness: 1.0
+  gemini_model: "gemini-3.8-flash-tts"
+  speed: 1.10
+  trailing_pad_sec: 0.25
+  pronunciation_map:
+    AI: "ए आई"
+    ML: "एम एल"
+    LLM: "एल एल एम"
+    LLMs: "एल एल एम"
+    AGI: "ए जी आई"
+    GPT: "जी पी टी"
+    API: "ए पी आई"
+    GPU: "जी पी यू"
+    GPUs: "जी पी यू"
+    CPU: "सी पी यू"
+    NPU: "एन पी यू"
+    TPU: "टी पी यू"
+    RAG: "रैग"
+    MCP: "एम सी पी"
+    SDK: "एस डी के"
+    IDE: "आई डी ई"
+    CLI: "सी एल आई"
+    SQL: "एस क्यू एल"
+    UI: "यू आई"
+    UX: "यू एक्स"
+    IT: "आई टी"
+    OS: "ओ एस"
+    SIM: "सिम"
+    UPI: "यू पी आई"
+    RBI: "आर बी आई"
+    OTP: "ओ टी पी"
+    KYC: "के वाई सी"
+
+bgm_by_category:
+  ai: "assets/bgm/tech_drive.mp3"
+  tech: "assets/bgm/tech_drive.mp3"
+  science: "assets/bgm/tech_drive.mp3"
+  economy: "assets/bgm/tech_drive.mp3"
+  india: "assets/bgm/tech_drive.mp3"
+
+archetypes:
+  - id: "ai_tool_breakdown"
+    description: "Break down a new AI model, agent, or feature: what changed, how it works, and who benefits."
+    accent_hex: "#38BDF8"
+  - id: "benchmark_reality_check"
+    description: "Separate real AI benchmark gains and verified capabilities from marketing hype."
+    accent_hex: "#12B5CB"
+  - id: "why_it_matters_now"
+    description: "Connect today's AI headline to the real impact on Indian developers, jobs, startups, or everyday phone users."
+    accent_hex: "#FA903E"
+  - id: "how_ai_works"
+    description: "Explain one surprising AI mechanism or concept using a crisp everyday analogy."
+    accent_hex: "#A78BFA"

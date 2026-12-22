@@ -371,11 +371,21 @@ def run_gate5(
     keep_metadata: bool = False,
     publish_at: str = "",
 ) -> dict[str, Any]:
-    """Gate 5: Prepare packaging, then publish (QA/mock guards only; human review via --gate review is optional)."""
+    """Gate 5: Prepare packaging, then publish (hard-enforces script QA, programmatic QA, and non-mock guards)."""
     if privacy != "dry_run":
         script = json.loads(ctx.script_path.read_text(encoding="utf-8"))
         if script.get("story", {}).get("is_mock"):
             raise RuntimeError("Refusing live upload of a --mock-ai generated project.")
+        if not ctx.script_qa_path.exists():
+            raise RuntimeError("Refusing live upload: missing source-grounded script_qa.json.")
+        sqa = json.loads(ctx.script_qa_path.read_text(encoding="utf-8"))
+        if sqa.get("skipped") or sqa.get("passed") is not True:
+            raise RuntimeError(
+                f"Refusing live upload because source-grounded script content QA did not pass: "
+                f"{sqa.get('errors', [])[:3]}"
+            )
+        if sqa.get("script_sha256") != script_fingerprint(script):
+            raise RuntimeError("Refusing live upload: script changed after source-grounded content QA.")
         report = validate_project_qa(ctx, require_media_files=True, require_render=True)
         if not report["passed"]:
             raise RuntimeError(f"Refusing live upload because project QA failed: {report['errors']}")

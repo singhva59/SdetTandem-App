@@ -1,0 +1,24 @@
+trends:
+  india_daily: "https://trends.google.com/trending/rss?geo=IN&hours=24"
+
+feeds:
+  - name: "Google News AI India"
+    url: "https://news.google.com/rss/search?q=(AI+OR+%22artificial+intelligence%22+OR+OpenAI+OR+Gemini+OR+Claude+OR+LLM)+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+    category: "ai"
+    authority: 6
+    is_google_news: true
+  - name: "Google News Tech & AI"
+    url: "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-IN&gl=IN&ceid=IN:en"
+    category: "tech"
+    authority: 5
+    is_google_news: true
+  - name: "Google News Science"
+    url: "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-IN&gl=IN&ceid=IN:en"
+    category: "science"
+    authority: 4
+    is_google_news: true
+  - name: "Google News India Business"
+    url: "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-IN&gl=IN&ceid=IN:en"
+    category: "economy"
+    authority: 4
+    is_google_news: true
