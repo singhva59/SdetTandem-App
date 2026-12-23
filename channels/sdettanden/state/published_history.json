@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "published_at": "2026-12-23T17:58:55.210967+00:00",
+    "cluster_id": "20261223_sdet-explained",
+    "url_hash": "",
+    "headline": "SDET Explained",
+    "keywords": [
+      "SDET",
+      "software testing",
+      "automated testing",
+      "build verification",
+      "code quality"
+    ],
+    "category": "tech",
+    "video_id": "IwdWZ4bWsmk",
+    "publish_mode": "unlisted"
+  }
+]
