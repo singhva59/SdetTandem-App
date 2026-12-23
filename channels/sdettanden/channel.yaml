@@ -14,19 +14,19 @@ channel:
   target_scenes: 8
   max_tags: 15
   default_tags:
-    - "AI"
-    - "Artificial Intelligence"
-    - "AI News"
+    - "SDET"
+    - "Software Testing"
+    - "QA Automation"
+    - "AI Testing"
+    - "Playwright"
+    - "QA Engineering"
     - "Tech News"
-    - "AI Agents"
-    - "India Tech"
-    - "Future Tech"
     - "Shorts"
   default_hashtags:
-    - "#AI"
-    - "#ArtificialIntelligence"
-    - "#AINews"
-    - "#TechNews"
+    - "#SDET"
+    - "#SoftwareTesting"
+    - "#QAAutomation"
+    - "#AITesting"
     - "#Shorts"
   video:
     width: 1080
@@ -42,7 +42,7 @@ channel:
   rubric:
     target_duration_min: 22
     target_duration_max: 45
-    script_arc: "0-2s: a surprising AI shift or concrete consequence from the source; next: how the model, tool, or feature actually works with verified facts only; final: clear takeaway for developers or everyday users (only mention India if the source explicitly does)."
+    script_arc: "0-2s: a real SDET/QA pain point, QA process shift, or new AI testing capability from the source; next: how the testing tool, QA workflow, or AI mechanism works with verified facts only; final: practical takeaway for SDETs and QA engineers."
     visual_beat_sec: 1.8
     max_title_chars: 95
     loop_ending: false
@@ -152,17 +152,17 @@ bgm_by_category:
   india: "assets/bgm/tech_drive.mp3"
 
 archetypes:
-  - id: "ai_tool_breakdown"
-    description: "Break down a new AI model, agent, or feature: what changed, how it works, and who benefits."
+  - id: "ai_in_testing"
+    description: "Break down a new AI testing tool, agent, self-healing, or LLM evaluation technique: what changed, how it works, and where SDETs still matter."
     accent_hex: "#38BDF8"
-  - id: "benchmark_reality_check"
-    description: "Separate real AI benchmark gains and verified capabilities from marketing hype."
+  - id: "qa_process_upgrade"
+    description: "Explain a concrete improvement in QA process, CI/CD test speed, flakiness reduction, or shift-left/shift-right workflow."
     accent_hex: "#12B5CB"
-  - id: "why_it_matters_now"
-    description: "Connect today's AI headline to its real-world impact on developers, startups, or everyday users using only verified source facts."
+  - id: "sdet_tooling_shift"
+    description: "Highlight recent changes in SDET frameworks, Playwright/Selenium/API testing, or industry QA engineering practices."
     accent_hex: "#FA903E"
-  - id: "how_ai_works"
-    description: "Explain one surprising AI mechanism or concept using a crisp everyday analogy."
+  - id: "flaky_test_reality_check"
+    description: "Separate real QA automation gains from hype using verified engineering facts."
     accent_hex: "#A78BFA"
 
 models:

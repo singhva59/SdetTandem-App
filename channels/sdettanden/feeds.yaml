@@ -1,29 +1,26 @@
-trends:
-  india_daily: "https://trends.google.com/trending/rss?geo=IN&hours=24"
-
 feeds:
-  - name: "TechCrunch AI"
-    url: "https://techcrunch.com/category/artificial-intelligence/feed/"
+  - name: "Google News AI in Testing"
+    url: "https://news.google.com/rss/search?q=(%22AI+testing%22+OR+%22AI+in+testing%22+OR+%22autonomous+testing%22+OR+%22self-healing+tests%22+OR+%22AI+QA%22+OR+%22LLM+evaluation%22)+when:7d&hl=en-IN&gl=IN&ceid=IN:en"
     category: "ai"
     authority: 6
-    is_google_news: false
-  - name: "The Verge AI"
-    url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
-    category: "ai"
-    authority: 6
-    is_google_news: false
-  - name: "MIT Technology Review"
-    url: "https://www.technologyreview.com/feed/"
-    category: "ai"
-    authority: 6
-    is_google_news: false
-  - name: "Ars Technica"
-    url: "https://feeds.arstechnica.com/arstechnica/technology-lab"
-    category: "tech"
-    authority: 5
-    is_google_news: false
-  - name: "Google News AI India"
-    url: "https://news.google.com/rss/search?q=(AI+OR+%22artificial+intelligence%22+OR+OpenAI+OR+Gemini+OR+Claude+OR+LLM)+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
-    category: "ai"
-    authority: 4
     is_google_news: true
+  - name: "Google News SDET & Test Automation"
+    url: "https://news.google.com/rss/search?q=(%22SDET%22+OR+%22test+automation%22+OR+%22software+testing%22+OR+%22Playwright%22+OR+%22QA+engineering%22)+when:7d&hl=en-IN&gl=IN&ceid=IN:en"
+    category: "tech"
+    authority: 6
+    is_google_news: true
+  - name: "Google Testing Blog"
+    url: "https://testing.googleblog.com/feeds/posts/default?alt=rss"
+    category: "tech"
+    authority: 7
+    is_google_news: false
+  - name: "Ministry of Testing"
+    url: "https://www.ministryoftesting.com/articles.rss"
+    category: "tech"
+    authority: 6
+    is_google_news: false
+  - name: "InfoQ Testing & QA"
+    url: "https://feed.infoq.com/testing/"
+    category: "tech"
+    authority: 6
+    is_google_news: false

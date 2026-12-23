@@ -2,9 +2,9 @@
 
 > Extends [AGENTS.md](../../AGENTS.md) and [SHORTS_PLAYBOOK.md](../../SHORTS_PLAYBOOK.md) with `sdettanden`-specific settings.
 
-## 1. Channel Identity & Niche ("AI & SDET Explained in Hinglish")
+## 1. Channel Identity & Niche ("SDET, QA Process & AI in Testing — Hinglish")
 - **Handle:** `@sdetTanden`
-- **Promise:** Turn daily AI releases, developer tools, agents, and testing/automation breakthroughs into crisp `22–39s` Hinglish explainers grounded in verified sources.
+- **Promise:** Turn SDET/QA engineering updates, QA process improvements, test automation shifts, and new AI tools in software testing into crisp `22–45s` Hinglish explainers grounded in verified sources.
 - **Safety Exclusions:** Acute tragedies/obituaries, unverified rumors/leaks with no hard facts, miracle cures, live scorecards, and pure celebrity gossip.
 - **Narration Mode:** **`solo`** (single continuous story narrated by **Vaibhav**, `explainer`, `#38BDF8`) — no filler Q&A banter, natural spoken connectors, strong concrete payoff.
 - **Language Mode:** **`hinglish`** (Hindi in Devanagari + natural English AI/tech terms; clean English titles/comments/captions).
