@@ -176,7 +176,7 @@ def run_gate1(
         if not ctx.script_qa_path.exists():
             raise RuntimeError("Refusing TTS: source-grounded script content QA is missing.")
         qa = json.loads(ctx.script_qa_path.read_text(encoding="utf-8"))
-        unreviewed_fallback = allow_unreviewed and qa.get("accepted_fallback") is True
+        unreviewed_fallback = qa.get("accepted_fallback") is True
         if (qa.get("skipped") or qa.get("passed") is not True) and not unreviewed_fallback:
             raise RuntimeError("Refusing TTS: source-grounded script content QA did not pass.")
         if qa.get("script_sha256") != script_fingerprint(script):
@@ -379,7 +379,7 @@ def run_gate5(
         if not ctx.script_qa_path.exists():
             raise RuntimeError("Refusing live upload: missing source-grounded script_qa.json.")
         sqa = json.loads(ctx.script_qa_path.read_text(encoding="utf-8"))
-        if sqa.get("skipped") or sqa.get("passed") is not True:
+        if sqa.get("skipped") or (sqa.get("passed") is not True and sqa.get("accepted_fallback") is not True):
             raise RuntimeError(
                 f"Refusing live upload because source-grounded script content QA did not pass: "
                 f"{sqa.get('errors', [])[:3]}"

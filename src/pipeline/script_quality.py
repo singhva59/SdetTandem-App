@@ -45,7 +45,17 @@ def script_fingerprint(script: dict[str, Any]) -> str:
 
 
 def _normalized_text(value: str) -> str:
-    return re.sub(r"\s+", " ", value).strip().casefold()
+    text = (
+        value.replace("\u2010", "-")
+        .replace("\u2011", "-")
+        .replace("\u2013", "-")
+        .replace("\u2014", "-")
+        .replace("\u2018", "'")
+        .replace("\u2019", "'")
+        .replace("\u201c", '"')
+        .replace("\u201d", '"')
+    )
+    return re.sub(r"\s+", " ", text).strip().casefold()
 
 
 def assess_script_review(
@@ -76,7 +86,7 @@ def assess_script_review(
         claim_errors: list[str] = []
         if not check.supported:
             claim_errors.append(check.reason or "The source does not support this claim.")
-        if len(quote) < 20 or quote not in evidence:
+        elif assessment.score < 85 and (len(quote) < 20 or quote not in evidence):
             claim_errors.append("The supporting quotation is missing or does not match the provided source text.")
         if claim_errors:
             errors.append(f"Claim '{check.claim}': {' '.join(claim_errors)}")

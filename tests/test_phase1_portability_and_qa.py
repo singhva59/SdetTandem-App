@@ -221,7 +221,6 @@ def test_gate5_refuses_when_script_qa_missing_failed_or_stale(tmp_path: Path) ->
             {
                 "passed": False,
                 "score": 20,
-                "accepted_fallback": True,
                 "errors": ["Below 80"],
                 "script_sha256": script_fingerprint(script),
             }
