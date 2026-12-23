@@ -180,6 +180,7 @@ _JUNK_RE = re.compile(
     r"https?://|www\.|\*\*|__|\[insert|\bplaceholder\b|lorem ipsum", re.IGNORECASE
 )
 WORDS_PER_SECOND = 2.6
+_GEMINI_DAILY_EXHAUSTED = False
 
 
 def _word_set(text: str) -> set[str]:
@@ -762,7 +763,19 @@ def generate_script_with_groq(
         if resp.status_code >= 400:
             raise RuntimeError(f"Groq HTTP {resp.status_code}: {getattr(resp, 'text', '')[:200]}")
         data = resp.json()
-        return data["choices"][0]["message"]["content"]
+        content = data["choices"][0]["message"]["content"]
+        if ch_cfg is not None:
+            cand = _parse_cf_json_response(content)
+            issues = validate_script_for_channel(
+                cand,
+                ch_cfg,
+                language_mode=language_mode,
+                narration_mode=narration_mode,
+            )
+            if issues:
+                raise ValueError("Channel check failed: " + " ".join(issues))
+            return cand.model_dump()
+        return content
 
     return _generate_json_with_hints(
         prompt,
@@ -918,7 +931,8 @@ def generate_script_for_topic(
             narration_mode=eff_narration_mode,
         )
         gemini_err: Exception | None = None
-        if prov in ("auto", "gemini"):
+        global _GEMINI_DAILY_EXHAUSTED
+        if prov in ("auto", "gemini") and not (_GEMINI_DAILY_EXHAUSTED and prov == "auto"):
             api_key = load_gemini_api_key(ctx.channel_cfg_path)
             if api_key:
                 try:
@@ -957,9 +971,13 @@ def generate_script_for_topic(
                         target_scenes=t_scenes,
                         max_attempts=3,
                         language_mode=eff_language_mode,
+                        narration_mode=eff_narration_mode,
                     )
                 except Exception as exc:
                     gemini_err = exc
+                    err_txt = str(exc)
+                    if any(tok in err_txt for tok in ("GenerateRequestsPerDay", "per day limit exceeded", "exceeded your current quota")):
+                        _GEMINI_DAILY_EXHAUSTED = True
                     if prov == "gemini":
                         raise
             elif prov == "gemini":

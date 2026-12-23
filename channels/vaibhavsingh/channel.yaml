@@ -10,7 +10,7 @@ channel:
   narration_mode: "solo"
   use_hook_banner: true
   target_words_min: 55
-  target_words_max: 92
+  target_words_max: 95
   target_scenes: 8
   max_tags: 15
   default_tags:
@@ -41,8 +41,8 @@ channel:
     right_px: 150
   rubric:
     target_duration_min: 22
-    target_duration_max: 38
-    script_arc: "0-2s: a surprising AI shift or concrete consequence; next: how the model, tool, or feature actually works with verified facts; final: why it matters to a builder or everyday user in India."
+    target_duration_max: 39
+    script_arc: "0-2s: a surprising AI shift or concrete consequence from the source; next: how the model, tool, or feature actually works with verified facts only; final: clear takeaway for developers or everyday users (only mention India if the source explicitly does)."
     visual_beat_sec: 1.8
     max_title_chars: 95
     loop_ending: false
@@ -153,7 +153,7 @@ archetypes:
     description: "Separate real AI benchmark gains and verified capabilities from marketing hype."
     accent_hex: "#12B5CB"
   - id: "why_it_matters_now"
-    description: "Connect today's AI headline to the real impact on Indian developers, jobs, startups, or everyday phone users."
+    description: "Connect today's AI headline to its real-world impact on developers, startups, or everyday users using only verified source facts."
     accent_hex: "#FA903E"
   - id: "how_ai_works"
     description: "Explain one surprising AI mechanism or concept using a crisp everyday analogy."

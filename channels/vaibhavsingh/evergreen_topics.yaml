@@ -1,6 +1,6 @@
 # Curated evergreen AI Shorts bank used as fallback candidates when live RSS news is dry or fails QA.
 topics:
-  - headline: "Why GPUs beat CPUs by 100x for training AI models"
+  - headline: "Why GPUs beat CPUs for training AI models"
     category: "ai"
     summary: "A CPU has a few dozen powerful cores built to run complex tasks sequentially, while a GPU packs thousands of smaller cores designed to run simple matrix math in parallel. Because neural networks train by multiplying massive grids of numbers simultaneously, GPUs finish AI training workloads dramatically faster than traditional CPUs."
   - headline: "What is MCP (Model Context Protocol) and why AI apps are adopting it"

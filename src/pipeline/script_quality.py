@@ -152,7 +152,14 @@ def _parse_assessment(value: Any) -> ScriptReviewAssessment:
     text = str(value or "").strip()
     if text.startswith("```"):
         text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.IGNORECASE | re.DOTALL).strip()
+    if not text.startswith("{"):
+        m = re.search(r"\{.*\}", text, flags=re.DOTALL)
+        if m:
+            text = m.group(0)
     return ScriptReviewAssessment.model_validate_json(text)
+
+
+_GEMINI_REVIEW_DAILY_EXHAUSTED = False
 
 
 def review_script_content(
@@ -190,7 +197,8 @@ def review_script_content(
     gemini_error: Exception | None = None
     actual_provider = ""
 
-    if selected_provider in ("auto", "gemini"):
+    global _GEMINI_REVIEW_DAILY_EXHAUSTED
+    if selected_provider in ("auto", "gemini") and not (_GEMINI_REVIEW_DAILY_EXHAUSTED and selected_provider == "auto"):
         api_key = load_gemini_api_key(channel_cfg_path)
         if api_key:
             try:
@@ -208,6 +216,9 @@ def review_script_content(
                 actual_provider = "gemini"
             except Exception as exc:
                 gemini_error = exc
+                err_txt = str(exc)
+                if any(tok in err_txt for tok in ("GenerateRequestsPerDay", "per day limit exceeded", "exceeded your current quota")):
+                    _GEMINI_REVIEW_DAILY_EXHAUSTED = True
                 if selected_provider == "gemini":
                     raise
         elif selected_provider == "gemini":
@@ -223,6 +234,26 @@ def review_script_content(
                     + "\n\nRETURN ONLY VALID JSON MATCHING THIS SCHEMA (no markdown, no extra keys):\n"
                     + json.dumps(ScriptReviewAssessment.model_json_schema())
                 )
+                groq_review_model = resolve_model("review", "groq", ch_cfg=ch_cfg, override=model)
+                groq_body: dict[str, Any] = {
+                    "model": groq_review_model,
+                    "messages": [
+                        {
+                            "role": "system",
+                            "content": (
+                                "Return strict JSON matching the supplied review schema. "
+                                "ALL fields including 'feedback' (min 8 chars) and 'claim_checks' are required."
+                            ),
+                        },
+                        {"role": "user", "content": schema_prompt},
+                    ],
+                    "temperature": 0.1,
+                    "max_tokens": 4096,
+                }
+                if "gpt-oss" in groq_review_model:
+                    groq_body["reasoning_effort"] = "low"
+                else:
+                    groq_body["response_format"] = {"type": "json_object"}
                 resp = None
                 for _attempt in range(2):
                     resp = httpx.post(
@@ -231,16 +262,7 @@ def review_script_content(
                             "Authorization": f"Bearer {groq_key}",
                             "Content-Type": "application/json",
                         },
-                        json={
-                            "model": resolve_model("review", "groq", ch_cfg=ch_cfg, override=model),
-                            "messages": [
-                                {"role": "system", "content": "Return strict JSON matching the supplied review schema."},
-                                {"role": "user", "content": schema_prompt},
-                            ],
-                            "temperature": 0.1,
-                            "max_tokens": 4096,
-                            "response_format": {"type": "json_object"},
-                        },
+                        json=groq_body,
                         timeout=60.0,
                     )
                     if resp.status_code == 429 and _attempt == 0:
