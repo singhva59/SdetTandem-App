@@ -41,7 +41,7 @@ channel:
     right_px: 150
   rubric:
     target_duration_min: 22
-    target_duration_max: 39
+    target_duration_max: 45
     script_arc: "0-2s: a surprising AI shift or concrete consequence from the source; next: how the model, tool, or feature actually works with verified facts only; final: clear takeaway for developers or everyday users (only mention India if the source explicitly does)."
     visual_beat_sec: 1.8
     max_title_chars: 95
@@ -76,7 +76,7 @@ speakers:
     gemini_voice: "Puck"
     sarvam_speaker: "shubh_enhi_companion"
     sarvam_speaker_en: "dev_en_conversational"
-    sarvam_pace: 1.0
+    sarvam_pace: 1.18
     style: "curious Indian developer/user asking the real practical question fast in casual Hinglish"
     voice: "hi-IN-MadhurNeural"
     voice_en: "en-US-AndrewMultilingualNeural"
@@ -88,7 +88,7 @@ speakers:
     gemini_voice: "Charon"
     sarvam_speaker: "shubh_enhi_companion"
     sarvam_speaker_en: "dev_en_conversational"
-    sarvam_pace: 1.0
+    sarvam_pace: 1.18
     style: "clear, energetic AI explainer breaking down new models, tools, benchmarks, and real-world impact in crisp Hinglish"
     voice: "hi-IN-MadhurNeural"
     voice_en: "en-US-AndrewMultilingualNeural"
