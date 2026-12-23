@@ -637,7 +637,16 @@ def _generate_json_with_hints(
             errors.append(err_txt)
             print(f"[SCRIPT] Attempt {_attempt + 1}/{max_attempts} failed validation: {err_txt[:220]}")
             # Daily quota exhaustion will not recover on retry—fail over immediately.
-            if any(tok in err_txt for tok in ("GenerateRequestsPerDay", "per day limit exceeded", "exceeded your current quota")):
+            if any(
+                tok in err_txt
+                for tok in (
+                    "GenerateRequestsPerDay",
+                    "per day limit exceeded",
+                    "exceeded your current quota",
+                    "tokens per day",
+                    "(TPD)",
+                )
+            ):
                 raise
             if "429" in err_txt and _attempt < max_attempts - 1:
                 # Groq free tier is 8000 TPM/model: wait out a full per-minute window.
