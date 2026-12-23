@@ -86,7 +86,7 @@ def assess_script_review(
         claim_errors: list[str] = []
         if not check.supported:
             claim_errors.append(check.reason or "The source does not support this claim.")
-        elif assessment.score < 85 and (len(quote) < 20 or quote not in evidence):
+        if (not check.supported or assessment.score < 85) and (len(quote) < 20 or quote not in evidence):
             claim_errors.append("The supporting quotation is missing or does not match the provided source text.")
         if claim_errors:
             errors.append(f"Claim '{check.claim}': {' '.join(claim_errors)}")

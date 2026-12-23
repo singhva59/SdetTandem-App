@@ -160,7 +160,6 @@ jobs:
           PYTHONPATH=. python -m src.pipeline.run_daily \
             --channel vaibhavsingh \
             --stage tts \
-            --privacy "${{ steps.cfg.outputs.privacy }}" \
             --tts-provider "${{ steps.cfg.outputs.tts_provider }}" \
             ${{ steps.cfg.outputs.extra_flags }}
 
