@@ -14,5 +14,21 @@
     "category": "tech",
     "video_id": "IwdWZ4bWsmk",
     "publish_mode": "unlisted"
+  },
+  {
+    "published_at": "2026-12-23T18:32:58.980695+00:00",
+    "cluster_id": "20261223_playwright-reporter-debug",
+    "url_hash": "08d5f63ff5c8cd37",
+    "headline": "I Built a Playwright Reporter to Make CI/CD Test Failures Easier to Debug",
+    "keywords": [
+      "Playwright",
+      "CI",
+      "debugging",
+      "reporter",
+      "test automation"
+    ],
+    "category": "ai",
+    "video_id": "wxB-iG5qUzU",
+    "publish_mode": "unlisted"
   }
 ]
