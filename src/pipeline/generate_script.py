@@ -976,7 +976,7 @@ def generate_script_for_topic(
                 except Exception as exc:
                     gemini_err = exc
                     err_txt = str(exc)
-                    if any(tok in err_txt for tok in ("GenerateRequestsPerDay", "per day limit exceeded", "exceeded your current quota")):
+                    if any(tok in err_txt for tok in ("GenerateRequestsPerDay", "per day limit exceeded", "exceeded your current quota", "403", "PERMISSION_DENIED")):
                         _GEMINI_DAILY_EXHAUSTED = True
                     if prov == "gemini":
                         raise

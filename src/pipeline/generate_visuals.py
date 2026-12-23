@@ -226,10 +226,10 @@ def generate_scene_images(
                     except Exception as exc:
                         last_err = exc
                         err_txt = str(exc)
-                        if "402" in err_txt or "429" in err_txt or "RESOURCE_EXHAUSTED" in err_txt:
+                        if any(x in err_txt for x in ("402", "429", "RESOURCE_EXHAUSTED", "403", "PERMISSION_DENIED")):
                             break
                         time.sleep(1.5 * (attempt + 1))
-                if saved or (last_err and any(x in str(last_err) for x in ("402", "429", "RESOURCE_EXHAUSTED"))):
+                if saved or (last_err and any(x in str(last_err) for x in ("402", "429", "RESOURCE_EXHAUSTED", "403", "PERMISSION_DENIED"))):
                     break
             if not saved and prov == "auto" and cf_token and cf_account:
                 print(f"[WARN] Gemini image gen unavailable ({last_err}); switching remaining scenes to Cloudflare Workers AI.")

@@ -146,8 +146,8 @@ def run_vision_qa(
         )
     except Exception as exc:
         err_txt = str(exc)
-        if any(tok in err_txt for tok in ("402", "429", "RESOURCE_EXHAUSTED")):
-            print(f"[WARN] Vision QA skipped due to Gemini quota ({err_txt[:120]}); programmatic QA remains enforced.")
+        if any(tok in err_txt for tok in ("402", "429", "RESOURCE_EXHAUSTED", "403", "PERMISSION_DENIED")):
+            print(f"[WARN] Vision QA skipped due to Gemini quota/permission ({err_txt[:120]}); programmatic QA remains enforced.")
             result = {"passed": True, "skipped": True, "issues": [], "reason": err_txt[:200]}
             (ctx.work_dir / "vision_qa.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
             return result
