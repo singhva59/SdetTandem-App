@@ -30,5 +30,21 @@
     "category": "ai",
     "video_id": "wxB-iG5qUzU",
     "publish_mode": "unlisted"
+  },
+  {
+    "published_at": "2026-12-24T10:01:32.312065+00:00",
+    "cluster_id": "20261224_cx-ai-sentiment-accuracy-test",
+    "url_hash": "90ff88ec692ede53",
+    "headline": "How Accurate Is Your CX AI? Testing Sentiment, Intent and Topic Models",
+    "keywords": [
+      "CX AI",
+      "sentiment analysis",
+      "intent detection",
+      "topic modeling",
+      "test data"
+    ],
+    "category": "ai",
+    "video_id": "2k_hIj73w4s",
+    "publish_mode": "scheduled"
   }
 ]
