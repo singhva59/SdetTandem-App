@@ -1,5 +1,5 @@
 const CRON_WORKFLOW_MAP = {
-  "0 8 * * *": "daily-sdettanden.yml",
+  "17 7 * * *": "daily-sdettanden.yml",
 };
 
 export default {

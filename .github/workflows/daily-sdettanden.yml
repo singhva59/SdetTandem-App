@@ -2,8 +2,8 @@ name: Daily Short — @sdetTanden
 
 on:
   schedule:
-    # 13:30 IST (08:00 UTC): build AI Hinglish Short and publish scheduled for 17:00 IST (5 PM) release
-    - cron: "0 8 * * *"
+    # 12:47 IST (07:17 UTC): off-peak cron backup; build AI/SDET Hinglish Short and publish scheduled for 17:00 IST (5 PM) release
+    - cron: "17 7 * * *"
   workflow_dispatch:
     inputs:
       publish_mode:

@@ -8,5 +8,5 @@ GITHUB_REPO = "Ytube-SDETtandem"
 
 [triggers]
 crons = [
-  "0 8 * * *"
+  "17 7 * * *"
 ]

@@ -3,7 +3,7 @@
 GitHub Actions' built-in `on: schedule` is best-effort and can drop slots under queue congestion.  
 This free Cloudflare Worker triggers GitHub's `workflow_dispatch` API at exact IST times:
 
-- **`0 8 * * *` (`13:30 IST`)** -> `daily-sdettanden.yml` (`publish_mode: scheduled`, releases at `17:00 IST`)
+- **`17 7 * * *` (`12:47 IST`)** -> `daily-sdettanden.yml` (`publish_mode: scheduled`, releases at `17:00 IST`)
 
 ## Deploy Once (`₹0` / Cloudflare Free Plan)
 
