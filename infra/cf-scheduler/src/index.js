@@ -1,6 +1,5 @@
 const CRON_WORKFLOW_MAP = {
-  "30 10 * * *": "daily-trendinshortsdaily.yml",
-  "50 10 * * *": "daily-trendinshortsloop.yml",
+  "0 8 * * *": "daily-sdettanden.yml",
 };
 
 export default {

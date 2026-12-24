@@ -3,12 +3,11 @@
 GitHub Actions' built-in `on: schedule` is best-effort and can drop slots under queue congestion.  
 This free Cloudflare Worker triggers GitHub's `workflow_dispatch` API at exact IST times:
 
-- **`30 10 * * *` (`16:00 IST`)** -> `daily-trendinshortsdaily.yml` (`publish_mode: scheduled`)
-- **`50 10 * * *` (`16:20 IST`)** -> `daily-trendinshortsloop.yml` (`publish_mode: scheduled`)
+- **`0 8 * * *` (`13:30 IST`)** -> `daily-sdettanden.yml` (`publish_mode: scheduled`, releases at `17:00 IST`)
 
 ## Deploy Once (`₹0` / Cloudflare Free Plan)
 
-1. Create a GitHub fine-grained Personal Access Token scoped **only** to `vv2002may/shorts-pipeline` with **Actions: Read and write** permission.
+1. Create a GitHub fine-grained Personal Access Token scoped **only** to `singhva59/Ytube-SDETtandem` with **Actions: Read and write** permission.
 2. Deploy from this folder:
    ```bash
    cd infra/cf-scheduler
