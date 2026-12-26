@@ -20,3 +20,6 @@ infra/oracle-vm/*.tfstate*
 infra/oracle-vm/terraform.tfvars
 infra/oracle-vm/*.pem
 infra/oracle-vm/.terraform.lock.hcl
+data/
+mobile/node_modules/
+mobile/.expo/

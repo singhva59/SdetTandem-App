@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Shorts Pipeline",
+    "slug": "shorts-pipeline",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "shortspipeline",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.sdettanden.shortspipeline",
+      "versionCode": 1,
+      "permissions": []
+    },
+    "extra": {
+      "eas": {
+        "projectId": ""
+      }
+    }
+  }
+}
