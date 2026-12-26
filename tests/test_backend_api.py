@@ -25,7 +25,7 @@ def test_auth_channels_jobs_and_account_deletion(tmp_path: Path, monkeypatch) ->
 
     reg = client.post(
         "/api/auth/register",
-        json={"email": "qa@example.com", "password": "strongpassword1", "name": "QA User"},
+        json={"email": "qa@example.com", "password": "StrongPassword!1", "name": "QA User"},
     )
     assert reg.status_code == 201
     token = reg.json()["access_token"]

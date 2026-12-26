@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "Shorts Pipeline",
+    "name": "Auto Shorts",
     "slug": "shorts-pipeline",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -15,6 +15,9 @@
       "eas": {
         "projectId": ""
       }
-    }
+    },
+    "plugins": [
+      "expo-asset"
+    ]
   }
 }

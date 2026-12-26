@@ -149,6 +149,14 @@ def api_me(user: dict[str, Any] | None = Depends(get_optional_user)) -> dict[str
 
 @app.post("/api/auth/register", status_code=status.HTTP_201_CREATED)
 def register(req: RegisterRequest, request: Request) -> dict[str, Any]:
+    if " " in req.email or ".." in req.email or not re.match(r"^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$", req.email.strip()):
+        raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail="Invalid email format")
+    pw = req.password
+    if pw != pw.strip() or not re.search(r"[A-Z]", pw) or not re.search(r"[a-z]", pw) or not re.search(r"[^A-Za-z0-9\s]", pw):
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="Password must include upper, lower, special character, and no leading/trailing spaces",
+        )
     email = req.email.strip().lower()
     db_path = request.app.state.db_path
     with get_conn(db_path) as conn:
