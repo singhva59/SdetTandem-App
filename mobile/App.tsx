@@ -2,7 +2,9 @@ import React, { useCallback, useEffect, useMemo, useState } from "react";
 import {
   ActivityIndicator,
   Alert,
+  ImageBackground,
   Modal,
+  Pressable,
   SafeAreaView,
   ScrollView,
   StyleSheet,
@@ -17,7 +19,18 @@ import { ResizeMode, Video } from "expo-av";
 import * as WebBrowser from "expo-web-browser";
 import { ApiClient, Channel, Job, User } from "./src/api";
 import { deleteStoredItem, getStoredItem, setStoredItem } from "./src/storage";
-import { checkPasswordRules, validateEmail, validatePassword } from "./src/validation";
+import { validateEmail, validatePassword } from "./src/validation";
+
+const BG_DARK = require("./assets/bg-dark.jpg");
+const BG_LIGHT = require("./assets/bg-light.jpg");
+
+const PUBLISH_HINTS: Record<"dry_run" | "unlisted" | "scheduled" | "public" | "mock_ai", string> = {
+  dry_run: "Renders video & runs QA locally without uploading to YouTube.",
+  unlisted: "Uploads to YouTube as Unlisted (only people with the link can view).",
+  scheduled: "Uploads to YouTube and auto-publishes at your channel's scheduled IST time.",
+  public: "Uploads and publishes immediately to everyone on YouTube.",
+  mock_ai: "Tests the full render & QA flow with sample assets—0 AI/YouTube API credits used.",
+};
 
 const DEFAULT_API_URL = process.env.EXPO_PUBLIC_API_URL || "http://10.0.2.2:8000";
 const TOKEN_KEY = "sp_auth_token";
@@ -102,6 +115,7 @@ export default function App() {
   const [mockAi, setMockAi] = useState(false);
   const [creatingJob, setCreatingJob] = useState(false);
   const [previewJob, setPreviewJob] = useState<Job | null>(null);
+  const [hoveredHint, setHoveredHint] = useState<keyof typeof PUBLISH_HINTS | null>(null);
 
   const api = useMemo(() => new ApiClient(apiUrl, token), [apiUrl, token]);
 
@@ -110,7 +124,17 @@ export default function App() {
     () => (touchedPassword ? validatePassword(password) : null),
     [password, touchedPassword]
   );
-  const pwChecks = useMemo(() => checkPasswordRules(password), [password]);
+
+  const selectedChannel = useMemo(
+    () => channels.find((c) => c.id === selectedChannelId) || channels[0] || null,
+    [channels, selectedChannelId]
+  );
+  const headerIdentity =
+    user?.name?.trim() ||
+    selectedChannel?.title?.trim() ||
+    selectedChannel?.handle?.trim() ||
+    user?.email ||
+    "";
 
   const toggleTheme = async () => {
     const next: ThemeMode = themeMode === "dark" ? "light" : "dark";
@@ -283,9 +307,14 @@ export default function App() {
 
   if (!user) {
     return (
-      <SafeAreaView style={[styles.container, { backgroundColor: theme.bg }]}>
-        <StatusBar style={themeMode === "dark" ? "light" : "dark"} />
-        <ScrollView contentContainerStyle={styles.authWrap}>
+      <ImageBackground
+        source={themeMode === "dark" ? BG_DARK : BG_LIGHT}
+        style={[styles.container, { backgroundColor: theme.bg }]}
+        imageStyle={{ opacity: themeMode === "dark" ? 0.28 : 0.35, resizeMode: "cover" }}
+      >
+        <SafeAreaView style={styles.container}>
+          <StatusBar style={themeMode === "dark" ? "light" : "dark"} />
+          <ScrollView contentContainerStyle={styles.authWrap}>
           <View style={styles.authTopBar}>
             <View style={[styles.liveBadge, { backgroundColor: theme.chipBg, borderColor: theme.border }]}>
               <Text style={[styles.liveBadgeText, { color: theme.accent }]}>✨ AI CREATOR STUDIO</Text>
@@ -438,31 +467,6 @@ export default function App() {
             </View>
             {passwordError && <Text style={[styles.fieldError, { color: theme.danger }]}>{passwordError}</Text>}
 
-            <View style={styles.ruleGrid}>
-              {[
-                { ok: pwChecks.minLength, label: "8+ chars" },
-                { ok: pwChecks.hasUpper, label: "1 Uppercase" },
-                { ok: pwChecks.hasLower, label: "1 Lowercase" },
-                { ok: pwChecks.hasSpecial, label: "1 Special (!@#)" },
-                { ok: pwChecks.noEdgeSpaces, label: "No edge spaces" },
-              ].map((rule) => (
-                <View
-                  key={rule.label}
-                  style={[
-                    styles.rulePill,
-                    {
-                      backgroundColor: rule.ok ? "rgba(34, 197, 94, 0.14)" : theme.surface,
-                      borderColor: rule.ok ? theme.success : theme.border,
-                    },
-                  ]}
-                >
-                  <Text style={{ color: rule.ok ? theme.success : theme.subtext, fontSize: 11, fontWeight: "700" }}>
-                    {rule.ok ? "✓" : "○"} {rule.label}
-                  </Text>
-                </View>
-              ))}
-            </View>
-
             {authError && (
               <View style={[styles.errorBanner, { backgroundColor: theme.errorBg, borderColor: theme.danger }]}>
                 <Text style={{ color: theme.danger, fontSize: 12, fontWeight: "600" }}>{authError}</Text>
@@ -493,19 +497,25 @@ export default function App() {
               autoCapitalize="none"
             />
           </View>
-        </ScrollView>
-      </SafeAreaView>
+          </ScrollView>
+        </SafeAreaView>
+      </ImageBackground>
     );
   }
 
   return (
-    <SafeAreaView style={[styles.container, { backgroundColor: theme.bg }]}>
-      <StatusBar style={themeMode === "dark" ? "light" : "dark"} />
-      <View style={[styles.header, { borderBottomColor: theme.border }]}>
-        <View>
-          <Text style={[styles.headerTitle, { color: theme.text }]}>Auto Shorts</Text>
-          <Text style={[styles.headerSub, { color: theme.subtext }]}>{user.email}</Text>
-        </View>
+    <ImageBackground
+      source={themeMode === "dark" ? BG_DARK : BG_LIGHT}
+      style={[styles.container, { backgroundColor: theme.bg }]}
+      imageStyle={{ opacity: themeMode === "dark" ? 0.22 : 0.28, resizeMode: "cover" }}
+    >
+      <SafeAreaView style={styles.container}>
+        <StatusBar style={themeMode === "dark" ? "light" : "dark"} />
+        <View style={[styles.header, { borderBottomColor: theme.border }]}>
+          <View>
+            <Text style={[styles.headerTitle, { color: theme.text }]}>Auto Shorts</Text>
+            <Text style={[styles.headerSub, { color: theme.subtext }]}>{headerIdentity}</Text>
+          </View>
         <TouchableOpacity
           style={[styles.themeBtn, { backgroundColor: theme.card, borderColor: theme.border }]}
           onPress={toggleTheme}
@@ -550,20 +560,41 @@ export default function App() {
               <Text style={[styles.label, { color: theme.subtext }]}>Publish Mode</Text>
               <View style={styles.rowWrap}>
                 {(["dry_run", "unlisted", "scheduled", "public"] as const).map((m) => (
-                  <TouchableOpacity
+                  <Pressable
                     key={m}
                     style={[styles.chip, { backgroundColor: privacy === m ? theme.accent : theme.chipBg }]}
                     onPress={() => setPrivacy(m)}
+                    {...({
+                      onMouseEnter: () => setHoveredHint(m),
+                      onMouseLeave: () => setHoveredHint((prev) => (prev === m ? null : prev)),
+                    } as any)}
                   >
                     <Text style={[styles.chipText, { color: privacy === m ? "#FFF" : theme.text }]}>{m}</Text>
-                  </TouchableOpacity>
+                  </Pressable>
                 ))}
               </View>
 
               {privacy === "dry_run" && (
-                <View style={styles.switchRow}>
-                  <Text style={[styles.label, { color: theme.text }]}>Zero-API Mock Smoke Test</Text>
+                <Pressable
+                  style={styles.switchRow}
+                  {...({
+                    onMouseEnter: () => setHoveredHint("mock_ai"),
+                    onMouseLeave: () => setHoveredHint((prev) => (prev === "mock_ai" ? null : prev)),
+                  } as any)}
+                >
+                  <Text style={[styles.label, { color: theme.text }]}>Zero-API Mock Smoke Test ⓘ</Text>
                   <Switch value={mockAi} onValueChange={setMockAi} />
+                </Pressable>
+              )}
+
+              {hoveredHint && (
+                <View style={[styles.tooltipBox, { backgroundColor: theme.surface, borderColor: theme.accent }]}>
+                  <Text style={{ color: theme.text, fontSize: 12 }}>
+                    <Text style={{ fontWeight: "800", color: theme.accent }}>
+                      {hoveredHint === "mock_ai" ? "Zero-API Mock Smoke Test" : hoveredHint}:{" "}
+                    </Text>
+                    {PUBLISH_HINTS[hoveredHint]}
+                  </Text>
                 </View>
               )}
 
@@ -741,7 +772,8 @@ export default function App() {
           </TouchableOpacity>
         </SafeAreaView>
       </Modal>
-    </SafeAreaView>
+      </SafeAreaView>
+    </ImageBackground>
   );
 }
 
@@ -806,8 +838,7 @@ const styles = StyleSheet.create({
   passwordInput: { flex: 1, paddingHorizontal: 13, paddingVertical: 11, fontSize: 14 },
   eyeBtn: { paddingHorizontal: 12, paddingVertical: 10 },
   fieldError: { fontSize: 12, fontWeight: "600", marginBottom: 6 },
-  ruleGrid: { flexDirection: "row", flexWrap: "wrap", gap: 6, marginBottom: 10, marginTop: 2 },
-  rulePill: { paddingHorizontal: 9, paddingVertical: 4, borderRadius: 999, borderWidth: 1 },
+  tooltipBox: { paddingHorizontal: 12, paddingVertical: 8, borderRadius: 10, borderWidth: 1, marginBottom: 10 },
   errorBanner: { padding: 10, borderRadius: 10, borderWidth: 1, marginBottom: 10 },
   rowWrap: { flexDirection: "row", flexWrap: "wrap", gap: 8, marginBottom: 10 },
   chip: { paddingHorizontal: 12, paddingVertical: 6, borderRadius: 20, marginRight: 8 },
