@@ -1,15 +1,43 @@
 from __future__ import annotations
 
 import json
+import os
 import shutil
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import contextmanager
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from typing import Any
+from typing import Any, Iterator
 
 import yaml
 
 from backend.db import DEFAULT_DB_PATH, get_conn, utc_now_iso
 from src.pipeline.run_daily import run_daily_stage
+
+IST = timezone(timedelta(hours=5, minutes=30))
+
+PROVIDER_DEFAULT_LIMITS: dict[str, tuple[int, str]] = {
+    "SARVAM_API_KEY": (100, "calls/day"),
+    "GROQ_API_KEY": (1000, "req/day"),
+    "GEMINI_API_KEY": (50, "req/day"),
+    "CLOUDFLARE_API_TOKEN": (10000, "neurons/day"),
+    "TAVILY_API_KEY": (33, "searches/day"),
+}
+
+
+def _record_provider_usage(db_path: Path, user_id: int, provider: str, units: int = 1) -> None:
+    today_ist = datetime.now(IST).strftime("%Y-%m-%d")
+    default_limit = PROVIDER_DEFAULT_LIMITS.get(provider, (100, "req/day"))[0]
+    with get_conn(db_path) as conn:
+        conn.execute(
+            """
+            INSERT INTO api_usage (user_id, provider, usage_date, used_count, daily_limit, plan_tier, last_checked_at)
+            VALUES (?, ?, ?, ?, ?, 'free', ?)
+            ON CONFLICT(user_id, provider, usage_date)
+            DO UPDATE SET used_count = used_count + ?, last_checked_at = ?
+            """,
+            (user_id, provider, today_ist, units, default_limit, utc_now_iso(), units, utc_now_iso()),
+        )
 
 _EXECUTOR = ThreadPoolExecutor(max_workers=1)
 
@@ -100,12 +128,41 @@ def sync_channel_workspace(channel_row: dict[str, Any]) -> Path:
     return ch_dir
 
 
+@contextmanager
+def _temporary_env_overrides(overrides: dict[str, str]) -> Iterator[None]:
+    """Isolate job execution to ONLY the user's own API keys (never server defaults)."""
+    managed_keys = (
+        "SARVAM_API_KEY",
+        "GROQ_API_KEY",
+        "GEMINI_API_KEY",
+        "CLOUDFLARE_API_TOKEN",
+        "CLOUDFLARE_ACCOUNT_ID",
+        "TAVILY_API_KEY",
+    )
+    previous: dict[str, str | None] = {k: os.environ.get(k) for k in managed_keys}
+    try:
+        for k in managed_keys:
+            val = str(overrides.get(k) or "").strip()
+            if val:
+                os.environ[k] = val
+            else:
+                os.environ.pop(k, None)
+        yield
+    finally:
+        for k, prev in previous.items():
+            if prev is None:
+                os.environ.pop(k, None)
+            else:
+                os.environ[k] = prev
+
+
 def _run_job_sync(job_id: int, db_path: Path) -> None:
     with get_conn(db_path) as conn:
         job_row = conn.execute("SELECT * FROM jobs WHERE id = ?", (job_id,)).fetchone()
         if not job_row:
             return
         ch_row = conn.execute("SELECT * FROM channels WHERE id = ?", (job_row["channel_id"],)).fetchone()
+        user_row = conn.execute("SELECT api_keys_json FROM users WHERE id = ?", (job_row["user_id"],)).fetchone()
         if not ch_row:
             conn.execute(
                 "UPDATE jobs SET status = 'failed', error_message = ?, updated_at = ? WHERE id = ?",
@@ -113,76 +170,95 @@ def _run_job_sync(job_id: int, db_path: Path) -> None:
             )
             return
         channel_dict = dict(ch_row)
+        user_api_keys: dict[str, str] = {}
+        if user_row and user_row["api_keys_json"]:
+            try:
+                user_api_keys = json.loads(user_row["api_keys_json"])
+            except json.JSONDecodeError:
+                user_api_keys = {}
         topic = str(job_row["topic"] or "")
         privacy = str(job_row["privacy_mode"] or "dry_run")
         mock_ai = bool(job_row["mock_ai"])
+        job_user_id = int(job_row["user_id"])
 
     try:
-        with get_conn(db_path) as conn:
-            conn.execute(
-                "UPDATE jobs SET status = 'running', current_stage = 'discover', progress_pct = 5, updated_at = ? WHERE id = ?",
-                (utc_now_iso(), job_id),
-            )
-        sync_channel_workspace(channel_dict)
-        slug = str(channel_dict["channel_slug"])
-        schedule_time = str(channel_dict.get("schedule_time_ist") or "17:00")
-        project_id: str | None = None
-
-        for stage_name, pct in STAGES:
-            _append_log(db_path, job_id, f"Starting stage: {stage_name}")
+        with _temporary_env_overrides(user_api_keys):
+            if not mock_ai:
+                if user_api_keys.get("SARVAM_API_KEY"):
+                    _record_provider_usage(db_path, job_user_id, "SARVAM_API_KEY", 8)
+                if user_api_keys.get("GROQ_API_KEY"):
+                    _record_provider_usage(db_path, job_user_id, "GROQ_API_KEY", 2)
+                if user_api_keys.get("GEMINI_API_KEY"):
+                    _record_provider_usage(db_path, job_user_id, "GEMINI_API_KEY", 2)
+                if user_api_keys.get("CLOUDFLARE_API_TOKEN"):
+                    _record_provider_usage(db_path, job_user_id, "CLOUDFLARE_API_TOKEN", 800)
+                if user_api_keys.get("TAVILY_API_KEY"):
+                    _record_provider_usage(db_path, job_user_id, "TAVILY_API_KEY", 1)
             with get_conn(db_path) as conn:
                 conn.execute(
-                    "UPDATE jobs SET current_stage = ?, updated_at = ? WHERE id = ?",
-                    (stage_name, utc_now_iso(), job_id),
+                    "UPDATE jobs SET status = 'running', current_stage = 'discover', progress_pct = 5, updated_at = ? WHERE id = ?",
+                    (utc_now_iso(), job_id),
                 )
+            sync_channel_workspace(channel_dict)
+            slug = str(channel_dict["channel_slug"])
+            schedule_time = str(channel_dict.get("schedule_time_ist") or "17:00")
+            project_id: str | None = None
 
-            res = run_daily_stage(
-                channel_id=slug,
-                stage=stage_name,
-                project=project_id,
-                topic=topic if stage_name == "discover" else None,
-                privacy=privacy,
-                mock_ai=mock_ai,
-                publish_at_ist=schedule_time,
-                allow_next_day=True,
-                auto_scheduled=(privacy in {"scheduled", "public"}),
-            )
-            if res.get("project"):
-                project_id = str(res["project"])
-            _append_log(db_path, job_id, f"Completed stage: {stage_name} -> {json.dumps(res)[:240]}")
+            for stage_name, pct in STAGES:
+                _append_log(db_path, job_id, f"Starting stage: {stage_name}")
+                with get_conn(db_path) as conn:
+                    conn.execute(
+                        "UPDATE jobs SET current_stage = ?, updated_at = ? WHERE id = ?",
+                        (stage_name, utc_now_iso(), job_id),
+                    )
+
+                res = run_daily_stage(
+                    channel_id=slug,
+                    stage=stage_name,
+                    project=project_id,
+                    topic=topic if stage_name == "discover" else None,
+                    privacy=privacy,
+                    mock_ai=mock_ai,
+                    publish_at_ist=schedule_time,
+                    allow_next_day=True,
+                    auto_scheduled=(privacy in {"scheduled", "public"}),
+                )
+                if res.get("project"):
+                    project_id = str(res["project"])
+                _append_log(db_path, job_id, f"Completed stage: {stage_name} -> {json.dumps(res)[:240]}")
+
+                with get_conn(db_path) as conn:
+                    conn.execute(
+                        "UPDATE jobs SET progress_pct = ?, project_id = COALESCE(NULLIF(?, ''), project_id), updated_at = ? WHERE id = ?",
+                        (pct, project_id or "", utc_now_iso(), job_id),
+                    )
+
+                if stage_name == "render":
+                    with get_conn(db_path) as conn:
+                        conn.execute(
+                            "UPDATE jobs SET video_path = ?, thumb_path = ?, updated_at = ? WHERE id = ?",
+                            (str(res.get("mp4", "")), str(res.get("thumb", "")), utc_now_iso(), job_id),
+                        )
+                elif stage_name == "publish":
+                    pub = res.get("publish_result") or {}
+                    with get_conn(db_path) as conn:
+                        conn.execute(
+                            "UPDATE jobs SET youtube_title = ?, youtube_url = ?, video_path = COALESCE(NULLIF(?, ''), video_path), thumb_path = COALESCE(NULLIF(?, ''), thumb_path), updated_at = ? WHERE id = ?",
+                            (
+                                str(pub.get("youtube_title", "")),
+                                str(pub.get("url", "")),
+                                str(pub.get("video_path", "")),
+                                str(pub.get("thumb_path", "")),
+                                utc_now_iso(),
+                                job_id,
+                            ),
+                        )
 
             with get_conn(db_path) as conn:
                 conn.execute(
-                    "UPDATE jobs SET progress_pct = ?, project_id = COALESCE(NULLIF(?, ''), project_id), updated_at = ? WHERE id = ?",
-                    (pct, project_id or "", utc_now_iso(), job_id),
+                    "UPDATE jobs SET status = 'completed', current_stage = 'done', progress_pct = 100, updated_at = ? WHERE id = ?",
+                    (utc_now_iso(), job_id),
                 )
-
-            if stage_name == "render":
-                with get_conn(db_path) as conn:
-                    conn.execute(
-                        "UPDATE jobs SET video_path = ?, thumb_path = ?, updated_at = ? WHERE id = ?",
-                        (str(res.get("mp4", "")), str(res.get("thumb", "")), utc_now_iso(), job_id),
-                    )
-            elif stage_name == "publish":
-                pub = res.get("publish_result") or {}
-                with get_conn(db_path) as conn:
-                    conn.execute(
-                        "UPDATE jobs SET youtube_title = ?, youtube_url = ?, video_path = COALESCE(NULLIF(?, ''), video_path), thumb_path = COALESCE(NULLIF(?, ''), thumb_path), updated_at = ? WHERE id = ?",
-                        (
-                            str(pub.get("youtube_title", "")),
-                            str(pub.get("url", "")),
-                            str(pub.get("video_path", "")),
-                            str(pub.get("thumb_path", "")),
-                            utc_now_iso(),
-                            job_id,
-                        ),
-                    )
-
-        with get_conn(db_path) as conn:
-            conn.execute(
-                "UPDATE jobs SET status = 'completed', current_stage = 'done', progress_pct = 100, updated_at = ? WHERE id = ?",
-                (utc_now_iso(), job_id),
-            )
     except Exception as exc:
         _append_log(db_path, job_id, f"Job failed: {exc}")
         with get_conn(db_path) as conn:

@@ -26,6 +26,7 @@ def init_db(db_path: Path = DEFAULT_DB_PATH) -> None:
                 email TEXT NOT NULL UNIQUE,
                 name TEXT NOT NULL DEFAULT '',
                 password_hash TEXT NOT NULL,
+                api_keys_json TEXT NOT NULL DEFAULT '{}',
                 created_at TEXT NOT NULL
             );
 
@@ -44,6 +45,19 @@ def init_db(db_path: Path = DEFAULT_DB_PATH) -> None:
                 youtube_connected INTEGER NOT NULL DEFAULT 0,
                 youtube_oauth_json TEXT NOT NULL DEFAULT '',
                 created_at TEXT NOT NULL
+            );
+
+            CREATE TABLE IF NOT EXISTS api_usage (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+                provider TEXT NOT NULL,
+                usage_date TEXT NOT NULL,
+                used_count INTEGER NOT NULL DEFAULT 0,
+                daily_limit INTEGER NOT NULL DEFAULT 0,
+                plan_tier TEXT NOT NULL DEFAULT 'free',
+                last_checked_at TEXT NOT NULL DEFAULT '',
+                live_remaining TEXT NOT NULL DEFAULT '',
+                UNIQUE(user_id, provider, usage_date)
             );
 
             CREATE TABLE IF NOT EXISTS jobs (
@@ -68,6 +82,9 @@ def init_db(db_path: Path = DEFAULT_DB_PATH) -> None:
             );
             """
         )
+        cols = {row[1] for row in conn.execute("PRAGMA table_info(users)").fetchall()}
+        if "api_keys_json" not in cols:
+            conn.execute("ALTER TABLE users ADD COLUMN api_keys_json TEXT NOT NULL DEFAULT '{}'")
 
 
 @contextmanager

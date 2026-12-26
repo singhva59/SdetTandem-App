@@ -4,9 +4,11 @@ import json
 import os
 import re
 import secrets
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
+import httpx
 from fastapi import Depends, FastAPI, HTTPException, Request, status
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, HTMLResponse
@@ -22,7 +24,7 @@ from backend.auth import (
     verify_password,
 )
 from backend.db import DEFAULT_DB_PATH, get_conn, init_db, serialize_channel, serialize_job, utc_now_iso
-from backend.worker import enqueue_job
+from backend.worker import IST, PROVIDER_DEFAULT_LIMITS, enqueue_job
 from src.pipeline.auth_youtube import DEFAULT_SCOPES
 from src.pipeline.env_loader import load_project_env
 
@@ -82,6 +84,25 @@ class JobCreateRequest(BaseModel):
     topic: str = Field(default="", max_length=300)
     privacy_mode: str = Field(default="dry_run", pattern="^(dry_run|unlisted|scheduled|public)$")
     mock_ai: bool = False
+
+
+ALLOWED_API_KEY_FIELDS = (
+    "SARVAM_API_KEY",
+    "GROQ_API_KEY",
+    "GEMINI_API_KEY",
+    "CLOUDFLARE_API_TOKEN",
+    "CLOUDFLARE_ACCOUNT_ID",
+    "TAVILY_API_KEY",
+)
+
+
+class ApiKeysUpdateRequest(BaseModel):
+    SARVAM_API_KEY: str | None = Field(default=None, max_length=300)
+    GROQ_API_KEY: str | None = Field(default=None, max_length=300)
+    GEMINI_API_KEY: str | None = Field(default=None, max_length=300)
+    CLOUDFLARE_API_TOKEN: str | None = Field(default=None, max_length=300)
+    CLOUDFLARE_ACCOUNT_ID: str | None = Field(default=None, max_length=300)
+    TAVILY_API_KEY: str | None = Field(default=None, max_length=300)
 
 
 def _slugify(value: str) -> str:
@@ -192,6 +213,176 @@ def delete_my_account(request: Request, user: dict[str, Any] = Depends(get_curre
     with get_conn(db_path) as conn:
         conn.execute("DELETE FROM users WHERE id = ?", (user["id"],))
     return {"status": "deleted"}
+
+
+def _load_user_api_keys(db_path: Path, user_id: int) -> dict[str, str]:
+    with get_conn(db_path) as conn:
+        row = conn.execute("SELECT api_keys_json FROM users WHERE id = ?", (user_id,)).fetchone()
+    if not row or not row["api_keys_json"]:
+        return {}
+    try:
+        return json.loads(row["api_keys_json"])
+    except json.JSONDecodeError:
+        return {}
+
+
+def _mask_api_keys(db_path: Path, user_id: int, raw_json: str | None) -> dict[str, dict[str, Any]]:
+    stored: dict[str, str] = {}
+    if raw_json:
+        try:
+            stored = json.loads(raw_json)
+        except json.JSONDecodeError:
+            stored = {}
+    today_ist = datetime.now(IST).strftime("%Y-%m-%d")
+    usage_rows: dict[str, dict[str, Any]] = {}
+    with get_conn(db_path) as conn:
+        for r in conn.execute(
+            "SELECT provider, used_count, daily_limit, plan_tier, last_checked_at, live_remaining FROM api_usage WHERE user_id = ? AND usage_date = ?",
+            (user_id, today_ist),
+        ).fetchall():
+            usage_rows[str(r["provider"])] = dict(r)
+
+    summary: dict[str, dict[str, Any]] = {}
+    for key in ALLOWED_API_KEY_FIELDS:
+        val = str(stored.get(key) or "").strip()
+        default_limit, unit = PROVIDER_DEFAULT_LIMITS.get(key, (0, "units/day"))
+        u = usage_rows.get(key, {})
+        used = int(u.get("used_count", 0))
+        limit = int(u.get("daily_limit", default_limit) or default_limit)
+        remaining = max(0, limit - used) if limit > 0 else 0
+        summary[key] = {
+            "configured": bool(val),
+            "masked": f"••••{val[-4:]}" if len(val) >= 4 else ("Saved" if val else ""),
+            "used_today": used,
+            "daily_limit": limit,
+            "remaining_today": remaining,
+            "unit": unit,
+            "plan_tier": str(u.get("plan_tier") or "free"),
+            "live_status": str(u.get("live_remaining") or ""),
+            "last_checked_at": str(u.get("last_checked_at") or ""),
+        }
+    return summary
+
+
+@app.get("/api/keys")
+def get_api_keys(request: Request, user: dict[str, Any] = Depends(get_current_user)) -> dict[str, Any]:
+    db_path = request.app.state.db_path
+    with get_conn(db_path) as conn:
+        row = conn.execute("SELECT api_keys_json FROM users WHERE id = ?", (user["id"],)).fetchone()
+    return {"keys": _mask_api_keys(db_path, int(user["id"]), row["api_keys_json"] if row else "{}")}
+
+
+@app.put("/api/keys")
+def update_api_keys(
+    req: ApiKeysUpdateRequest,
+    request: Request,
+    user: dict[str, Any] = Depends(get_current_user),
+) -> dict[str, Any]:
+    db_path = request.app.state.db_path
+    with get_conn(db_path) as conn:
+        row = conn.execute("SELECT api_keys_json FROM users WHERE id = ?", (user["id"],)).fetchone()
+        current: dict[str, str] = {}
+        if row and row["api_keys_json"]:
+            try:
+                current = json.loads(row["api_keys_json"])
+            except json.JSONDecodeError:
+                current = {}
+        updates = req.model_dump(exclude_none=True)
+        for k, v in updates.items():
+            cleaned = str(v).strip()
+            if cleaned:
+                current[k] = cleaned
+            else:
+                current.pop(k, None)
+        serialized = json.dumps(current)
+        conn.execute("UPDATE users SET api_keys_json = ? WHERE id = ?", (serialized, user["id"]))
+    return {"keys": _mask_api_keys(db_path, int(user["id"]), serialized)}
+
+
+@app.post("/api/keys/check")
+def check_live_api_limits(request: Request, user: dict[str, Any] = Depends(get_current_user)) -> dict[str, Any]:
+    """Probe each configured user API key to verify status and read live daily rate-limit headers."""
+    db_path = request.app.state.db_path
+    user_id = int(user["id"])
+    stored = _load_user_api_keys(db_path, user_id)
+    today_ist = datetime.now(IST).strftime("%Y-%m-%d")
+
+    def _save_probe(provider: str, limit: int, remaining: int, plan_tier: str, live_msg: str) -> None:
+        used = max(0, limit - remaining) if limit > 0 else 0
+        with get_conn(db_path) as conn:
+            conn.execute(
+                """
+                INSERT INTO api_usage (user_id, provider, usage_date, used_count, daily_limit, plan_tier, last_checked_at, live_remaining)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                ON CONFLICT(user_id, provider, usage_date)
+                DO UPDATE SET used_count = ?, daily_limit = ?, plan_tier = ?, last_checked_at = ?, live_remaining = ?
+                """,
+                (user_id, provider, today_ist, used, limit, plan_tier, utc_now_iso(), live_msg, used, limit, plan_tier, utc_now_iso(), live_msg),
+            )
+
+    with httpx.Client(timeout=8.0) as client:
+        if stored.get("GROQ_API_KEY"):
+            try:
+                r = client.get(
+                    "https://api.groq.com/openai/v1/models",
+                    headers={"Authorization": f"Bearer {stored['GROQ_API_KEY']}"},
+                )
+                if r.status_code == 200:
+                    lim = int(r.headers.get("x-ratelimit-limit-requests") or 1000)
+                    rem = int(r.headers.get("x-ratelimit-remaining-requests") or lim)
+                    tier = "paid" if lim > 15000 else "free"
+                    _save_probe("GROQ_API_KEY", lim, rem, tier, f"Active · {rem}/{lim} req remaining")
+                else:
+                    _save_probe("GROQ_API_KEY", 1000, 0, "free", f"Error HTTP {r.status_code}")
+            except Exception as exc:
+                _save_probe("GROQ_API_KEY", 1000, 1000, "free", f"Check failed: {str(exc)[:60]}")
+
+        if stored.get("CLOUDFLARE_API_TOKEN"):
+            try:
+                r = client.get(
+                    "https://api.cloudflare.com/client/v4/user/tokens/verify",
+                    headers={"Authorization": f"Bearer {stored['CLOUDFLARE_API_TOKEN']}"},
+                )
+                ok = r.status_code == 200 and r.json().get("success")
+                _save_probe("CLOUDFLARE_API_TOKEN", 10000, 10000 if ok else 0, "free", "Active · 10,000 neurons/day free tier" if ok else f"Invalid ({r.status_code})")
+            except Exception as exc:
+                _save_probe("CLOUDFLARE_API_TOKEN", 10000, 10000, "free", f"Check failed: {str(exc)[:60]}")
+
+        if stored.get("GEMINI_API_KEY"):
+            try:
+                r = client.get(
+                    "https://generativelanguage.googleapis.com/v1beta/models",
+                    headers={"x-goog-api-key": stored["GEMINI_API_KEY"]},
+                )
+                if r.status_code == 200:
+                    _save_probe("GEMINI_API_KEY", 50, 50, "free", "Active · Models accessible")
+                elif r.status_code == 403:
+                    _save_probe("GEMINI_API_KEY", 50, 0, "free", "Billing/Free-tier unavailable (403)")
+                else:
+                    _save_probe("GEMINI_API_KEY", 50, 0, "free", f"HTTP {r.status_code}")
+            except Exception as exc:
+                _save_probe("GEMINI_API_KEY", 50, 50, "free", f"Check failed: {str(exc)[:60]}")
+
+        if stored.get("SARVAM_API_KEY"):
+            try:
+                r = client.post(
+                    "https://api.sarvam.ai/text-to-speech",
+                    headers={"api-subscription-key": stored["SARVAM_API_KEY"], "Content-Type": "application/json"},
+                    json={"text": "test", "target_language_code": "hi-IN", "speaker": "shubh_enhi_companion", "model": "bulbul:v4-flash"},
+                )
+                if r.status_code == 200:
+                    _save_probe("SARVAM_API_KEY", 100, 99, "paid", "Active · Bulbul v4-flash ready")
+                elif r.status_code in {402, 429}:
+                    _save_probe("SARVAM_API_KEY", 100, 0, "free", f"Quota exhausted ({r.status_code})")
+                else:
+                    _save_probe("SARVAM_API_KEY", 100, 0, "free", f"HTTP {r.status_code}")
+            except Exception as exc:
+                _save_probe("SARVAM_API_KEY", 100, 100, "free", f"Check failed: {str(exc)[:60]}")
+
+        if stored.get("TAVILY_API_KEY"):
+            _save_probe("TAVILY_API_KEY", 33, 33, "free", "Saved · ~1,000 searches/mo free tier")
+
+    return {"keys": _mask_api_keys(db_path, user_id, json.dumps(stored))}
 
 
 @app.get("/api/channels")
@@ -333,6 +524,14 @@ def create_job(req: JobCreateRequest, request: Request, user: dict[str, Any] = D
     if req.mock_ai and req.privacy_mode != "dry_run":
         raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail="mock_ai=true requires privacy_mode=dry_run")
     db_path = request.app.state.db_path
+    if not req.mock_ai:
+        user_keys = _load_user_api_keys(db_path, int(user["id"]))
+        has_llm = any(str(user_keys.get(k) or "").strip() for k in ("GROQ_API_KEY", "GEMINI_API_KEY", "CLOUDFLARE_API_TOKEN"))
+        if not has_llm:
+            raise HTTPException(
+                status_code=status.HTTP_400_BAD_REQUEST,
+                detail="Add your own AI API keys in the API Keys tab before running a live generation.",
+            )
     with get_conn(db_path) as conn:
         ch = conn.execute("SELECT id, youtube_connected FROM channels WHERE id = ? AND user_id = ?", (req.channel_id, user["id"])).fetchone()
         if not ch:

@@ -1,3 +1,23 @@
+export type ApiKeyField =
+  | "SARVAM_API_KEY"
+  | "GROQ_API_KEY"
+  | "GEMINI_API_KEY"
+  | "CLOUDFLARE_API_TOKEN"
+  | "CLOUDFLARE_ACCOUNT_ID"
+  | "TAVILY_API_KEY";
+
+export type ApiKeyStatus = {
+  configured: boolean;
+  masked: string;
+  used_today: number;
+  daily_limit: number;
+  remaining_today: number;
+  unit: string;
+  plan_tier: string;
+  live_status: string;
+  last_checked_at: string;
+};
+
 export type User = {
   id: number;
   email: string;
@@ -134,5 +154,22 @@ export class ApiClient {
 
   videoUrl(jobId: number): string {
     return `${this.baseUrl}/api/jobs/${jobId}/video?token=${encodeURIComponent(this.token || "")}`;
+  }
+
+  getApiKeys() {
+    return this.request<{ keys: Record<ApiKeyField, ApiKeyStatus> }>("/api/keys");
+  }
+
+  updateApiKeys(payload: Partial<Record<ApiKeyField, string>>) {
+    return this.request<{ keys: Record<ApiKeyField, ApiKeyStatus> }>("/api/keys", {
+      method: "PUT",
+      body: JSON.stringify(payload),
+    });
+  }
+
+  checkApiKeys() {
+    return this.request<{ keys: Record<ApiKeyField, ApiKeyStatus> }>("/api/keys/check", {
+      method: "POST",
+    });
   }
 }
